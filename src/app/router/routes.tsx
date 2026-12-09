@@ -12,6 +12,9 @@ import { ClientsScreen } from "../../features/clients/ClientsScreen";
 import { ClientFormScreen } from "../../features/clients/ClientFormScreen";
 import { ClientDetailScreen } from "../../features/clients/ClientDetailScreen";
 import { useClients, clientSlug } from "../../features/clients/useClients";
+import { ProjectFormScreen } from "../../features/projects/ProjectFormScreen";
+import { ProjectDetailScreen } from "../../features/projects/ProjectDetailScreen";
+import { useProjects } from "../../features/projects/useProjects";
 
 function useRoute() {
   const [path, setPath] = useState(() => window.location.pathname);
@@ -112,6 +115,43 @@ function ClientDetailRoute({
   );
 }
 
+function ProjectFormRoute({ itemId, onNavigate }: { itemId?: string; onNavigate: (path: string) => void }) {
+  const projects = useProjects();
+  const editing = itemId ? projects.data?.items.find((project) => project.ItemId === itemId) : undefined;
+  const guardPath = itemId ?? "/projects/new";
+  if (itemId && projects.isLoading) {
+    return (<RequireAuth currentPath={guardPath} onNavigate={onNavigate}><LoadingScreen /></RequireAuth>);
+  }
+  if (itemId && !editing) {
+    return (<RequireAuth currentPath={guardPath} onNavigate={onNavigate}><NotFoundPage onNavigate={onNavigate} /></RequireAuth>);
+  }
+  return (
+    <RequireAuth currentPath={guardPath} onNavigate={onNavigate}>
+      <RequireRole anyOf={AGENCY} onNavigate={onNavigate}>
+        <ProjectFormScreen editing={editing} onNavigate={onNavigate} />
+      </RequireRole>
+    </RequireAuth>
+  );
+}
+
+function ProjectDetailRoute({ itemId, onNavigate }: { itemId: string; onNavigate: (path: string) => void }) {
+  const projects = useProjects();
+  const project = projects.data?.items.find((entry) => entry.ItemId === itemId);
+  if (projects.isLoading) {
+    return (<RequireAuth currentPath={`/projects/${itemId}`} onNavigate={onNavigate}><LoadingScreen /></RequireAuth>);
+  }
+  if (!project) {
+    return (<RequireAuth currentPath={itemId} onNavigate={onNavigate}><NotFoundPage onNavigate={onNavigate} /></RequireAuth>);
+  }
+  return (
+    <RequireAuth currentPath={itemId} onNavigate={onNavigate}>
+      <RequireRole anyOf={["admin", "employee", "customer"]} onNavigate={onNavigate}>
+        <ProjectDetailScreen project={project} onNavigate={onNavigate} />
+      </RequireRole>
+    </RequireAuth>
+  );
+}
+
 export function AppRouter() {
   const { path, search, navigate } = useRoute();
   const query = new URLSearchParams(search);
@@ -144,6 +184,14 @@ export function AppRouter() {
       </RequireAuth>
     );
   }
+
+  if (path === "/projects/new") return <ProjectFormRoute onNavigate={navigate} />;
+
+  const projectEditMatch = path.match(/^\/projects\/([^/]+)\/edit$/);
+  if (projectEditMatch) return <ProjectFormRoute itemId={decodeURIComponent(projectEditMatch[1] ?? "")} onNavigate={navigate} />;
+
+  const projectMatch = path.match(/^\/projects\/([^/]+)$/);
+  if (projectMatch) return <ProjectDetailRoute itemId={decodeURIComponent(projectMatch[1] ?? "")} onNavigate={navigate} />;
 
   if (path === "/clients") return <ClientsListRoute onNavigate={navigate} />;
   if (path === "/clients/new") return <ClientFormRoute onNavigate={navigate} />;

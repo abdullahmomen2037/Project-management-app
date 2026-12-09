@@ -1,0 +1,9 @@
+.pj-form-card {
+  margin-top: calc(16px * var(--space-scale, 1));
+  max-width: 720px;
+  padding: calc(20px * var(--space-scale, 1));
+  background: hsl(var(--card));
+  border: 1px solid hsl(var(--border));
+  border-radius: var(--radius);
+}
+.pj-field-error { font-size: 12px; color: hsl(var(--danger)); }

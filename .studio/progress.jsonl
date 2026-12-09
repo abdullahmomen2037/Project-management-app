@@ -5,3 +5,11 @@
 {"type":"check_verified","check":"CP-01 AC3","by":"ran","how":"Ran the real canSeeClients(['customer']) -> false and canSeeClients(['employee']) -> true; SidebarPart and the header menu render the Clients link only when it is true, and /clients is guarded to Management and Team member."}
 {"type":"assumption","feature":"CP-01","text":"Duplicate company names are compared ignoring case and surrounding spaces, and an Archived client does not block reusing its name."}
 {"type":"step_done","step":"T02"}
+{"type":"step_started","step":"T03"}
+{"type":"feature_started","feature":"CP-02"}
+{"type":"project_change","text":"Management and Team member may list people for the project lead picker"}
+{"type":"check_verified","check":"CP-02 AC1","by":"ran","how":"Bundled the real validateProject and ran it with start 2026-03-20 and due 2026-03-10; it returned {dueDate:'projects.errDateOrder'}, shown as 'The due date cannot be before the start date.' and the save is blocked."}
+{"type":"check_verified","check":"CP-02 AC2","by":"ran","how":"Read the live project-read policy: management/employee unconditionally, customer only when the row OrganizationId equals the caller's. The Projects screen renders exactly the rows the gateway returns, so a client sees only their own company's projects (and cannot add/edit/remove)."}
+{"type":"check_verified","check":"CP-02 AC3","by":"read","how":"ProjectDetailScreen renders three sections in one page for agency viewers: the task board columns (projects.boardTitle), the hours tracked table (projects.hoursTitle), and the invoices table for admins (projects.invoicesTitle)."}
+{"type":"assumption","feature":"CP-02","text":"The project Lead picker reads the project's people; the Management and Team member roles were given the list-users permission so it loads instead of failing."}
+{"type":"step_done","step":"T03"}

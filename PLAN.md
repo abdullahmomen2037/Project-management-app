@@ -22,7 +22,10 @@ Owner-facing build record. One line per item; each Blocks item names the skill `
 - [x] T02 Archive client with confirm (blocks-data-gateway-crud)
 - [x] T02 Sidebar Clients hidden from clients (this app)
 - [x] T02 Check and build app
-- [ ] T03 Projects screen actions: add/edit, date rule (blocks-data-gateway-crud)
+- [x] T03 Projects list wired to real records, filters, sort (blocks-data-gateway-crud)
+- [x] T03 Add/Edit project form with date rule (blocks-data-gateway-crud)
+- [x] T03 Project page: board, hours, invoices (blocks-data-gateway-crud)
+- [x] T03 Client sees only own company projects, read only (blocks-data-gateway-crud)
 - [ ] T04 Task board with drag and drop (blocks-data-gateway-crud)
 - [ ] T05 Task comments and the bell (blocks-data-gateway-crud, blocks-notifier, blocks-workflow)
 - [ ] T06 Timer and time on tasks (blocks-data-gateway-crud)
