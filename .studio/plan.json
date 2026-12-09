@@ -1,32 +1,32 @@
 {
-  "plan": 3,
-  "title": "Save Task Not working",
+  "plan": 4,
+  "title": "Invoice creation works",
   "buildNow": [
-    "T12"
+    "T13"
   ],
   "steps": [
     {
-      "key": "T12",
-      "title": "Save Task Not working",
+      "key": "T13",
+      "title": "Invoice creation works",
       "covers": [
-        "TS-01"
+        "IN-01"
       ],
       "redraws": null,
-      "doneWhen": "The app does what the owner asked: Save Task Not working",
+      "doneWhen": "The app does what the owner asked: Invoices can\u0027t be created yet: the invoice calculator isn\u0027t available on this environment.\nthis error show when try to create invoice",
       "built": false
     }
   ],
   "features": [
     {
-      "key": "TS-01",
-      "name": "Task board",
-      "area": "Tasks",
+      "key": "IN-01",
+      "name": "Invoices from billable hours",
+      "area": "Invoices",
       "change": "change",
       "checks": [
-        "TS-01 AC1",
-        "TS-01 AC2",
-        "TS-01 AC3",
-        "TS-01 AC4"
+        "IN-01 AC1",
+        "IN-01 AC2",
+        "IN-01 AC3",
+        "IN-01 AC4"
       ]
     }
   ]

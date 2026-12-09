@@ -1,19 +1,21 @@
-# Plan 3 · Save Task Not working
+# Plan 4 · Invoice creation works
 
-Saving an edited task now sticks. The panel has one **Save task** button for new tasks and edits, it shows 'Task saved.', closes, and the card already shows the new title, assignee, due date, priority and billable flag without a reload. Reopening the card shows the same values, and clearing the title is refused with 'Title is required.'
+Creating an invoice now goes through: the app works out each line amount and the total from the tracked hours and the client's hourly rate as the invoice is saved, instead of relying on a separate calculator. Before: **Create invoice** stopped with 'the invoice calculator isn't available on this environment'; now the invoice opens as a Draft with its amounts and total filled in.
 
 **What this plan does**
-- Changes TS-01 Task board
+- Changes IN-01 Invoices from billable hours
 
 **Built with (Blocks)**: what the plan says each feature uses and why. `.studio/blocks-usage.md` starts from these lines: keep each, and add what a feature needs that they miss.
-- TS-01 Task board
-  - records: Keeps each task with its column, assignee, due date and priority.
-  - roles: Makes the client's board read only.
+- IN-01 Invoices from billable hours
+  - records: Keeps each invoice with its lines, hours and status, and works out each line amount and the total from the hours and rate when the invoice is saved, so a user can never type or fake a total.
+  - roles: Keeps invoices and revenue away from team members and other clients.
+  - customer companies: Shows a client only their own company's invoices.
 
 **Build steps**
-- [ ] **T12 Save Task Not working** — Covers TS-01 (Task board). Done when The app does what the owner asked: Save Task Not working
+- [ ] **T13 Invoice creation works** — Covers IN-01 (Invoices from billable hours). Done when The app does what the owner asked: Invoices can't be created yet: the invoice calculator isn't available on this environment.
+this error show when try to create invoice
 
-Build now: T12
+Build now: T13
 
 ## The project
 
