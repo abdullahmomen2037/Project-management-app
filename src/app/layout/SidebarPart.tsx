@@ -4,15 +4,21 @@
 // then `git diff` shows what to carry over.
 import type { MouseEvent } from "react";
 import "./SidebarPart.css";
+import { useAuth } from "../../app/providers/AuthProvider";
 import { useSessionUser, roleLabel } from "../../features/auth/useSessionUser";
 import { canSeeClients } from "../../features/clients/clientRules";
 
 export function SidebarPart({ onNavigate }: { onNavigate?: (path: string) => void }) {
   const { user } = useSessionUser();
+  const { logout } = useAuth();
   const goTo = (path: string) => (event: MouseEvent) => {
     if (!onNavigate) return;
     event.preventDefault();
     onNavigate(path);
+  };
+  const signOut = (event: MouseEvent) => {
+    event.preventDefault();
+    void logout().catch((caught) => console.error("Sign-out failed", caught));
   };
   const showClients = !user.hasAnyRole || canSeeClients(user.roles);
   return (
@@ -56,7 +62,7 @@ export function SidebarPart({ onNavigate }: { onNavigate?: (path: string) => voi
               {" "}
             </span>
           </div>
-          <a href="/sign-in" className="ds-btn ds-btn-ghost ds-btn-sm" data-goto="sign-in" onClick={goTo("/sign-in")}>Sign out</a>
+          <a href="/sign-in" className="ds-btn ds-btn-ghost ds-btn-sm" onClick={signOut}>Sign out</a>
         </div>
       </aside>
     </div>

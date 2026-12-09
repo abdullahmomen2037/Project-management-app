@@ -4,6 +4,7 @@
 // then `git diff` shows what to carry over.
 import type { MouseEvent } from "react";
 import "./HeaderPart.css";
+import { useAuth } from "../../app/providers/AuthProvider";
 import { useSessionUser } from "../../features/auth/useSessionUser";
 import { canSeeClients } from "../../features/clients/clientRules";
 import { NotificationBell } from "../../features/notifications/NotificationBell";
@@ -12,11 +13,16 @@ import { GlobalSearch } from "../../features/search/GlobalSearch";
 
 export function HeaderPart({ onNavigate }: { onNavigate?: (path: string) => void }) {
   const { user } = useSessionUser();
+  const { logout } = useAuth();
   const showAgency = !user.hasAnyRole || canSeeClients(user.roles);
   const goTo = (path: string) => (event: MouseEvent) => {
     if (!onNavigate) return;
     event.preventDefault();
     onNavigate(path);
+  };
+  const signOut = (event: MouseEvent) => {
+    event.preventDefault();
+    void logout().catch((caught) => console.error("Sign-out failed", caught));
   };
   return (
     <div className="studio-part-header" data-part-root="header" style={{ display: "contents" }}>
@@ -120,7 +126,7 @@ export function HeaderPart({ onNavigate }: { onNavigate?: (path: string) => void
                   {" "}
                   <span className="ds-muted" style={{ fontSize: "12px" }}>{user.isAdmin ? "Admin" : user.isEmployee ? "Team member" : user.isClient ? "Client" : ""}</span>
                 </div>
-                <a href="/sign-in" data-goto="sign-in" onClick={goTo("/sign-in")}>Sign out</a>
+                <a href="/sign-in" onClick={signOut}>Sign out</a>
               </div>
             </details>
           </div>
