@@ -51,6 +51,6 @@ Owner-facing build record. One line per item; each Blocks item names the skill `
 
 ## Save Task (T12)
 
-- [ ] Fix edit save payload: billable and due date on update (blocks-data-gateway-crud)
-- [ ] Show "Task saved." and refresh card after save (this app)
-- [ ] Check and build app
+- [x] Fix edit save payload: billable and due date on update (blocks-data-gateway-crud)
+- [x] Show "Task saved." and refresh card after save (this app)
+- [x] Check and build app
