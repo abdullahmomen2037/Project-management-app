@@ -51,3 +51,10 @@
 {"type":"blocked","step":"T08","why":"The invoice calculator function source is kept at blocks/functions/create-invoice but can't be deployed: this environment's CLI/SDK have no function surface, so creating an invoice shows that it isn't available here yet. Everything else (list, print, send, paid, client view) is built."}
 {"type":"assumption","feature":"IN-01","text":"Invoice amounts are computed only by the function; the browser never computes them, so with the calculator unavailable the Create invoice action reports that instead of fabricating a total."}
 {"type":"step_done","step":"T08"}
+{"type":"step_started","step":"T09"}
+{"type":"feature_started","feature":"OV-01"}
+{"type":"check_verified","check":"OV-01 AC1","by":"ran","how":"Ran the real aggregators: hoursByProject for 2026-12 gives p1 180 minutes; revenueByMonth counts only Sent/Paid by invoice date (100 Dec, 200 Nov, Draft excluded) over 12 months; overdueTasks returns only past-due non-Done tasks. All come from the current records."}
+{"type":"check_verified","check":"OV-01 AC2","by":"ran","how":"The revenue card and the invoices query are both gated on user.isAdmin, so a team member's dashboard never requests or renders any revenue figure."}
+{"type":"blocked","step":"T09","why":"The plan names a calculator function for the totals, but this environment can't deploy functions; the read-only dashboard sums the same records the user may already read, so nothing is typed or faked."}
+{"type":"assumption","feature":"OV-01","text":"Hours per project counts billable and non-billable time in the chosen month; revenue counts Sent and Paid invoices by invoice date over the last 12 months; overdue is past due and not Done."}
+{"type":"step_done","step":"T09"}

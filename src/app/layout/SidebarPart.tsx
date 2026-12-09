@@ -28,7 +28,7 @@ export function SidebarPart({ onNavigate }: { onNavigate?: (path: string) => voi
         <nav className="ds-nav" aria-label="Sections">
           {showClients ? (
             <>
-              <a href="/projects" className="ds-nav-item" data-goto="projects" onClick={goTo("/projects")}> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" width="16" height="16"><rect x="3" y="3" width="7" height="9" rx="1" /><rect x="14" y="3" width="7" height="5" rx="1" /><rect x="14" y="12" width="7" height="9" rx="1" /><rect x="3" y="16" width="7" height="5" rx="1" /></svg> Dashboard </a>
+              <a href="/dashboard" className="ds-nav-item" data-goto="dashboard" onClick={goTo("/dashboard")}> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" width="16" height="16"><rect x="3" y="3" width="7" height="9" rx="1" /><rect x="14" y="3" width="7" height="5" rx="1" /><rect x="14" y="12" width="7" height="9" rx="1" /><rect x="3" y="16" width="7" height="5" rx="1" /></svg> Dashboard </a>
               {" "}
             </>
           ) : null}

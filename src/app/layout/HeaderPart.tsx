@@ -31,7 +31,7 @@ export function HeaderPart({ onNavigate }: { onNavigate?: (path: string) => void
               <div className="tt-menu-brand">Project management app</div>
               {showAgency ? (
                 <>
-                  <a href="/projects" data-goto="projects" onClick={goTo("/projects")}>Dashboard</a>
+                  <a href="/dashboard" data-goto="dashboard" onClick={goTo("/dashboard")}>Dashboard</a>
                   {" "}
                 </>
               ) : null}

@@ -19,6 +19,7 @@ import { TimesheetScreen } from "../../features/timesheet/TimesheetScreen";
 import { InvoicesScreen } from "../../features/invoices/InvoicesScreen";
 import { InvoiceDetailScreen } from "../../features/invoices/InvoiceDetailScreen";
 import { useInvoices } from "../../features/invoices/useInvoices";
+import { DashboardScreen } from "../../features/dashboard/DashboardScreen";
 
 function useRoute() {
   const [path, setPath] = useState(() => window.location.pathname);
@@ -232,6 +233,16 @@ export function AppRouter() {
       <RequireAuth currentPath={path} onNavigate={navigate}>
         <RequireRole anyOf={AGENCY} onNavigate={navigate}>
           <TimesheetScreen onNavigate={navigate} />
+        </RequireRole>
+      </RequireAuth>
+    );
+  }
+
+  if (path === "/dashboard") {
+    return (
+      <RequireAuth currentPath={path} onNavigate={navigate}>
+        <RequireRole anyOf={AGENCY} onNavigate={navigate}>
+          <DashboardScreen onNavigate={navigate} />
         </RequireRole>
       </RequireAuth>
     );

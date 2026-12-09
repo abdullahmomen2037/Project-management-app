@@ -25,3 +25,9 @@ Fresh every run. One section per feature this run builds, starting from the plan
 - **Blocks work**: reads `TimeEntry` rows for one Monday-to-Sunday week and one person (or everyone for an admin) through the Data Gateway, and adds typed entries; totals per day and per project are computed from those rows. Access: management reads everyone's and edits all; a team member reads their own project time and edits their own (the time-read/time-edit rules fixed in T06). A client never reaches the Timesheet route.
 - **The plan left out**: nothing new in Blocks; the TimeEntry type and rules are reused. Time already on an invoice (invoiceId set) is shown greyed out and not editable here (the lock is enforced by T08's invoice flow and the entries' invoice field).
 - **Skills**: blocks-data-gateway-crud (records through `src/lib/blocks/gateway.ts`); this app's own look kit.
+
+## OV-01 Dashboard (T09)
+
+- **Blocks work**: reads `TimeEntry` (minutes, entryDate, projectId) for hours per project for the chosen month, `Invoice` (total, invoiceDate, status) for revenue per month over the last 12 months (Admin only), and `Task` (title, status, dueDate, assignee, projectId) for overdue tasks, all through the Data Gateway. Access: management and team members read time and tasks across projects; only management reads invoices, so a team member never sees revenue; a client cannot open the Dashboard. The plan's calculator function cannot be deployed in this environment, so the read-only totals are summed from the same records the screen already reads.
+- **The plan left out**: a function for the totals is named but cannot deploy here; the dashboard is a read-only view of records the person may already read, so it draws from them directly and nothing is stored.
+- **Skills**: blocks-data-gateway-crud (records through `src/lib/blocks/gateway.ts`); this app's own look kit.

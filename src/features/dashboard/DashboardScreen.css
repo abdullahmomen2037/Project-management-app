@@ -1,0 +1,33 @@
+.db-page { padding-top: calc(24px * var(--space-scale, 1)); padding-bottom: calc(64px * var(--space-scale, 1)); }
+.db-month .ds-label-caps { display: block; margin-bottom: 4px; }
+.db-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: calc(16px * var(--space-scale, 1)); margin-top: calc(16px * var(--space-scale, 1)); }
+.db-span-wide { grid-column: 1 / -1; }
+@media (max-width: 820px) { .db-grid { grid-template-columns: minmax(0, 1fr); } }
+.db-card { background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: var(--radius); padding: calc(16px * var(--space-scale, 1)); }
+.db-card-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: calc(12px * var(--space-scale, 1)); }
+.db-card-head .ds-h2 { font-size: 15px; margin: 0; }
+.db-card-empty { margin: 0; }
+.db-count { font-family: var(--font-mono, ui-monospace, monospace); font-size: 13px; }
+
+.db-bars { display: flex; flex-direction: column; gap: 8px; }
+.db-bar-row { display: grid; grid-template-columns: 160px 1fr 64px; align-items: center; gap: 10px; }
+@media (max-width: 560px) { .db-bar-row { grid-template-columns: 110px 1fr 52px; } }
+.db-bar-label { font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.db-bar-track { height: 14px; background: hsl(var(--muted)); border-radius: 2px; overflow: hidden; }
+.db-bar-fill { display: block; height: 100%; background: hsl(var(--primary)); }
+.db-bar-value { text-align: right; font-family: var(--font-mono, ui-monospace, monospace); font-size: 12.5px; font-variant-numeric: tabular-nums; }
+
+.db-columns { display: flex; align-items: flex-end; gap: 6px; height: 180px; }
+.db-col { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 0; height: 100%; justify-content: flex-end; }
+.db-col-track { flex: 1; width: 100%; display: flex; align-items: flex-end; justify-content: center; }
+.db-col-fill { width: 70%; background: hsl(var(--primary)); border-radius: 2px 2px 0 0; }
+.db-col-label { font-family: var(--font-mono, ui-monospace, monospace); font-size: 10px; color: hsl(var(--muted-foreground)); }
+.db-col-value { font-family: var(--font-mono, ui-monospace, monospace); font-size: 9.5px; color: hsl(var(--muted-foreground)); white-space: nowrap; }
+
+.db-overdue-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.db-overdue-item { display: flex; flex-direction: column; gap: 2px; padding: calc(8px * var(--space-scale, 1)) 0; border-top: 1px solid hsl(var(--border)); color: inherit; text-decoration: none; }
+.db-overdue-list li:first-child .db-overdue-item { border-top: 0; }
+.db-overdue-item:hover .db-overdue-title { text-decoration: underline; }
+.db-overdue-title { font-size: 13px; font-weight: 600; }
+.db-overdue-meta { display: flex; gap: 12px; flex-wrap: wrap; font-size: 11.5px; color: hsl(var(--muted-foreground)); }
+.db-overdue-date { color: hsl(var(--danger)); font-family: var(--font-mono, ui-monospace, monospace); }

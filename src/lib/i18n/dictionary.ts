@@ -294,6 +294,15 @@ export const defaultDictionary = {
   "invoices.printSub": "Design services",
   "invoices.billTo": "Bill to",
   "app.agencyName": "Agency",
+  "dashboard.title": "Dashboard",
+  "dashboard.subtitle": "Where the hours went, what was billed and what is late.",
+  "dashboard.month": "Month",
+  "dashboard.empty": "Nothing to chart yet. Track some hours and send an invoice.",
+  "dashboard.hoursTitle": "Hours per project",
+  "dashboard.hoursEmpty": "No hours this month.",
+  "dashboard.revenueTitle": "Revenue per month",
+  "dashboard.overdueTitle": "Overdue tasks",
+  "dashboard.overdueEmpty": "No overdue tasks. Everything is on time.",
 } as const;
 
 export type TranslationKey = keyof typeof defaultDictionary;
