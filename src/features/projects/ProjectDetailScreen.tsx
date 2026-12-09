@@ -9,11 +9,9 @@ import { SCHEMAS, findRecords } from "../../lib/blocks/gateway";
 import { clientSlug } from "../clients/useClients";
 import { useDeleteProject } from "./useProjects";
 import type { ProjectRecord } from "./useProjects";
+import { TaskBoard } from "../tasks/TaskBoard";
 import "./ProjectDetailScreen.css";
 
-const COLUMNS = ["Backlog", "In progress", "Review", "Done"] as const;
-
-type TaskRow = { ItemId: string; title: string; status: string; assigneeName?: string };
 type TimeRow = { ItemId: string; minutes: number; personName?: string; taskId?: string };
 
 function formatDate(value?: string): string {
@@ -43,11 +41,6 @@ export function ProjectDetailScreen({
   const canEdit = user.isAdmin || user.isEmployee;
   const canRemove = user.isAdmin;
 
-  const tasks = useQuery({
-    enabled: !!project.ItemId,
-    queryKey: ["data", "project-detail", "tasks", project.ItemId],
-    queryFn: () => findRecords<TaskRow>(SCHEMAS.Task, ["title", "status", "assigneeName"], { filter: { projectId: project.ItemId }, pageSize: 500 })
-  });
   const entries = useQuery({
     enabled: !!project.ItemId && !user.isClient,
     queryKey: ["data", "project-detail", "time", project.ItemId],
@@ -58,16 +51,6 @@ export function ProjectDetailScreen({
     queryKey: ["data", "project-detail", "invoices", project.ItemId],
     queryFn: () => findRecords<Record<string, unknown>>(SCHEMAS.Invoice, ["number", "total", "status"], { filter: { projectId: project.ItemId }, pageSize: 200 })
   });
-
-  const tasksByColumn = useMemo(() => {
-    const groups: Record<string, TaskRow[]> = { Backlog: [], "In progress": [], Review: [], Done: [] };
-    for (const task of tasks.data?.items ?? []) {
-      const key = (COLUMNS as readonly string[]).includes(task.status) ? task.status : "Backlog";
-      const bucket = groups[key];
-      if (bucket) bucket.push(task); else (groups.Backlog as TaskRow[]).push(task);
-    }
-    return groups;
-  }, [tasks.data]);
 
   const totalMinutes = (entries.data?.items ?? []).reduce((sum, entry) => sum + (entry.minutes || 0), 0);
 
@@ -136,39 +119,7 @@ export function ProjectDetailScreen({
                 </div>
               </div>
 
-              <section className="pj-section">
-                <div className="pj-section-head">
-                  <h2 className="ds-h2">{t("projects.boardTitle")}</h2>
-                </div>
-                {tasks.isLoading ? (
-                  <p className="ds-text ds-muted">{t("common.loading")}</p>
-                ) : tasks.isError ? (
-                  <p className="ds-text">{t("projects.tasksError")}</p>
-                ) : (
-                  <div className="pj-board">
-                    {COLUMNS.map((column) => (
-                      <div className="pj-column" key={column}>
-                        <div className="pj-column-head">
-                          <span>{column}</span>
-                          <span className="pj-column-count">{tasksByColumn[column]?.length ?? 0}</span>
-                        </div>
-                        <div className="pj-column-body">
-                          {(tasksByColumn[column] ?? []).length === 0 ? (
-                            <p className="pj-column-empty">{t("projects.noTasks")}</p>
-                          ) : (
-                            (tasksByColumn[column] ?? []).map((task) => (
-                              <div key={task.ItemId} className="pj-card">
-                                <span className="pj-card-title">{task.title}</span>
-                                {task.assigneeName ? <span className="pj-card-meta">{task.assigneeName}</span> : null}
-                              </div>
-                            ))
-                          )}
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                )}
-              </section>
+              <TaskBoard projectId={project.ItemId} projectName={project.name} />
 
               {!user.isClient ? (
                 <section className="pj-section">

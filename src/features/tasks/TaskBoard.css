@@ -1,0 +1,43 @@
+.tb-section { position: relative; }
+.tb-filters { margin-bottom: calc(12px * var(--space-scale, 1)); flex-wrap: wrap; }
+.tb-search { flex: 1 1 220px; max-width: 320px; }
+.tb-board { align-items: start; }
+.tb-column {
+  border: 1px solid hsl(var(--border));
+  border-radius: var(--radius);
+  background: hsl(var(--card));
+  display: flex;
+  flex-direction: column;
+  min-height: 140px;
+  transition: background 120ms, border-color 120ms;
+}
+.tb-column-drop { border-color: hsl(var(--foreground) / 0.35); }
+.tb-card {
+  cursor: pointer;
+  gap: 6px;
+  text-align: left;
+}
+.tb-card-drag { cursor: grab; }
+.tb-card-drag:active { cursor: grabbing; }
+.tb-card:focus-visible { outline: 2px solid hsl(var(--primary)); outline-offset: 2px; }
+.tb-card-top { display: flex; align-items: center; gap: 6px; justify-content: space-between; }
+.tb-billable {
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: hsl(var(--muted-foreground));
+}
+.tb-card-title { line-height: 1.3; }
+.tb-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 11.5px;
+  color: hsl(var(--muted-foreground));
+}
+.tb-assignee { display: inline-flex; align-items: center; gap: 6px; min-width: 0; }
+.tb-due { font-family: var(--font-mono, ui-monospace, monospace); white-space: nowrap; }
+.tb-overdue { color: hsl(var(--danger)); display: inline-flex; align-items: center; gap: 4px; }
+.tb-overdue-label { font-weight: 700; font-size: 10px; text-transform: uppercase; letter-spacing: 0.05em; }

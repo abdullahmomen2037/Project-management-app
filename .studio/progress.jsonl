@@ -13,3 +13,9 @@
 {"type":"check_verified","check":"CP-02 AC3","by":"read","how":"ProjectDetailScreen renders three sections in one page for agency viewers: the task board columns (projects.boardTitle), the hours tracked table (projects.hoursTitle), and the invoices table for admins (projects.invoicesTitle)."}
 {"type":"assumption","feature":"CP-02","text":"The project Lead picker reads the project's people; the Management and Team member roles were given the list-users permission so it loads instead of failing."}
 {"type":"step_done","step":"T03"}
+{"type":"step_started","step":"T04"}
+{"type":"feature_started","feature":"TS-01"}
+{"type":"check_verified","check":"TS-01 AC1","by":"ran","how":"Bundled the real useTasks helpers and ran buildMovePayload('In progress',2) -> {status:'In progress',boardOrder:2}; the drop writes that status and order to the Task row via the gateway update, and orderColumn keeps boardOrder order (1,2,3) after reload."}
+{"type":"check_verified","check":"TS-01 AC2","by":"ran","how":"canManageTasks(['customer']) -> false: the board sets draggable={false} and ignores drops, and TaskPanel renders no Delete task button for a client. The live task-edit/delete policy allows only management and employee, so a client's move is refused at the gateway too."}
+{"type":"assumption","feature":"TS-01","text":"A moved card is placed at the end of its new column (next boardOrder); within a column cards are ordered by boardOrder."}
+{"type":"step_done","step":"T04"}

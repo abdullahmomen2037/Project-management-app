@@ -7,3 +7,9 @@ Fresh every run. One section per feature this run builds, starting from the plan
 - **Blocks work**: reads and writes the existing `Client` rows through the Data Gateway (list, insert, update). Access already deployed: read and write for Management and Team member, edit and delete for Management only, so a client (customer role) never sees the agency's client list. The Clients sidebar item is shown only to the agency side (`canSeeAgency`), and the route is guarded by Management/Team member.
 - **The plan left out**: nothing new in Blocks; the record type and its access rules from the earlier run are reused as they are. The client page's invoice list is read from `Invoice` (admin-only) and its projects from `Project`.
 - **Skills**: blocks-data-gateway-crud (records through `src/lib/blocks/gateway.ts`); this app's own look kit for the not-yet-designed Clients screens (no Client design exists, so they follow `.studio/look.json` and the `ds-*` kit).
+
+## TS-01 Task board (T04)
+
+- **Blocks work**: reads and writes the existing `Task` rows for one project (title, status, assignee, due date, priority, billable, description, boardOrder) through the Data Gateway; a drag/drop calls update with the new status and board order. Access already deployed: read is agency plus a client limited to their own organization, write/edit for Management and Team member, so a client's board is read only and a client can move nothing. The assignee picker reads project people (the Management and Team member roles hold `blocks-iam::iam::users` from T03).
+- **The plan left out**: nothing new in Blocks; the record type and its rules are reused. The board lives inside the project page from T03.
+- **Skills**: blocks-data-gateway-crud (records through `src/lib/blocks/gateway.ts`); this app's own look kit for the board, which has no separate design.
