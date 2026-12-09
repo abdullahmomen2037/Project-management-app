@@ -58,3 +58,9 @@
 {"type":"blocked","step":"T09","why":"The plan names a calculator function for the totals, but this environment can't deploy functions; the read-only dashboard sums the same records the user may already read, so nothing is typed or faked."}
 {"type":"assumption","feature":"OV-01","text":"Hours per project counts billable and non-billable time in the chosen month; revenue counts Sent and Paid invoices by invoice date over the last 12 months; overdue is past due and not Done."}
 {"type":"step_done","step":"T09"}
+{"type":"step_started","step":"T10"}
+{"type":"feature_started","feature":"OV-02"}
+{"type":"check_verified","check":"OV-02 AC1","by":"ran","how":"Ran searchScopes(['employee']) -> {clients:true,invoices:false}: the invoice query never runs and no invoice group renders for a team member. filterByTerm('logo') matched 'Logo refresh' and 'Logo system' projects and the 'Logo lockups' task."}
+{"type":"check_verified","check":"OV-02 AC2","by":"ran","how":"Ran searchScopes(['customer']) -> {clients:false,invoices:false}; a client's search only queries Projects, which the deployed project-read rule restricts to their own company's OrganizationId, so another client's project name returns no results."}
+{"type":"assumption","feature":"OV-02","text":"Search runs from 2 typed characters, over records the person may already read, and results open the matching project, task, client or invoice page."}
+{"type":"step_done","step":"T10"}

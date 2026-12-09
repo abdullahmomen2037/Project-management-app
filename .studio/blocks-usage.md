@@ -31,3 +31,9 @@ Fresh every run. One section per feature this run builds, starting from the plan
 - **Blocks work**: reads `TimeEntry` (minutes, entryDate, projectId) for hours per project for the chosen month, `Invoice` (total, invoiceDate, status) for revenue per month over the last 12 months (Admin only), and `Task` (title, status, dueDate, assignee, projectId) for overdue tasks, all through the Data Gateway. Access: management and team members read time and tasks across projects; only management reads invoices, so a team member never sees revenue; a client cannot open the Dashboard. The plan's calculator function cannot be deployed in this environment, so the read-only totals are summed from the same records the screen already reads.
 - **The plan left out**: a function for the totals is named but cannot deploy here; the dashboard is a read-only view of records the person may already read, so it draws from them directly and nothing is stored.
 - **Skills**: blocks-data-gateway-crud (records through `src/lib/blocks/gateway.ts`); this app's own look kit.
+
+## OV-02 Search and filters (T10)
+
+- **Blocks work**: one search box reads Projects (name/clientName), Tasks (title), Clients (company/contact) and, for Admins only, Invoices (number) through the Data Gateway; each query only returns records the deployed access rules already let that person read, so a client's search over their own company's projects and invoices can never surface another company's records, and a team member never gets invoices. List filters on Projects, Clients and the task board narrow what is shown; Clear filters resets them.
+- **The plan left out**: nothing new in Blocks; search is read-only over the existing types and their rules.
+- **Skills**: blocks-data-gateway-crud (records through `src/lib/blocks/gateway.ts`); this app's own look kit.

@@ -45,6 +45,8 @@ Owner-facing build record. One line per item; each Blocks item names the skill `
 - [x] T09 Hours per project, revenue per month, overdue tasks (blocks-data-gateway-crud)
 - [x] T09 Month picker; revenue hidden from team members (blocks-data-gateway-crud)
 - [x] T09 Dashboard route, sidebar link, clients blocked (blocks-data-gateway-crud)
-- [ ] T10 Search and filters (blocks-data-gateway-crud)
+- [x] T10 Top-bar search over projects, tasks, clients, invoices (blocks-data-gateway-crud)
+- [x] T10 Role-scoped search: no invoices for team, own company for client (blocks-data-gateway-crud)
+- [x] T10 List filters on Projects, Clients and board (blocks-data-gateway-crud)
 
 - [x] Check and build app

@@ -8,6 +8,7 @@ import { useSessionUser } from "../../features/auth/useSessionUser";
 import { canSeeClients } from "../../features/clients/clientRules";
 import { NotificationBell } from "../../features/notifications/NotificationBell";
 import { RunningTimerClock } from "../../features/time/RunningTimerClock";
+import { GlobalSearch } from "../../features/search/GlobalSearch";
 
 export function HeaderPart({ onNavigate }: { onNavigate?: (path: string) => void }) {
   const { user } = useSessionUser();
@@ -75,57 +76,7 @@ export function HeaderPart({ onNavigate }: { onNavigate?: (path: string) => void
             <span className="ds-brand-text">Project management app</span>
           </a>
           <div className="tt-context">
-            <details className="ds-menu tt-search ds-only-wide">
-              <summary className="ds-input ds-input-sm" aria-label="Search" style={{ listStyle: "none", cursor: "text", display: "flex", alignItems: "center", color: "hsl(var(--muted-foreground))" }}>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" width="16" height="16" style={{ marginRight: "8px" }}>
-                  <circle cx="11" cy="11" r="7" />
-                  <path d="m20 20-3.5-3.5" />
-                </svg>
-                {" "}
-                <span data-sample="">Search projects, tasks, clients</span>
-              </summary>
-              <div className="ds-menu-list" style={{ width: "420px" }}>
-                <div style={{ padding: "calc(8px * var(--space-scale, 1)) calc(12px * var(--space-scale, 1))" }}>
-                  <input className="ds-input ds-input-sm" type="search" placeholder="Search projects, tasks, clients" aria-label="Search projects, tasks, clients" />
-                </div>
-                <div className="ds-label-caps" style={{ padding: "calc(8px * var(--space-scale, 1)) calc(12px * var(--space-scale, 1)) 4px" }}>Projects</div>
-                <a href="/project-detail" data-goto="project-detail" onClick={goTo("/project-detail")}>
-                  <b data-sample="Project#1.name">Harbor rebrand</b>
-                  {" "}
-                  <span className="ds-muted" style={{ fontSize: "12px" }} data-sample="Client#1.companyName">Northwind Coffee</span>
-                </a>
-                {" "}
-                <a href="/project-detail" data-goto="project-detail" onClick={goTo("/project-detail")}>
-                  <b data-sample="Project#4.name">Aster packaging system</b>
-                  {" "}
-                  <span className="ds-muted" style={{ fontSize: "12px" }} data-sample="Client#3.companyName">Aster Goods</span>
-                </a>
-                <div className="ds-label-caps" style={{ padding: "calc(8px * var(--space-scale, 1)) calc(12px * var(--space-scale, 1)) 4px" }}>Tasks</div>
-                <a href="/project-detail" data-goto="project-detail" onClick={goTo("/project-detail")}>
-                  <b data-sample="Task#3.title">Logo lockups for the new identity</b>
-                  {" "}
-                  <span className="ds-muted" style={{ fontSize: "12px" }}>In progress</span>
-                </a>
-                {" "}
-                <a href="/project-detail" data-goto="project-detail" onClick={goTo("/project-detail")}>
-                  <b data-sample="Task#12.title">Packaging dielines proof</b>
-                  {" "}
-                  <span className="ds-muted" style={{ fontSize: "12px" }}>Review</span>
-                </a>
-                <div className="ds-label-caps" style={{ padding: "calc(8px * var(--space-scale, 1)) calc(12px * var(--space-scale, 1)) 4px" }}>Clients</div>
-                <a href="/client-detail" data-goto="client-detail" onClick={goTo("/client-detail")}>
-                  <b data-sample="Client#1.companyName">Northwind Coffee</b>
-                  {" "}
-                  <span className="ds-muted" style={{ fontSize: "12px" }} data-sample="Client#1.contactName">Elena Marsh</span>
-                </a>
-                <div className="ds-label-caps" style={{ padding: "calc(8px * var(--space-scale, 1)) calc(12px * var(--space-scale, 1)) 4px" }}>Invoices</div>
-                <a href="/invoice-detail" data-goto="invoice-detail" onClick={goTo("/invoice-detail")}>
-                  <b style={{ fontFamily: "var(--font-mono, ui-monospace, Menlo, monospace)" }} data-sample="Invoice#1.number">2026-014</b>
-                  {" "}
-                  <span className="ds-muted" style={{ fontSize: "12px" }}>Sent</span>
-                </a>
-              </div>
-            </details>
+            <GlobalSearch onNavigate={onNavigate} />
             <RunningTimerClock />
           </div>
           <div className="tt-right">
@@ -165,9 +116,9 @@ export function HeaderPart({ onNavigate }: { onNavigate?: (path: string) => void
               </summary>
               <div className="ds-menu-list">
                 <div className="tt-menu-meta">
-                  <b style={{ fontSize: "13px", display: "block" }} data-sample="me.name">Mara Cole</b>
+                  <b style={{ fontSize: "13px", display: "block" }}>{user.name || "Signed in"}</b>
                   {" "}
-                  <span className="ds-muted" style={{ fontSize: "12px" }} data-sample="me.role">Admin</span>
+                  <span className="ds-muted" style={{ fontSize: "12px" }}>{user.isAdmin ? "Admin" : user.isEmployee ? "Team member" : user.isClient ? "Client" : ""}</span>
                 </div>
                 <a href="/sign-in" data-goto="sign-in" onClick={goTo("/sign-in")}>Sign out</a>
               </div>

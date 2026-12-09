@@ -303,6 +303,11 @@ export const defaultDictionary = {
   "dashboard.revenueTitle": "Revenue per month",
   "dashboard.overdueTitle": "Overdue tasks",
   "dashboard.overdueEmpty": "No overdue tasks. Everything is on time.",
+  "search.label": "Search",
+  "search.placeholder": "Search projects, tasks, clients",
+  "search.placeholderAdmin": "Search projects, tasks, clients, invoices",
+  "search.tasks": "Tasks",
+  "search.noMatches": "Nothing matched. Try fewer words.",
 } as const;
 
 export type TranslationKey = keyof typeof defaultDictionary;
