@@ -1,31 +1,32 @@
 {
-  "plan": 2,
-  "title": "Sign out ends the session",
+  "plan": 3,
+  "title": "Save Task Not working",
   "buildNow": [
-    "T11"
+    "T12"
   ],
   "steps": [
     {
-      "key": "T11",
-      "title": "Sign out ends the session",
+      "key": "T12",
+      "title": "Save Task Not working",
       "covers": [
-        "AC-01"
+        "TS-01"
       ],
       "redraws": null,
-      "doneWhen": "The app does what the owner asked: signout not working properly",
+      "doneWhen": "The app does what the owner asked: Save Task Not working",
       "built": false
     }
   ],
   "features": [
     {
-      "key": "AC-01",
-      "name": "Sign in and roles",
-      "area": "Access",
+      "key": "TS-01",
+      "name": "Task board",
+      "area": "Tasks",
       "change": "change",
       "checks": [
-        "AC-01 AC1",
-        "AC-01 AC2",
-        "AC-01 AC3"
+        "TS-01 AC1",
+        "TS-01 AC2",
+        "TS-01 AC3",
+        "TS-01 AC4"
       ]
     }
   ]

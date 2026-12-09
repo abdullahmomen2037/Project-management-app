@@ -1,20 +1,19 @@
-# Plan 2 · Sign out ends the session
+# Plan 3 · Save Task Not working
 
-Signing out now ends the session at once and takes people back to the hosted sign-in page. Old addresses and the back button show the sign-in page, not app screens.
+Saving an edited task now sticks. The panel has one **Save task** button for new tasks and edits, it shows 'Task saved.', closes, and the card already shows the new title, assignee, due date, priority and billable flag without a reload. Reopening the card shows the same values, and clearing the title is refused with 'Title is required.'
 
 **What this plan does**
-- Changes AC-01 Sign in and roles
+- Changes TS-01 Task board
 
 **Built with (Blocks)**: what the plan says each feature uses and why. `.studio/blocks-usage.md` starts from these lines: keep each, and add what a feature needs that they miss.
-- AC-01 Sign in and roles
-  - sign-in: Signs people in on the hosted page and sends them back to the app.
-  - roles: Keeps the agency side and the client portal apart.
-  - customer companies: Each client company holds its own people and its own records.
+- TS-01 Task board
+  - records: Keeps each task with its column, assignee, due date and priority.
+  - roles: Makes the client's board read only.
 
 **Build steps**
-- [ ] **T11 Sign out ends the session** — Covers AC-01 (Sign in and roles). Done when The app does what the owner asked: signout not working properly
+- [ ] **T12 Save Task Not working** — Covers TS-01 (Task board). Done when The app does what the owner asked: Save Task Not working
 
-Build now: T11
+Build now: T12
 
 ## The project
 

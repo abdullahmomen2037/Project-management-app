@@ -1,6 +1,0 @@
-{"type":"step_started","step":"T11"}
-{"type":"feature_started","feature":"AC-01"}
-{"type":"check_verified","check":"AC-01 AC3","by":"ran","how":"Ran the app auth module: sign-out called the platform logout once, cleared cached tokens, and the session check then returned none (so guards send to sign-in); printed {\"logoutCalled\":1,\"accessTokenCleared\":true,\"refreshTokenCleared\":true,\"sessionClaimsAfter\":\"none\"}"}
-{"type":"check_verified","check":"AC-01 AC1","by":"read","how":"Sign-in still goes through hosted redirect and CallbackPage; unchanged this step, Projects lands after sign-in."}
-{"type":"check_verified","check":"AC-01 AC2","by":"read","how":"Home/RequireRole show NotAllowedScreen with the invited-people message when a person has none of the three roles; unchanged this step."}
-{"type":"step_done","step":"T11"}
