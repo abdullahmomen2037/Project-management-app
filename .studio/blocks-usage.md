@@ -37,3 +37,16 @@ Fresh every run. One section per feature this run builds, starting from the plan
 - **Blocks work**: one search box reads Projects (name/clientName), Tasks (title), Clients (company/contact) and, for Admins only, Invoices (number) through the Data Gateway; each query only returns records the deployed access rules already let that person read, so a client's search over their own company's projects and invoices can never surface another company's records, and a team member never gets invoices. List filters on Projects, Clients and the task board narrow what is shown; Clear filters resets them.
 - **The plan left out**: nothing new in Blocks; search is read-only over the existing types and their rules.
 - **Skills**: blocks-data-gateway-crud (records through `src/lib/blocks/gateway.ts`); this app's own look kit.
+
+## IN-01 Invoices from billable hours (T13: invoice creation works)
+
+**Blocks work**
+- roles: Management may open Invoices and create, edit and delete them; the `blocks-iam::iam::invoices` permission gates the invoice forms' create, edit and delete controls. Team members keep none; a client keeps read-only.
+- records: the Invoice record type is written straight from the app by signed-in Management, with each amount and the total worked out from the project's unbilled billable time and the client's hourly rate in the same save, so a total is never typed and a create either lands complete or not at all.
+- customer companies: read access stays Custom, so a client sees only their own company's invoices and changes nothing; Management sees all.
+
+**The plan left out**: a separate invoice calculator service (the plan's earlier "calculator" function). The platform here can't build or run functions, so the app itself works out the amounts at save time, which is what the plan now describes anyway. Nothing else.
+
+**Skills**: `blocks-data-gateway-crud` (app-side create/save/batch time-entry locking), `blocks-iam-access-control` (Management permission for invoice create/edit/delete).
+
+**Limit**: a cancel of a half-made invoice would need a delete-and-restore of its time entries; none is needed because only finished records are written and the amount is never left for a later step.

@@ -1,14 +1,10 @@
 import { useState } from "react";
 import { Modal } from "../../shared/ui/Modal";
 import { useT } from "../../lib/i18n/LocalizationProvider";
-import { useUnbilledMinutes, useCreateInvoice, formatMoney } from "./useInvoices";
+import { gatewayDate, useUnbilledMinutes, useCreateInvoice, invoiceAmounts, formatMoney } from "./useInvoices";
 
 function todayIso(): string {
   return new Date().toISOString().slice(0, 10);
-}
-
-function formatHoursFromMinutes(minutes: number): string {
-  return (minutes / 60).toFixed(2);
 }
 
 export function CreateInvoiceDialog({
@@ -34,10 +30,10 @@ export function CreateInvoiceDialog({
   const [invoiceDate, setInvoiceDate] = useState(todayIso());
   const [dueDate, setDueDate] = useState(todayIso());
   const [error, setError] = useState<string | undefined>();
-  const [busy, setBusy] = useState(false);
 
   const minutes = unbilled.data ?? 0;
   const noHours = unbilled.isSuccess && minutes <= 0;
+  const preview = invoiceAmounts(Number(minutes), rate);
 
   async function submit() {
     setError(undefined);
@@ -49,7 +45,6 @@ export function CreateInvoiceDialog({
       setError(t("invoices.errDateOrder"));
       return;
     }
-    setBusy(true);
     try {
       const id = await createInvoice.mutateAsync({
         projectId,
@@ -57,19 +52,16 @@ export function CreateInvoiceDialog({
         clientName,
         projectName,
         rate,
-        invoiceDate: new Date(`${invoiceDate}T00:00:00.000Z`).toISOString(),
-        dueDate: new Date(`${dueDate}T00:00:00.000Z`).toISOString()
+        invoiceDate: gatewayDate(invoiceDate),
+        dueDate: gatewayDate(dueDate)
       });
       if (id) onCreated(id);
       onClose();
     } catch (err) {
       const message = err instanceof Error ? err.message : "";
       if (message === "no-unbilled-hours") setError(t("invoices.noHours"));
-      else if (message === "no-calculator") setError(t("invoices.calculatorUnavailable"));
       else setError(t("invoices.createFailed"));
       console.error(err);
-    } finally {
-      setBusy(false);
     }
   }
 
@@ -78,11 +70,15 @@ export function CreateInvoiceDialog({
       <div className="ds-form">
         <div className="inv-summary">
           <span className="inv-summary-label">{t("invoices.unbilledHours")}</span>
-          <b className="inv-summary-value">{formatHoursFromMinutes(minutes)}</b>
+          <b className="inv-summary-value">{preview.hours.toFixed(2)}</b>
         </div>
         <div className="inv-summary">
           <span className="inv-summary-label">{t("invoices.colRate")}</span>
           <b className="inv-summary-value">{formatMoney(rate)}</b>
+        </div>
+        <div className="inv-summary">
+          <span className="inv-summary-label">{t("invoices.colAmount")}</span>
+          <b className="inv-summary-value">{formatMoney(preview.amount)}</b>
         </div>
         <div className="ds-form-row">
           <div className="ds-field">
@@ -98,7 +94,9 @@ export function CreateInvoiceDialog({
         {error ? <div className="ds-notice ds-notice-danger" role="alert">{error}</div> : null}
         <div className="ds-form-actions">
           <button className="ds-btn ds-btn-secondary" type="button" onClick={onClose}>{t("common.cancel")}</button>
-          <button className="ds-btn" type="button" onClick={() => void submit()} disabled={busy || noHours}>{busy ? t("common.saving") : t("invoices.create")}</button>
+          <button className="ds-btn" type="button" onClick={() => void submit()} disabled={createInvoice.isPending || noHours}>
+            {createInvoice.isPending ? t("common.saving") : t("invoices.create")}
+          </button>
         </div>
       </div>
     </Modal>

@@ -274,7 +274,6 @@ export const defaultDictionary = {
   "invoices.grandTotal": "Total",
   "invoices.noHours": "There are no unbilled hours on this project.",
   "invoices.errDateOrder": "The due date cannot be before the invoice date.",
-  "invoices.calculatorUnavailable": "Invoices can't be created yet: the invoice calculator isn't available on this environment.",
   "invoices.createFailed": "The invoice could not be created. Try again.",
   "invoices.createTitle": "Create invoice",
   "invoices.create": "Create invoice",

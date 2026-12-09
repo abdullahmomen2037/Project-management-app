@@ -54,3 +54,9 @@ Owner-facing build record. One line per item; each Blocks item names the skill `
 - [x] Fix edit save payload: billable and due date on update (blocks-data-gateway-crud)
 - [x] Show "Task saved." and refresh card after save (this app)
 - [x] Check and build app
+
+## Invoice creation works (T13)
+
+- [x] Create invoice in the app: amounts and total from hours and rate (blocks-data-gateway-crud)
+- [x] Give Management the invoice form's create, edit and delete permission (blocks-iam-access-control)
+- [x] Check and build app

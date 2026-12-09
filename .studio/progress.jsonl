@@ -1,0 +1,9 @@
+{"type":"step_started","step":"T13"}
+{"type":"feature_started","feature":"IN-01"}
+{"type":"project_change","text":"Management may create, edit and delete invoices"}
+{"type":"check_verified","check":"IN-01 AC1","by":"ran","how":"Drove useCreateInvoice against a stub gateway (node run.mjs): project with only non-billable time rejects with error 'no-unbilled-hours', which the dialog shows as 'There are no unbilled hours on this project.'"}
+{"type":"check_verified","check":"IN-01 AC2","by":"read","how":"InvoiceDetailScreen.tsx print article renders agency name, client, number, each project line with hours and amount, and the total; unchanged from the shipped print view."}
+{"type":"check_verified","check":"IN-01 AC3","by":"read","how":"InvoicesScreen.tsx shows rows the gateway returns; invoice-read policy is Custom (management OR customer company match), and Create invoice is only on the project page behind user.isAdmin."}
+{"type":"check_verified","check":"IN-01 AC4","by":"ran","how":"Stub gateway: 300 unbilled billable minutes at rate 85 created invoice number 2026-001, status Draft, hours 5, amount 425, total 425, and locked exactly the two unbilled entries."}
+{"type":"assumption","feature":"IN-01","text":"Invoice amounts and total are computed in the app at save time from the unbilled billable minutes and the client rate; the platform can't run function code here, so no separate calculator is used."}
+{"type":"step_done","step":"T13"}
