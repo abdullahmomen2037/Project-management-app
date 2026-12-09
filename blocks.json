@@ -7,5 +7,11 @@
   "data": {
     "schemas": "blocks/data/schemas",
     "rules": "blocks/data/rules.json"
+  },
+  "repo": {
+    "branch": "main",
+    "fullName": "abdullahmomen2037/Project-management-app",
+    "provider": "github",
+    "url": "https://github.com/abdullahmomen2037/Project-management-app"
   }
 }
