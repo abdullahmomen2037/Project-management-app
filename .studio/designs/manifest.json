@@ -1,5 +1,5 @@
 {
-  "plan": 1,
+  "plan": 2,
   "screens": [
     {
       "key": "projects",
@@ -21,7 +21,7 @@
         "sign-in"
       ],
       "file": "screens/projects.html",
-      "changedByThisPlan": true,
+      "changedByThisPlan": false,
       "situations": [
         {
           "name": "empty",
@@ -48,7 +48,7 @@
       "parts": [],
       "links": [],
       "file": "parts/header.html",
-      "changedByThisPlan": true
+      "changedByThisPlan": false
     },
     {
       "key": "sidebar",
@@ -59,7 +59,7 @@
       "parts": [],
       "links": [],
       "file": "parts/sidebar.html",
-      "changedByThisPlan": true
+      "changedByThisPlan": false
     }
   ]
 }

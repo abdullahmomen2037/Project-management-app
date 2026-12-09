@@ -1,222 +1,31 @@
 {
-  "plan": 1,
-  "title": "First version",
+  "plan": 2,
+  "title": "Sign out ends the session",
   "buildNow": [
-    "T02",
-    "T03",
-    "T04",
-    "T05",
-    "T06",
-    "T07",
-    "T08",
-    "T09",
-    "T10"
+    "T11"
   ],
   "steps": [
     {
-      "key": "T01",
-      "title": "Sign in, roles and the client portal wall",
+      "key": "T11",
+      "title": "Sign out ends the session",
       "covers": [
         "AC-01"
       ],
       "redraws": null,
-      "doneWhen": "AC-01 AC1\u2013AC2 hold: an invited person signs in and lands on Projects; a person without a role sees the not-allowed message.",
-      "built": true
-    },
-    {
-      "key": "T02",
-      "title": "The clients screen",
-      "covers": [
-        "CP-01"
-      ],
-      "redraws": null,
-      "doneWhen": "CP-01 AC1\u2013AC3 hold: a client can be added, the duplicate name is refused, and Clients is hidden from a client.",
-      "built": false
-    },
-    {
-      "key": "T03",
-      "title": "The projects screen",
-      "covers": [
-        "CP-02"
-      ],
-      "redraws": null,
-      "doneWhen": "CP-02 AC1\u2013AC3 hold: a project is created for a client, bad dates are refused, and a client sees only their own projects.",
-      "built": false
-    },
-    {
-      "key": "T04",
-      "title": "The task board with drag and drop",
-      "covers": [
-        "TS-01"
-      ],
-      "redraws": null,
-      "doneWhen": "TS-01 AC1\u2013AC2 hold: a card moves between columns and stays there, and a client\u0027s board is read only.",
-      "built": false
-    },
-    {
-      "key": "T05",
-      "title": "Task comments and the bell",
-      "covers": [
-        "TS-02",
-        "NT-01"
-      ],
-      "redraws": null,
-      "doneWhen": "TS-02 and NT-01 checks hold: a comment posts and appears in order, and assigning a task gives the assignee 1 unread.",
-      "built": false
-    },
-    {
-      "key": "T06",
-      "title": "The timer and time on tasks",
-      "covers": [
-        "TM-01"
-      ],
-      "redraws": null,
-      "doneWhen": "TM-01 AC1\u2013AC2 hold: a stopped timer saves 0:25 on the task, and a second timer is refused.",
-      "built": false
-    },
-    {
-      "key": "T07",
-      "title": "Weekly timesheets",
-      "covers": [
-        "TM-02"
-      ],
-      "redraws": null,
-      "doneWhen": "TM-02 AC1\u2013AC2 hold: the week shows totals per day and per project, and future weeks refuse time.",
-      "built": false
-    },
-    {
-      "key": "T08",
-      "title": "Invoices from billable hours",
-      "covers": [
-        "IN-01"
-      ],
-      "redraws": null,
-      "doneWhen": "IN-01 AC1\u2013AC3 hold: an invoice totals the unbilled hours, Print gives the full invoice page, and a client sees only their own.",
-      "built": false
-    },
-    {
-      "key": "T09",
-      "title": "The dashboard",
-      "covers": [
-        "OV-01"
-      ],
-      "redraws": null,
-      "doneWhen": "OV-01 AC1\u2013AC2 hold: hours, revenue and overdue tasks all show, and a team member sees no revenue.",
-      "built": false
-    },
-    {
-      "key": "T10",
-      "title": "Search and filters",
-      "covers": [
-        "OV-02"
-      ],
-      "redraws": null,
-      "doneWhen": "OV-02 AC1\u2013AC2 hold: search finds by name and never returns another client\u0027s records.",
+      "doneWhen": "The app does what the owner asked: signout not working properly",
       "built": false
     }
   ],
   "features": [
     {
-      "key": "CP-01",
-      "name": "Clients",
-      "area": "Clients and projects",
-      "change": "add",
+      "key": "AC-01",
+      "name": "Sign in and roles",
+      "area": "Access",
+      "change": "change",
       "checks": [
-        "CP-01 AC1",
-        "CP-01 AC2",
-        "CP-01 AC3"
-      ]
-    },
-    {
-      "key": "CP-02",
-      "name": "Projects",
-      "area": "Clients and projects",
-      "change": "add",
-      "checks": [
-        "CP-02 AC1",
-        "CP-02 AC2",
-        "CP-02 AC3"
-      ]
-    },
-    {
-      "key": "TS-01",
-      "name": "Task board",
-      "area": "Tasks",
-      "change": "add",
-      "checks": [
-        "TS-01 AC1",
-        "TS-01 AC2"
-      ]
-    },
-    {
-      "key": "TS-02",
-      "name": "Task comments",
-      "area": "Tasks",
-      "change": "add",
-      "checks": [
-        "TS-02 AC1",
-        "TS-02 AC2"
-      ]
-    },
-    {
-      "key": "TM-01",
-      "name": "Time tracking on tasks",
-      "area": "Time",
-      "change": "add",
-      "checks": [
-        "TM-01 AC1",
-        "TM-01 AC2"
-      ]
-    },
-    {
-      "key": "TM-02",
-      "name": "Weekly timesheets",
-      "area": "Time",
-      "change": "add",
-      "checks": [
-        "TM-02 AC1",
-        "TM-02 AC2"
-      ]
-    },
-    {
-      "key": "IN-01",
-      "name": "Invoices from billable hours",
-      "area": "Invoices",
-      "change": "add",
-      "checks": [
-        "IN-01 AC1",
-        "IN-01 AC2",
-        "IN-01 AC3"
-      ]
-    },
-    {
-      "key": "OV-01",
-      "name": "Dashboard",
-      "area": "Overview",
-      "change": "add",
-      "checks": [
-        "OV-01 AC1",
-        "OV-01 AC2"
-      ]
-    },
-    {
-      "key": "OV-02",
-      "name": "Search and filters",
-      "area": "Overview",
-      "change": "add",
-      "checks": [
-        "OV-02 AC1",
-        "OV-02 AC2"
-      ]
-    },
-    {
-      "key": "NT-01",
-      "name": "Assignment and comment notifications",
-      "area": "Notifications",
-      "change": "add",
-      "checks": [
-        "NT-01 AC1",
-        "NT-01 AC2"
+        "AC-01 AC1",
+        "AC-01 AC2",
+        "AC-01 AC3"
       ]
     }
   ]
