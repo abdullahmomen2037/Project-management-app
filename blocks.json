@@ -1,0 +1,11 @@
+{
+  "project": {
+    "tenantId": "Pe7612fb9f26941d1843181a0bb647d3d",
+    "apiUrl": "https://dev-api.blocksdevelopers.com",
+    "appDomain": ""
+  },
+  "data": {
+    "schemas": "blocks/data/schemas",
+    "rules": "blocks/data/rules.json"
+  }
+}

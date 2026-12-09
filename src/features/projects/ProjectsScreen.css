@@ -1,0 +1,151 @@
+/* Ported by Studio from the agreed design .studio/designs/screens/projects.html: its own CSS, as drawn, applied only inside
+   this screen. Change nothing here; the build flattens the wrapper for every browser. */
+:where(.studio-screen-projects) {
+  /* Tally: table first, black ink, mono figures */
+  .pr-page { padding-top: calc(24px * var(--space-scale, 1)); padding-bottom: calc(64px * var(--space-scale, 1)); }
+
+  .pr-head-eyebrow {
+    font-family: var(--font-mono, ui-monospace, "IBM Plex Mono", monospace);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: hsl(var(--muted-foreground));
+  }
+
+  /* The dense figures row: plain numbers split by vertical rules, never cards */
+  .pr-figures {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin-top: calc(20px * var(--space-scale, 1));
+    border-top: 1px solid hsl(var(--border));
+    padding-top: calc(16px * var(--space-scale, 1));
+  }
+  .pr-fig {
+    display: flex;
+    flex-direction: column;
+    gap: calc(4px * var(--space-scale, 1));
+    padding-left: calc(18px * var(--space-scale, 1));
+    border-left: 1px solid hsl(var(--border));
+    min-width: 0;
+  }
+  .pr-fig:first-child { padding-left: 0; border-left: 0; }
+  .pr-fig-label {
+    font-family: var(--font-mono, ui-monospace, "IBM Plex Mono", monospace);
+    font-size: 11px;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: hsl(var(--muted-foreground));
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .pr-fig-value {
+    font-family: var(--font-heading);
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+  .pr-fig-note {
+    font-size: 12px;
+    color: hsl(var(--muted-foreground));
+    white-space: nowrap;
+  }
+
+  /* Saved views sit directly on top of the table */
+  .pr-views { margin-top: calc(24px * var(--space-scale, 1)); }
+  .pr-views .ds-tab {
+    font-family: var(--font-mono, ui-monospace, "IBM Plex Mono", monospace);
+    font-size: 12px;
+    letter-spacing: 0.03em;
+  }
+
+  .pr-filters { margin-top: calc(12px * var(--space-scale, 1)); }
+  .pr-search { flex: 1 1 240px; max-width: 340px; }
+
+  .pr-tablecard { margin-top: calc(16px * var(--space-scale, 1)); }
+
+  /* Cell voices */
+  .pr-name { font-weight: 600; color: hsl(var(--foreground)); }
+  .pr-sub {
+    font-family: var(--font-mono, ui-monospace, "IBM Plex Mono", monospace);
+    font-size: 11.5px;
+    color: hsl(var(--muted-foreground));
+    margin-top: 2px;
+  }
+  .pr-mono {
+    font-family: var(--font-mono, ui-monospace, "IBM Plex Mono", monospace);
+    font-size: 12.5px;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .pr-num {
+    text-align: right;
+    font-family: var(--font-mono, ui-monospace, "IBM Plex Mono", monospace);
+    font-size: 12.5px;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .pr-due-late { display: inline-flex; align-items: center; gap: 6px; }
+  .pr-late-dot { width: 6px; height: 6px; border-radius: 50%; background: hsl(var(--danger)); display: inline-block; }
+
+  .pr-lead { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
+  .pr-lead-name { font-size: 13px; }
+
+  /* Running total under the selection */
+  .pr-sumbar {
+    display: flex;
+    align-items: center;
+    gap: calc(16px * var(--space-scale, 1));
+    padding: calc(10px * var(--space-scale, 1)) calc(16px * var(--space-scale, 1));
+    border-bottom: 1px solid hsl(var(--border));
+    background: hsl(var(--muted) / 0.6);
+    font-size: 13px;
+    flex-wrap: wrap;
+  }
+  .pr-sum-item { display: inline-flex; align-items: baseline; gap: 6px; }
+  .pr-sum-k {
+    font-family: var(--font-mono, ui-monospace, "IBM Plex Mono", monospace);
+    font-size: 11px;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: hsl(var(--muted-foreground));
+  }
+  .pr-sum-v {
+    font-family: var(--font-mono, ui-monospace, "IBM Plex Mono", monospace);
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+  }
+
+  .pr-foot {
+    display: flex;
+    align-items: center;
+    gap: calc(12px * var(--space-scale, 1));
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: calc(10px * var(--space-scale, 1)) calc(16px * var(--space-scale, 1));
+    border-top: 1px solid hsl(var(--border));
+    font-size: 12.5px;
+    color: hsl(var(--muted-foreground));
+    font-family: var(--font-mono, ui-monospace, "IBM Plex Mono", monospace);
+  }
+
+  /* Selected row: pale wash + black bar on the left edge */
+  .pr-row-sel > td { background: hsl(var(--muted) / 0.7); }
+  .pr-row-sel > td:first-child { box-shadow: inset 3px 0 0 hsl(var(--foreground)); }
+
+  .pr-link { color: hsl(var(--foreground)); text-decoration: none; border-bottom: 1px solid transparent; cursor: pointer; }
+  .pr-link:hover { border-bottom-color: hsl(var(--foreground)); }
+
+  .pr-amount-col { font-variant-numeric: tabular-nums; }
+
+  @media (max-width: 860px) {
+    .pr-figures { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: calc(16px * var(--space-scale, 1)); }
+    .pr-fig:nth-child(3) { padding-left: 0; border-left: 0; }
+  }
+  @media (max-width: 560px) {
+    .pr-fig-value { font-size: 24px; }
+    .pr-search { max-width: none; }
+  }
+}
