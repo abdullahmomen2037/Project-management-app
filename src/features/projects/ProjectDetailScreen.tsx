@@ -10,6 +10,7 @@ import { clientSlug } from "../clients/useClients";
 import { useDeleteProject } from "./useProjects";
 import type { ProjectRecord } from "./useProjects";
 import { TaskBoard } from "../tasks/TaskBoard";
+import { CreateInvoiceDialog } from "../invoices/CreateInvoiceDialog";
 import "./ProjectDetailScreen.css";
 
 type TimeRow = { ItemId: string; minutes: number; personName?: string; taskId?: string };
@@ -30,6 +31,15 @@ export function ProjectDetailScreen({
   const { user } = useSessionUser();
   const deleteProject = useDeleteProject();
   const [confirming, setConfirming] = useState(false);
+  const [creatingInvoice, setCreatingInvoice] = useState(false);
+  const clientRate = useQuery({
+    enabled: !!project.clientId,
+    queryKey: ["data", "client-rate", project.clientId],
+    queryFn: async () => {
+      const page = await findRecords<{ ItemId: string; defaultHourlyRate: number }>(SCHEMAS.Client, ["defaultHourlyRate"], { filter: { ItemId: project.clientId }, pageSize: 1 });
+      return page.items[0]?.defaultHourlyRate ?? 0;
+    }
+  });
   const [removeError, setRemoveError] = useState<string | undefined>();
 
   const goTo = (path: string) => (event: MouseEvent) => {
@@ -160,6 +170,7 @@ export function ProjectDetailScreen({
                 <section className="pj-section">
                   <div className="pj-section-head">
                     <h2 className="ds-h2">{t("projects.invoicesTitle")}</h2>
+                    <button className="ds-btn ds-btn-sm" type="button" onClick={() => setCreatingInvoice(true)}>{t("invoices.create")}</button>
                   </div>
                   <div className="ds-table-card">
                     {invoices.isError ? (
@@ -196,6 +207,17 @@ export function ProjectDetailScreen({
         </div>
       </main>
 
+      {creatingInvoice ? (
+        <CreateInvoiceDialog
+          projectId={project.ItemId}
+          projectName={project.name}
+          clientId={project.clientId}
+          clientName={project.clientName ?? ""}
+          rate={clientRate.data ?? 0}
+          onClose={() => setCreatingInvoice(false)}
+          onCreated={(invoiceId) => onNavigate?.(`/invoices/${invoiceId}`)}
+        />
+      ) : null}
       {confirming ? (
         <div className="modal-backdrop" role="presentation" onClick={() => setConfirming(false)}>
           <div className="modal" role="dialog" aria-modal="true" onClick={(event) => event.stopPropagation()}>

@@ -1,0 +1,11 @@
+.inv-page { padding-top: calc(24px * var(--space-scale, 1)); padding-bottom: calc(64px * var(--space-scale, 1)); }
+.inv-tablecard { margin-top: calc(16px * var(--space-scale, 1)); }
+.inv-num { font-family: var(--font-mono, ui-monospace, monospace); font-variant-numeric: tabular-nums; text-align: right; }
+.inv-link { color: hsl(var(--foreground)); font-weight: 600; }
+.inv-link:hover { text-decoration: underline; }
+.inv-sub { font-family: var(--font-mono, ui-monospace, monospace); font-size: 11px; color: hsl(var(--muted-foreground)); }
+.inv-total-row th { text-align: left; }
+.inv-create-card { margin-top: calc(16px * var(--space-scale, 1)); max-width: 560px; padding: calc(20px * var(--space-scale, 1)); background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: var(--radius); display: flex; flex-direction: column; gap: 12px; }
+.inv-summary { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: calc(10px * var(--space-scale, 1)); background: hsl(var(--muted) / 0.5); border-radius: var(--radius); }
+.inv-summary-label { font-family: var(--font-mono, ui-monospace, monospace); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: hsl(var(--muted-foreground)); }
+.inv-summary-value { font-family: var(--font-mono, ui-monospace, monospace); font-size: 16px; font-variant-numeric: tabular-nums; }

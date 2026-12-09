@@ -16,6 +16,9 @@ import { ProjectFormScreen } from "../../features/projects/ProjectFormScreen";
 import { ProjectDetailScreen } from "../../features/projects/ProjectDetailScreen";
 import { useProjects } from "../../features/projects/useProjects";
 import { TimesheetScreen } from "../../features/timesheet/TimesheetScreen";
+import { InvoicesScreen } from "../../features/invoices/InvoicesScreen";
+import { InvoiceDetailScreen } from "../../features/invoices/InvoiceDetailScreen";
+import { useInvoices } from "../../features/invoices/useInvoices";
 
 function useRoute() {
   const [path, setPath] = useState(() => window.location.pathname);
@@ -153,6 +156,36 @@ function ProjectDetailRoute({ itemId, onNavigate }: { itemId: string; onNavigate
   );
 }
 
+function InvoicesRoute({ onNavigate }: { onNavigate: (path: string) => void }) {
+  return (
+    <RequireAuth currentPath="/invoices" onNavigate={onNavigate}>
+      <RequireRole anyOf={["admin", "customer"]} onNavigate={onNavigate}>
+        <InvoicesScreen onNavigate={onNavigate} />
+      </RequireRole>
+    </RequireAuth>
+  );
+}
+
+function InvoiceDetailRoute({ itemId, onNavigate }: { itemId: string; onNavigate: (path: string) => void }) {
+  const invoices = useInvoices();
+  const all = invoices.data?.items ?? [];
+  const target = all.find((line) => line.ItemId === itemId);
+  const lines = target ? all.filter((line) => line.number === target.number) : [];
+  if (invoices.isLoading) {
+    return (<RequireAuth currentPath={itemId} onNavigate={onNavigate}><LoadingScreen /></RequireAuth>);
+  }
+  if (!target) {
+    return (<RequireAuth currentPath={itemId} onNavigate={onNavigate}><NotFoundPage onNavigate={onNavigate} /></RequireAuth>);
+  }
+  return (
+    <RequireAuth currentPath={itemId} onNavigate={onNavigate}>
+      <RequireRole anyOf={["admin", "customer"]} onNavigate={onNavigate}>
+        <InvoiceDetailScreen lines={lines} onNavigate={onNavigate} />
+      </RequireRole>
+    </RequireAuth>
+  );
+}
+
 export function AppRouter() {
   const { path, search, navigate } = useRoute();
   const query = new URLSearchParams(search);
@@ -203,6 +236,11 @@ export function AppRouter() {
       </RequireAuth>
     );
   }
+
+  if (path === "/invoices") return <InvoicesRoute onNavigate={navigate} />;
+
+  const invoiceMatch = path.match(/^\/invoices\/([^/]+)$/);
+  if (invoiceMatch) return <InvoiceDetailRoute itemId={decodeURIComponent(invoiceMatch[1] ?? "")} onNavigate={navigate} />;
 
   if (path === "/clients") return <ClientsListRoute onNavigate={navigate} />;
   if (path === "/clients/new") return <ClientFormRoute onNavigate={navigate} />;

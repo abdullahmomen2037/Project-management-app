@@ -38,7 +38,10 @@ Owner-facing build record. One line per item; each Blocks item names the skill `
 - [x] T07 Week view Monday to Sunday, day and project totals (blocks-data-gateway-crud)
 - [x] T07 Week arrows, Add time per day, future week refused (blocks-data-gateway-crud)
 - [x] T07 Admin views everyone; clients blocked (blocks-data-gateway-crud)
-- [ ] T08 Invoices from billable hours (blocks-data-gateway-crud, blocks-functions)
+- [x] T08 Invoice list, detail, print view (blocks-data-gateway-crud)
+- [x] T08 Create invoice dialog calling the calculator function (blocks-functions)
+- [x] T08 Send locks time, Mark as paid, Delete draft (blocks-data-gateway-crud)
+- [x] T08 Client sees own invoices, read only (blocks-data-gateway-crud)
 - [ ] T09 Dashboard (blocks-data-gateway-crud, blocks-functions)
 - [ ] T10 Search and filters (blocks-data-gateway-crud)
 

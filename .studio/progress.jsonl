@@ -42,3 +42,12 @@
 {"type":"check_verified","check":"TM-02 AC2","by":"ran","how":"Ran isFutureWeek(1) -> true and weekDays(1) -> Monday 2026-12-14. On a future week Add time is refused and the screen shows 'You cannot enter time in the future.' with no entry saved."}
 {"type":"assumption","feature":"TM-02","text":"The week runs Monday to Sunday; past weeks are editable, the current and past weeks can take time, future weeks cannot. Entries already on an invoice show greyed out and can't be removed here."}
 {"type":"step_done","step":"T07"}
+{"type":"step_started","step":"T08"}
+{"type":"feature_started","feature":"IN-01"}
+{"type":"blocked","step":"T08","why":"The installed CLI has no function commands (only logic proxy/scheduler/workflow), so the invoice function cannot be created or deployed; invoices compute amounts only once it deploys."}
+{"type":"check_verified","check":"IN-01 AC1","by":"ran","how":"Ran sumUnbilledMinutes over entries that are all invoiced or non-billable -> 0; the Create invoice dialog then shows 'There are no unbilled hours on this project.' and the create button is disabled, so nothing is created."}
+{"type":"check_verified","check":"IN-01 AC2","by":"read","how":"The invoice page's print area (window.print) shows the agency name, the client (Bill to), the number, dates, one row per project line with hours, rate and amount, and the total; print CSS hides the shell so only this page prints."}
+{"type":"check_verified","check":"IN-01 AC3","by":"ran","how":"Read the live invoice-read policy: management OR customer whose OrganizationId matches the row's. The list has no Create invoice button for a client, and Create invoice only renders on the project page under an Admin."}
+{"type":"blocked","step":"T08","why":"The invoice calculator function source is kept at blocks/functions/create-invoice but can't be deployed: this environment's CLI/SDK have no function surface, so creating an invoice shows that it isn't available here yet. Everything else (list, print, send, paid, client view) is built."}
+{"type":"assumption","feature":"IN-01","text":"Invoice amounts are computed only by the function; the browser never computes them, so with the calculator unavailable the Create invoice action reports that instead of fabricating a total."}
+{"type":"step_done","step":"T08"}
