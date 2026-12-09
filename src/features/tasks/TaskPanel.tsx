@@ -8,6 +8,7 @@ import type { TaskFields, TaskRecord, TaskPriority, TaskStatus } from "./useTask
 import { validateTask } from "./taskRules";
 import { CommentThread } from "../comments/CommentThread";
 import { shouldNotifyOnAssign } from "../comments/useComments";
+import { TaskTime } from "../time/TaskTime";
 import { sendNotification } from "../notifications/useNotifications";
 import "./TaskPanel.css";
 
@@ -179,6 +180,9 @@ export function TaskPanel({
           ) : null}
         </div>
       </form>
+      {task ? (
+        <TaskTime taskId={task.ItemId} projectId={projectId} taskTitle={task.title} />
+      ) : null}
       {task ? (
         <CommentThread
           taskId={task.ItemId}

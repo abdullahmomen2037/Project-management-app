@@ -83,9 +83,7 @@
       ] } },
 
     { "schemaName": "TimeEntry", "policyName": "time-read", "policyType": 0, "operation": 0, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
-      "ruleGroup": { "logicalOperator": 1, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "staticValue": "management" } ], "nestedGroups": [
-        { "logicalOperator": 0, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "staticValue": "employee" } ], "nestedGroups": [] }
-      ] } },
+      "ruleGroup": { "logicalOperator": 0, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 8, "rightSource": 2, "staticValue": ["management", "employee"] } ], "nestedGroups": [] } },
     { "schemaName": "TimeEntry", "policyName": "time-write", "policyType": 0, "operation": 1, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
       "ruleGroup": { "logicalOperator": 0, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 8, "rightSource": 2, "staticValue": ["management", "employee"] } ], "nestedGroups": [] } },
     { "schemaName": "TimeEntry", "policyName": "time-edit", "policyType": 0, "operation": 2, "isAllowPolicy": true, "priority": 0, "fieldNames": [],

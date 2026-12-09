@@ -7,6 +7,7 @@ import "./HeaderPart.css";
 import { useSessionUser } from "../../features/auth/useSessionUser";
 import { canSeeClients } from "../../features/clients/clientRules";
 import { NotificationBell } from "../../features/notifications/NotificationBell";
+import { RunningTimerClock } from "../../features/time/RunningTimerClock";
 
 export function HeaderPart({ onNavigate }: { onNavigate?: (path: string) => void }) {
   const { user } = useSessionUser();
@@ -125,17 +126,7 @@ export function HeaderPart({ onNavigate }: { onNavigate?: (path: string) => void
                 </a>
               </div>
             </details>
-            <div className="tt-clock" aria-label="Running timer">
-              <span className="tt-clock-dot" aria-hidden="true" />
-              {" "}
-              <span className="tt-clock-label ds-muted">Tracking</span>
-              {" "}
-              <b data-sample="">0:25</b>
-              {" "}
-              <span className="tt-clock-task" data-sample="Task#3.title">Logo lockups</span>
-              {" "}
-              <button className="ds-btn ds-btn-secondary">Stop</button>
-            </div>
+            <RunningTimerClock />
           </div>
           <div className="tt-right">
             <NotificationBell onNavigate={onNavigate} />

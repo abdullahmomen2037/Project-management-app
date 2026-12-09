@@ -13,3 +13,9 @@ Fresh every run. One section per feature this run builds, starting from the plan
 - **Blocks work**: reads and writes the existing `Task` rows for one project (title, status, assignee, due date, priority, billable, description, boardOrder) through the Data Gateway; a drag/drop calls update with the new status and board order. Access already deployed: read is agency plus a client limited to their own organization, write/edit for Management and Team member, so a client's board is read only and a client can move nothing. The assignee picker reads project people (the Management and Team member roles hold `blocks-iam::iam::users` from T03).
 - **The plan left out**: nothing new in Blocks; the record type and its rules are reused. The board lives inside the project page from T03.
 - **Skills**: blocks-data-gateway-crud (records through `src/lib/blocks/gateway.ts`); this app's own look kit for the board, which has no separate design.
+
+## TM-01 Time tracking on tasks (T06)
+
+- **Blocks work**: reads and writes the existing `TimeEntry` rows (taskId, projectId, personId, personName, entryDate, minutes, note, billable, invoiceId) through the Data Gateway. A running timer is kept in the browser between Start and Stop; Stop writes one entry. Add time writes a hand-typed entry. Access already deployed: management sees and edits all, a team member reads/writes and edits their own while unbilled, a client sees no entries (only project totals). The billable flag is copied from the task when the entry is saved.
+- **The plan left out**: nothing new in Blocks; the record type and its rules are reused. The top-bar clock and task-panel total reuse the existing `useRunningTimer`/`useTaskTime` helpers.
+- **Skills**: blocks-data-gateway-crud (records through `src/lib/blocks/gateway.ts`); this app's own look kit.

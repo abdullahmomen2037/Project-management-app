@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useQuery, useQueryClient } from "@tanstack/react-query";
+import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { findOne, findRecords, insertRecord, SCHEMAS } from "../../lib/blocks/gateway";
 import { useSessionUser } from "../auth/useSessionUser";
 
@@ -17,6 +17,14 @@ function readTimer(): RunningTimerState | undefined {
   } catch {
     return undefined;
   }
+}
+
+export function minutesFromElapsed(ms: number): number {
+  return Math.max(1, Math.round(ms / 60000));
+}
+
+export function formatMinutes(totalMinutes: number): string {
+  return `${Math.floor(totalMinutes / 60)}:${String(totalMinutes % 60).padStart(2, "0")}`;
 }
 
 function formatElapsed(ms: number): string {
@@ -40,15 +48,20 @@ export function useRunningTimer() {
   }, [state]);
 
   useEffect(() => {
-    const onStorage = () => setState(readTimer());
-    window.addEventListener("storage", onStorage);
-    return () => window.removeEventListener("storage", onStorage);
+    const sync = () => setState(readTimer());
+    window.addEventListener("storage", sync);
+    window.addEventListener("ledger:timer", sync);
+    return () => {
+      window.removeEventListener("storage", sync);
+      window.removeEventListener("ledger:timer", sync);
+    };
   }, []);
 
   function persist(next: RunningTimerState | undefined) {
     if (next) localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
     else localStorage.removeItem(STORAGE_KEY);
     setState(next);
+    window.dispatchEvent(new Event("ledger:timer"));
   }
 
   function start(task: { itemId: string; projectId: string; title: string }) {
@@ -62,7 +75,7 @@ export function useRunningTimer() {
     const running = readTimer();
     if (!running) return;
     persist(undefined);
-    const minutes = Math.max(1, Math.round((Date.now() - running.startedAt) / 60000));
+    const minutes = minutesFromElapsed(Date.now() - running.startedAt);
     const task = await findOne<Record<string, unknown>>(SCHEMAS.Task, ["billable"], running.taskId);
     const billable = String(task?.billable ?? "true");
     await insertRecord(SCHEMAS.TimeEntry, {
@@ -77,6 +90,8 @@ export function useRunningTimer() {
       invoiceId: ""
     });
     await queryClient.invalidateQueries({ queryKey: ["time"] });
+    await queryClient.invalidateQueries({ queryKey: ["data", "project-detail", "time", running.projectId] });
+    await queryClient.invalidateQueries({ queryKey: ["data", "projects", "hours"] });
   }
 
   return {
@@ -96,5 +111,56 @@ export function useTaskTime(taskId: string) {
       return mine.reduce((sum, row) => sum + Number(row.minutes ?? 0), 0);
     },
     queryKey: ["time", "task", taskId, user.userId]
+  });
+}
+
+export type AddTimeInput = {
+  taskId: string;
+  projectId: string;
+  date: string;
+  hours: number;
+  minutes: number;
+  note: string;
+};
+
+export function validateTimeInput(input: AddTimeInput, todayIso: string): string | undefined {
+  if (!input.date) return "time.errDateRequired";
+  if (input.date > todayIso) return "time.errFuture";
+  const total = (input.hours || 0) * 60 + (input.minutes || 0);
+  if (total < 1) return "time.errMin";
+  if (total > 1440) return "time.errMax";
+  if (!Number.isInteger(input.hours) || !Number.isInteger(input.minutes) || input.minutes < 0 || input.minutes > 59) {
+    return "time.errWhole";
+  }
+  if (input.note.length > 500) return "time.errNote";
+  return undefined;
+}
+
+export function useAddTime() {
+  const { user } = useSessionUser();
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: async (input: AddTimeInput) => {
+      const minutes = input.hours * 60 + input.minutes;
+      const task = await findOne<Record<string, unknown>>(SCHEMAS.Task, ["billable"], input.taskId);
+      const billable = String(task?.billable ?? "Yes");
+      const result = await insertRecord(SCHEMAS.TimeEntry, {
+        taskId: input.taskId,
+        projectId: input.projectId,
+        personId: user.userId,
+        personName: user.name,
+        entryDate: new Date(`${input.date}T00:00:00.000Z`).toISOString(),
+        minutes,
+        note: input.note.trim(),
+        billable,
+        invoiceId: ""
+      });
+      return result.itemId as string;
+    },
+    onSuccess: (_data, input) => {
+      void queryClient.invalidateQueries({ queryKey: ["time"] });
+      void queryClient.invalidateQueries({ queryKey: ["data", "project-detail", "time", input.projectId] });
+      void queryClient.invalidateQueries({ queryKey: ["data", "projects", "hours"] });
+    }
   });
 }

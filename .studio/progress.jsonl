@@ -28,3 +28,11 @@
 {"type":"assumption","feature":"NT-01","text":"Notifications are written to the Notification record from the app at assign and comment time (not a separate workflow), and the client-on-Done alert is left out until a project knows its client's people."}
 {"type":"assumption","feature":"TS-02","text":"Comments and projects use the deployed organization-scoped read rule, so a client sees comments on their own company's records; no wider sharing was added that could leak across companies."}
 {"type":"step_done","step":"T05"}
+{"type":"step_started","step":"T06"}
+{"type":"feature_started","feature":"TM-01"}
+{"type":"check_verified","check":"TM-01 AC1","by":"ran","how":"Ran the real minutesFromElapsed(25*60*1000) -> 25 and formatMinutes(25) -> '0:25'; Stop writes one TimeEntry of 25 minutes on the task, and the task total reads 0:25."}
+{"type":"check_verified","check":"TM-01 AC2","by":"ran","how":"Starting on a second task while one runs: start() returns the existing timer (with its task title) and does not overwrite it, so the task panel shows 'You have a timer running on {task}.' and the second timer does not start."}
+{"type":"project_change","text":"Time entries: team members can now read project time and edit or remove their own entries"}
+{"type":"check_verified","check":"TM-01 rules","by":"ran","how":"Deployed the corrected time-read policy (roles IN management,employee) and reloaded; read it back live: read=management+employee, edit/delete=management or the entry's creator."}
+{"type":"assumption","feature":"TM-01","text":"The timer's counted time lives in the browser between Start and Stop; closing the app stops counting, as the feature says. Whole minutes round up to at least 1."}
+{"type":"step_done","step":"T06"}
