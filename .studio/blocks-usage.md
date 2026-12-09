@@ -19,3 +19,9 @@ Fresh every run. One section per feature this run builds, starting from the plan
 - **Blocks work**: reads and writes the existing `TimeEntry` rows (taskId, projectId, personId, personName, entryDate, minutes, note, billable, invoiceId) through the Data Gateway. A running timer is kept in the browser between Start and Stop; Stop writes one entry. Add time writes a hand-typed entry. Access already deployed: management sees and edits all, a team member reads/writes and edits their own while unbilled, a client sees no entries (only project totals). The billable flag is copied from the task when the entry is saved.
 - **The plan left out**: nothing new in Blocks; the record type and its rules are reused. The top-bar clock and task-panel total reuse the existing `useRunningTimer`/`useTaskTime` helpers.
 - **Skills**: blocks-data-gateway-crud (records through `src/lib/blocks/gateway.ts`); this app's own look kit.
+
+## TM-02 Weekly timesheets (T07)
+
+- **Blocks work**: reads `TimeEntry` rows for one Monday-to-Sunday week and one person (or everyone for an admin) through the Data Gateway, and adds typed entries; totals per day and per project are computed from those rows. Access: management reads everyone's and edits all; a team member reads their own project time and edits their own (the time-read/time-edit rules fixed in T06). A client never reaches the Timesheet route.
+- **The plan left out**: nothing new in Blocks; the TimeEntry type and rules are reused. Time already on an invoice (invoiceId set) is shown greyed out and not editable here (the lock is enforced by T08's invoice flow and the entries' invoice field).
+- **Skills**: blocks-data-gateway-crud (records through `src/lib/blocks/gateway.ts`); this app's own look kit.

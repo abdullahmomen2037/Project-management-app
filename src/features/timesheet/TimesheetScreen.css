@@ -1,0 +1,33 @@
+.ts-page { padding-top: calc(24px * var(--space-scale, 1)); padding-bottom: calc(64px * var(--space-scale, 1)); }
+.ts-weekbar { display: flex; align-items: center; gap: 10px; margin-top: calc(16px * var(--space-scale, 1)); }
+.ts-range { font-family: var(--font-heading); font-weight: 600; font-size: 15px; }
+.ts-tablecard { margin-top: calc(12px * var(--space-scale, 1)); }
+.ts-table th.ts-day-name { text-align: left; font-size: 13px; font-weight: 600; color: hsl(var(--foreground)); }
+.ts-day-name { display: flex; align-items: baseline; gap: 8px; }
+.ts-day-date { font-family: var(--font-mono, ui-monospace, monospace); font-size: 11.5px; color: hsl(var(--muted-foreground)); }
+.ts-day-total, .ts-total, .ts-entry-minutes {
+  text-align: right;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-variant-numeric: tabular-nums;
+}
+.ts-day-actions, .ts-entry-actions { text-align: right; width: 120px; }
+.ts-day-row { background: hsl(var(--muted) / 0.5); }
+.ts-entry-row td { padding-left: calc(12px * var(--space-scale, 1)); }
+.ts-entry-main { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
+.ts-entry-project { font-weight: 600; }
+.ts-entry-note { font-size: 12.5px; color: hsl(var(--muted-foreground)); }
+.ts-entry-locked-tag {
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 10px; letter-spacing: 0.05em; text-transform: uppercase; color: hsl(var(--muted-foreground));
+}
+.ts-locked { opacity: 0.55; }
+.ts-entry-delete { background: none; border: 0; padding: 0; cursor: pointer; font-size: 11.5px; color: hsl(var(--danger)); }
+.ts-entry-delete:hover { text-decoration: underline; }
+.ts-total-row th { text-align: left; }
+.ts-projects { flex-wrap: wrap; gap: 16px; }
+.ts-projects-label { font-family: var(--font-mono, ui-monospace, monospace); font-size: 11px; letter-spacing: 0.07em; text-transform: uppercase; color: hsl(var(--muted-foreground)); }
+.ts-project-item { display: inline-flex; align-items: baseline; gap: 6px; }
+.ts-project-name { font-size: 12.5px; }
+.ts-project-minutes { font-family: var(--font-mono, ui-monospace, monospace); font-variant-numeric: tabular-nums; }
+.ts-addform { display: flex; flex-direction: column; gap: 8px; padding: calc(10px * var(--space-scale, 1)); background: hsl(var(--muted) / 0.4); border-radius: var(--radius); }
+.ts-add-row td { padding: calc(8px * var(--space-scale, 1)) !important; }

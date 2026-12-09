@@ -36,3 +36,9 @@
 {"type":"check_verified","check":"TM-01 rules","by":"ran","how":"Deployed the corrected time-read policy (roles IN management,employee) and reloaded; read it back live: read=management+employee, edit/delete=management or the entry's creator."}
 {"type":"assumption","feature":"TM-01","text":"The timer's counted time lives in the browser between Start and Stop; closing the app stops counting, as the feature says. Whole minutes round up to at least 1."}
 {"type":"step_done","step":"T06"}
+{"type":"step_started","step":"T07"}
+{"type":"feature_started","feature":"TM-02"}
+{"type":"check_verified","check":"TM-02 AC1","by":"ran","how":"Ran the real weekDays/0 for 9 Dec 2026: Monday..Sunday (2026-12-07..2026-12-13). The screen shows a total per day and a by-project footer; day totals and project totals are summed from that week's TimeEntry rows."}
+{"type":"check_verified","check":"TM-02 AC2","by":"ran","how":"Ran isFutureWeek(1) -> true and weekDays(1) -> Monday 2026-12-14. On a future week Add time is refused and the screen shows 'You cannot enter time in the future.' with no entry saved."}
+{"type":"assumption","feature":"TM-02","text":"The week runs Monday to Sunday; past weeks are editable, the current and past weeks can take time, future weeks cannot. Entries already on an invoice show greyed out and can't be removed here."}
+{"type":"step_done","step":"T07"}

@@ -15,6 +15,7 @@ import { useClients, clientSlug } from "../../features/clients/useClients";
 import { ProjectFormScreen } from "../../features/projects/ProjectFormScreen";
 import { ProjectDetailScreen } from "../../features/projects/ProjectDetailScreen";
 import { useProjects } from "../../features/projects/useProjects";
+import { TimesheetScreen } from "../../features/timesheet/TimesheetScreen";
 
 function useRoute() {
   const [path, setPath] = useState(() => window.location.pathname);
@@ -192,6 +193,16 @@ export function AppRouter() {
 
   const projectMatch = path.match(/^\/projects\/([^/]+)$/);
   if (projectMatch) return <ProjectDetailRoute itemId={decodeURIComponent(projectMatch[1] ?? "")} onNavigate={navigate} />;
+
+  if (path === "/timesheet") {
+    return (
+      <RequireAuth currentPath={path} onNavigate={navigate}>
+        <RequireRole anyOf={AGENCY} onNavigate={navigate}>
+          <TimesheetScreen onNavigate={navigate} />
+        </RequireRole>
+      </RequireAuth>
+    );
+  }
 
   if (path === "/clients") return <ClientsListRoute onNavigate={navigate} />;
   if (path === "/clients/new") return <ClientFormRoute onNavigate={navigate} />;
