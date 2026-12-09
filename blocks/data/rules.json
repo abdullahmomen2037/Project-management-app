@@ -1,3 +1,120 @@
 {
-  "policies": []
+  "security": [
+    { "schemaName": "Client", "operation": 0, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Client", "operation": 1, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Client", "operation": 2, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Client", "operation": 3, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+
+    { "schemaName": "Project", "operation": 0, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Project", "operation": 1, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Project", "operation": 2, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Project", "operation": 3, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+
+    { "schemaName": "Task", "operation": 0, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Task", "operation": 1, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Task", "operation": 2, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Task", "operation": 3, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+
+    { "schemaName": "Comment", "operation": 0, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Comment", "operation": 1, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Comment", "operation": 2, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Comment", "operation": 3, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+
+    { "schemaName": "TimeEntry", "operation": 0, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "TimeEntry", "operation": 1, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "TimeEntry", "operation": 2, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "TimeEntry", "operation": 3, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+
+    { "schemaName": "Invoice", "operation": 0, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Invoice", "operation": 1, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Invoice", "operation": 2, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Invoice", "operation": 3, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+
+    { "schemaName": "Notification", "operation": 0, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Notification", "operation": 1, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Notification", "operation": 2, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Notification", "operation": 3, "policyType": 0, "accessLevel": 3, "fieldNames": [] }
+  ],
+  "policies": [
+    { "schemaName": "Client", "policyName": "client-read", "policyType": 0, "operation": 0, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 0, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 8, "rightSource": 2, "staticValue": ["management", "employee"] } ], "nestedGroups": [] } },
+    { "schemaName": "Client", "policyName": "client-write", "policyType": 0, "operation": 1, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 0, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 8, "rightSource": 2, "staticValue": ["management", "employee"] } ], "nestedGroups": [] } },
+    { "schemaName": "Client", "policyName": "client-edit", "policyType": 0, "operation": 2, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 0, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "staticValue": "management" } ], "nestedGroups": [] } },
+    { "schemaName": "Client", "policyName": "client-delete", "policyType": 0, "operation": 3, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 0, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "staticValue": "management" } ], "nestedGroups": [] } },
+
+    { "schemaName": "Project", "policyName": "project-read", "policyType": 0, "operation": 0, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 1, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 8, "rightSource": 2, "staticValue": ["management", "employee"] } ], "nestedGroups": [
+        { "logicalOperator": 0, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "staticValue": "customer" }, { "leftSource": 1, "leftOperand": "OrganizationId", "operator": 0, "rightSource": 0, "rightOperand": "OrganizationId" } ], "nestedGroups": [] }
+      ] } },
+    { "schemaName": "Project", "policyName": "project-write", "policyType": 0, "operation": 1, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 0, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 8, "rightSource": 2, "staticValue": ["management", "employee"] } ], "nestedGroups": [] } },
+    { "schemaName": "Project", "policyName": "project-edit", "policyType": 0, "operation": 2, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 0, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 8, "rightSource": 2, "staticValue": ["management", "employee"] } ], "nestedGroups": [] } },
+    { "schemaName": "Project", "policyName": "project-delete", "policyType": 0, "operation": 3, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 0, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "staticValue": "management" } ], "nestedGroups": [] } },
+
+    { "schemaName": "Task", "policyName": "task-read", "policyType": 0, "operation": 0, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 1, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 8, "rightSource": 2, "staticValue": ["management", "employee"] } ], "nestedGroups": [
+        { "logicalOperator": 0, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "staticValue": "customer" }, { "leftSource": 1, "leftOperand": "OrganizationId", "operator": 0, "rightSource": 0, "rightOperand": "OrganizationId" } ], "nestedGroups": [] }
+      ] } },
+    { "schemaName": "Task", "policyName": "task-write", "policyType": 0, "operation": 1, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 0, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 8, "rightSource": 2, "staticValue": ["management", "employee"] } ], "nestedGroups": [] } },
+    { "schemaName": "Task", "policyName": "task-edit", "policyType": 0, "operation": 2, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 0, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 8, "rightSource": 2, "staticValue": ["management", "employee"] } ], "nestedGroups": [] } },
+    { "schemaName": "Task", "policyName": "task-delete", "policyType": 0, "operation": 3, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 0, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 8, "rightSource": 2, "staticValue": ["management", "employee"] } ], "nestedGroups": [] } },
+
+    { "schemaName": "Comment", "policyName": "comment-read", "policyType": 0, "operation": 0, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 1, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 8, "rightSource": 2, "staticValue": ["management", "employee"] } ], "nestedGroups": [
+        { "logicalOperator": 0, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "staticValue": "customer" }, { "leftSource": 1, "leftOperand": "OrganizationId", "operator": 0, "rightSource": 0, "rightOperand": "OrganizationId" } ], "nestedGroups": [] }
+      ] } },
+    { "schemaName": "Comment", "policyName": "comment-write", "policyType": 0, "operation": 1, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 1, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 8, "rightSource": 2, "staticValue": ["management", "employee"] } ], "nestedGroups": [
+        { "logicalOperator": 0, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "staticValue": "customer" } ], "nestedGroups": [] }
+      ] } },
+    { "schemaName": "Comment", "policyName": "comment-edit", "policyType": 0, "operation": 2, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 0, "rules": [ { "leftSource": 1, "leftOperand": "CreatedBy", "operator": 0, "rightSource": 0, "rightOperand": "UserId" } ], "nestedGroups": [] } },
+    { "schemaName": "Comment", "policyName": "comment-delete", "policyType": 0, "operation": 3, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 1, "rules": [ { "leftSource": 1, "leftOperand": "CreatedBy", "operator": 0, "rightSource": 0, "rightOperand": "UserId" } ], "nestedGroups": [
+        { "logicalOperator": 0, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "staticValue": "management" } ], "nestedGroups": [] }
+      ] } },
+
+    { "schemaName": "TimeEntry", "policyName": "time-read", "policyType": 0, "operation": 0, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 1, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "staticValue": "management" } ], "nestedGroups": [
+        { "logicalOperator": 0, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "staticValue": "employee" } ], "nestedGroups": [] }
+      ] } },
+    { "schemaName": "TimeEntry", "policyName": "time-write", "policyType": 0, "operation": 1, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 0, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 8, "rightSource": 2, "staticValue": ["management", "employee"] } ], "nestedGroups": [] } },
+    { "schemaName": "TimeEntry", "policyName": "time-edit", "policyType": 0, "operation": 2, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 1, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "staticValue": "management" } ], "nestedGroups": [
+        { "logicalOperator": 0, "rules": [ { "leftSource": 1, "leftOperand": "CreatedBy", "operator": 0, "rightSource": 0, "rightOperand": "UserId" } ], "nestedGroups": [] }
+      ] } },
+    { "schemaName": "TimeEntry", "policyName": "time-delete", "policyType": 0, "operation": 3, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 1, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "staticValue": "management" } ], "nestedGroups": [
+        { "logicalOperator": 0, "rules": [ { "leftSource": 1, "leftOperand": "CreatedBy", "operator": 0, "rightSource": 0, "rightOperand": "UserId" } ], "nestedGroups": [] }
+      ] } },
+
+    { "schemaName": "Invoice", "policyName": "invoice-read", "policyType": 0, "operation": 0, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 1, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "staticValue": "management" } ], "nestedGroups": [
+        { "logicalOperator": 0, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "staticValue": "customer" }, { "leftSource": 1, "leftOperand": "OrganizationId", "operator": 0, "rightSource": 0, "rightOperand": "OrganizationId" } ], "nestedGroups": [] }
+      ] } },
+    { "schemaName": "Invoice", "policyName": "invoice-write", "policyType": 0, "operation": 1, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 0, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "staticValue": "management" } ], "nestedGroups": [] } },
+    { "schemaName": "Invoice", "policyName": "invoice-edit", "policyType": 0, "operation": 2, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 0, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "staticValue": "management" } ], "nestedGroups": [] } },
+    { "schemaName": "Invoice", "policyName": "invoice-delete", "policyType": 0, "operation": 3, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 0, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "staticValue": "management" } ], "nestedGroups": [] } },
+
+    { "schemaName": "Notification", "policyName": "recipient-read", "policyType": 0, "operation": 0, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 0, "rules": [ { "leftSource": 1, "leftOperand": "recipientId", "operator": 0, "rightSource": 0, "rightOperand": "UserId" } ], "nestedGroups": [] } },
+    { "schemaName": "Notification", "policyName": "actor-write", "policyType": 0, "operation": 1, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 1, "rules": [ { "leftSource": 0, "leftOperand": "Roles", "operator": 8, "rightSource": 2, "staticValue": ["management", "employee", "customer"] } ], "nestedGroups": [] } },
+    { "schemaName": "Notification", "policyName": "recipient-edit", "policyType": 0, "operation": 2, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 0, "rules": [ { "leftSource": 1, "leftOperand": "recipientId", "operator": 0, "rightSource": 0, "rightOperand": "UserId" } ], "nestedGroups": [] } },
+    { "schemaName": "Notification", "policyName": "recipient-delete", "policyType": 0, "operation": 3, "isAllowPolicy": true, "priority": 0, "fieldNames": [],
+      "ruleGroup": { "logicalOperator": 0, "rules": [ { "leftSource": 1, "leftOperand": "recipientId", "operator": 0, "rightSource": 0, "rightOperand": "UserId" } ], "nestedGroups": [] } }
+  ]
 }

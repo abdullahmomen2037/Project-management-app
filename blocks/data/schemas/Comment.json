@@ -1,0 +1,12 @@
+{
+  "schemaName": "Comment",
+  "collectionName": "Comments",
+  "schemaType": 1,
+  "fields": [
+    { "name": "text", "type": "String", "isArray": false },
+    { "name": "taskId", "type": "String", "isArray": false },
+    { "name": "projectId", "type": "String", "isArray": false },
+    { "name": "authorId", "type": "String", "isArray": false },
+    { "name": "authorName", "type": "String", "isArray": false }
+  ]
+}

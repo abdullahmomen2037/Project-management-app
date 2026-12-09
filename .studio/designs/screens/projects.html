@@ -1,0 +1,564 @@
+<style>
+  /* Tally: table first, black ink, mono figures */
+  .pr-page { padding-top: calc(24px * var(--space-scale, 1)); padding-bottom: calc(64px * var(--space-scale, 1)); }
+
+  .pr-head-eyebrow {
+    font-family: var(--font-mono, ui-monospace, "IBM Plex Mono", monospace);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: hsl(var(--muted-foreground));
+  }
+
+  /* The dense figures row: plain numbers split by vertical rules, never cards */
+  .pr-figures {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin-top: calc(20px * var(--space-scale, 1));
+    border-top: 1px solid hsl(var(--border));
+    padding-top: calc(16px * var(--space-scale, 1));
+  }
+  .pr-fig {
+    display: flex;
+    flex-direction: column;
+    gap: calc(4px * var(--space-scale, 1));
+    padding-left: calc(18px * var(--space-scale, 1));
+    border-left: 1px solid hsl(var(--border));
+    min-width: 0;
+  }
+  .pr-fig:first-child { padding-left: 0; border-left: 0; }
+  .pr-fig-label {
+    font-family: var(--font-mono, ui-monospace, "IBM Plex Mono", monospace);
+    font-size: 11px;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: hsl(var(--muted-foreground));
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .pr-fig-value {
+    font-family: var(--font-heading);
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+  .pr-fig-note {
+    font-size: 12px;
+    color: hsl(var(--muted-foreground));
+    white-space: nowrap;
+  }
+
+  /* Saved views sit directly on top of the table */
+  .pr-views { margin-top: calc(24px * var(--space-scale, 1)); }
+  .pr-views .ds-tab {
+    font-family: var(--font-mono, ui-monospace, "IBM Plex Mono", monospace);
+    font-size: 12px;
+    letter-spacing: 0.03em;
+  }
+
+  .pr-filters { margin-top: calc(12px * var(--space-scale, 1)); }
+  .pr-search { flex: 1 1 240px; max-width: 340px; }
+
+  .pr-tablecard { margin-top: calc(16px * var(--space-scale, 1)); }
+
+  /* Cell voices */
+  .pr-name { font-weight: 600; color: hsl(var(--foreground)); }
+  .pr-sub {
+    font-family: var(--font-mono, ui-monospace, "IBM Plex Mono", monospace);
+    font-size: 11.5px;
+    color: hsl(var(--muted-foreground));
+    margin-top: 2px;
+  }
+  .pr-mono {
+    font-family: var(--font-mono, ui-monospace, "IBM Plex Mono", monospace);
+    font-size: 12.5px;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .pr-num {
+    text-align: right;
+    font-family: var(--font-mono, ui-monospace, "IBM Plex Mono", monospace);
+    font-size: 12.5px;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .pr-due-late { display: inline-flex; align-items: center; gap: 6px; }
+  .pr-late-dot { width: 6px; height: 6px; border-radius: 50%; background: hsl(var(--danger)); display: inline-block; }
+
+  .pr-lead { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
+  .pr-lead-name { font-size: 13px; }
+
+  /* Running total under the selection */
+  .pr-sumbar {
+    display: flex;
+    align-items: center;
+    gap: calc(16px * var(--space-scale, 1));
+    padding: calc(10px * var(--space-scale, 1)) calc(16px * var(--space-scale, 1));
+    border-bottom: 1px solid hsl(var(--border));
+    background: hsl(var(--muted) / 0.6);
+    font-size: 13px;
+    flex-wrap: wrap;
+  }
+  .pr-sum-item { display: inline-flex; align-items: baseline; gap: 6px; }
+  .pr-sum-k {
+    font-family: var(--font-mono, ui-monospace, "IBM Plex Mono", monospace);
+    font-size: 11px;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: hsl(var(--muted-foreground));
+  }
+  .pr-sum-v {
+    font-family: var(--font-mono, ui-monospace, "IBM Plex Mono", monospace);
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+  }
+
+  .pr-foot {
+    display: flex;
+    align-items: center;
+    gap: calc(12px * var(--space-scale, 1));
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: calc(10px * var(--space-scale, 1)) calc(16px * var(--space-scale, 1));
+    border-top: 1px solid hsl(var(--border));
+    font-size: 12.5px;
+    color: hsl(var(--muted-foreground));
+    font-family: var(--font-mono, ui-monospace, "IBM Plex Mono", monospace);
+  }
+
+  /* Selected row: pale wash + black bar on the left edge */
+  .pr-row-sel > td { background: hsl(var(--muted) / 0.7); }
+  .pr-row-sel > td:first-child { box-shadow: inset 3px 0 0 hsl(var(--foreground)); }
+
+  .pr-link { color: hsl(var(--foreground)); text-decoration: none; border-bottom: 1px solid transparent; cursor: pointer; }
+  .pr-link:hover { border-bottom-color: hsl(var(--foreground)); }
+
+  .pr-amount-col { font-variant-numeric: tabular-nums; }
+
+  @media (max-width: 860px) {
+    .pr-figures { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: calc(16px * var(--space-scale, 1)); }
+    .pr-fig:nth-child(3) { padding-left: 0; border-left: 0; }
+  }
+  @media (max-width: 560px) {
+    .pr-fig-value { font-size: 24px; }
+    .pr-search { max-width: none; }
+  }
+</style><main data-screen="projects" data-eid="e1">
+  <div class="ds-shell" data-eid="e2">
+    <div data-part="sidebar" data-eid="e3"></div>
+    <div class="ds-shell-main" data-eid="e4">
+      <div data-part="header" data-eid="e5"></div>
+
+      <div class="ds-page pr-page" data-eid="content">
+        <div class="ds-page-head" data-eid="e6">
+          <div data-eid="e7">
+            <span class="pr-head-eyebrow" data-sample data-eid="e8">Thursday, 12 March 2026</span>
+            <h1 class="ds-h1" style="margin-top: 6px" data-eid="e9">Projects</h1>
+            <p class="ds-text ds-muted" style="margin-top: 6px" data-eid="e10">Every piece of work, by client, status and lead.</p>
+          </div>
+          <div class="ds-actions" data-eid="e11">
+            <a class="ds-btn ds-btn-secondary" data-goto="clients" data-eid="e12">Clients</a>
+            <a class="ds-btn" data-goto="project-detail" data-eid="e13">Add project</a>
+          </div>
+        </div>
+
+        <div class="pr-figures" data-eid="e14">
+          <div class="pr-fig" data-eid="e15">
+            <span class="pr-fig-label" data-eid="e16">Active</span>
+            <span class="pr-fig-value" data-sample data-eid="e17">9</span>
+            <span class="pr-fig-note" data-sample data-eid="e18">of 14 projects</span>
+          </div>
+          <div class="pr-fig" data-eid="e19">
+            <span class="pr-fig-label" data-eid="e20">On hold</span>
+            <span class="pr-fig-value" data-sample data-eid="e21">2</span>
+            <span class="pr-fig-note" data-sample data-eid="e22">Acme Studio, Vela HR</span>
+          </div>
+          <div class="pr-fig" data-eid="e23">
+            <span class="pr-fig-label" data-eid="e24">Due this week</span>
+            <span class="pr-fig-value" data-sample data-eid="e25">4</span>
+            <span class="pr-fig-note" data-sample data-eid="e26">next by 16 Mar</span>
+          </div>
+          <div class="pr-fig" data-eid="e27">
+            <span class="pr-fig-label" data-eid="e28">Hours tracked</span>
+            <span class="pr-fig-value" data-sample data-eid="e29">412.5</span>
+            <span class="pr-fig-note" data-sample data-eid="e30">this month</span>
+          </div>
+        </div>
+
+        <div class="pr-views" data-eid="e31">
+          <div class="ds-tabs" role="tablist" data-eid="e32">
+            <button class="ds-tab ds-active" role="tab" aria-selected="true" aria-controls="view-all" data-eid="e33">All (14)</button>
+            <button class="ds-tab" role="tab" aria-selected="false" aria-controls="view-active" data-eid="e34">Active (9)</button>
+            <button class="ds-tab" role="tab" aria-selected="false" aria-controls="view-due" data-eid="e35">Due soon (4)</button>
+            <button class="ds-tab" role="tab" aria-selected="false" aria-controls="view-hold" data-eid="e36">On hold (2)</button>
+          </div>
+        </div>
+
+        <div class="ds-filter-bar pr-filters" data-eid="e37">
+          <label class="ds-search pr-search" data-eid="e38">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input class="ds-input ds-input-sm" type="search" placeholder="Search projects and clients" aria-label="Search projects and clients" data-eid="e39">
+          </label>
+          <select class="ds-select ds-input-sm" aria-label="Client" data-eid="e40">
+            <option>All clients</option>
+            <option>Acme Studio</option>
+            <option>Vela HR</option>
+            <option>Northgate Coffee</option>
+            <option>Meridian Bank</option>
+          </select>
+          <select class="ds-select ds-input-sm" aria-label="Lead" data-eid="e41">
+            <option>All leads</option>
+            <option>Priya Shah</option>
+            <option>Daniel Okafor</option>
+            <option>Mei Lin</option>
+          </select>
+          <select class="ds-select ds-input-sm" aria-label="Sort by" data-eid="e42">
+            <option>Sort: due date</option>
+            <option>Sort: project name</option>
+            <option>Sort: client</option>
+            <option>Sort: hours</option>
+          </select>
+          <span class="ds-spacer" data-eid="e43"></span>
+          <a class="ds-btn ds-btn-ghost ds-btn-sm" data-goto="search" data-eid="e44">Clear filters</a>
+        </div>
+
+        <div id="view-all" class="ds-table-card pr-tablecard" role="tabpanel" data-eid="e45">
+          <div class="pr-sumbar" data-eid="e46">
+            <span class="pr-sum-item" data-eid="e47"><span class="pr-sum-k" data-eid="e48">Selected 2</span></span>
+            <span class="pr-sum-item" data-eid="e49"><span class="pr-sum-k" data-eid="e50">Hours</span><span class="pr-sum-v" data-sample data-eid="e51">96.75</span></span>
+            <span class="pr-sum-item" data-eid="e52"><span class="pr-sum-k" data-eid="e53">Billable value</span><span class="pr-sum-v" data-sample data-eid="e54">$11,610.00</span></span>
+            <span class="ds-spacer" data-eid="e55"></span>
+            <a class="ds-btn ds-btn-ghost ds-btn-sm" data-goto="timesheet" data-eid="e56">Open time</a>
+          </div>
+          <div class="ds-table-wrap" data-eid="e57">
+            <table class="ds-table ds-table-compact" data-eid="e58">
+              <thead data-eid="e59">
+                <tr data-eid="e60">
+                  <th style="width: 32px" aria-label="Select" data-eid="e61"></th>
+                  <th data-eid="e62">Project</th>
+                  <th class="ds-only-wide" data-eid="e63">Client</th>
+                  <th data-eid="e64">Status</th>
+                  <th class="ds-only-wide" data-eid="e65">Lead</th>
+                  <th style="text-align: right" data-eid="e66">Due</th>
+                  <th style="text-align: right" data-eid="e67">Hours</th>
+                  <th aria-label="Actions" data-eid="e68"></th>
+                </tr>
+              </thead>
+              <tbody data-eid="e69">
+                <tr class="pr-row-sel" data-eid="e70">
+                  <td data-eid="e71"><input type="checkbox" class="ds-check" checked aria-label="Select Spring brand refresh" data-eid="e72"></td>
+                  <td data-eid="e73">
+                    <a class="pr-name pr-link" data-goto="project-detail" data-sample="Project#1.title" data-eid="e74">Spring brand refresh</a>
+                    <div class="pr-sub" data-sample data-eid="e75">PRJ-0142</div>
+                  </td>
+                  <td class="ds-only-wide" data-sample="Client#1.company name" data-eid="e76">Acme Studio</td>
+                  <td data-eid="e77"><span class="ds-badge ds-badge-success" data-sample="Project#1.status" data-eid="e78">Active</span></td>
+                  <td class="ds-only-wide" data-eid="e79">
+                    <span class="pr-lead" data-eid="e80"><span class="ds-avatar ds-avatar-sm" data-sample data-eid="e81">PS</span><span class="pr-lead-name" data-sample="Project#1.lead" data-eid="e82">Priya Shah</span></span>
+                  </td>
+                  <td class="pr-num" data-sample="Project#1.due date" data-eid="e83">28 Mar 2026</td>
+                  <td class="pr-num" data-sample="Project#1.hours" data-eid="e84">62.5</td>
+                  <td data-eid="e85">
+                    <div class="ds-row-actions" data-eid="e86">
+                      <a class="ds-btn ds-btn-ghost ds-btn-sm" data-goto="project-detail" data-eid="e87">Open</a>
+                      <details class="ds-menu">
+                        <summary class="ds-btn ds-btn-ghost ds-btn-icon ds-btn-sm" aria-label="More actions for Spring brand refresh">
+                          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="19" cy="12" r="1.4"/></svg>
+                        </summary>
+                        <div class="ds-menu-list" data-eid="e88">
+                          <a data-goto="project-detail" data-eid="e89">Open project</a>
+                          <a data-goto="project-detail" data-eid="e90">Edit project</a>
+                          <a data-goto="client-detail" data-eid="e91">View client</a>
+                          <a data-goto="timesheet" data-eid="e92">Open time</a>
+                        </div>
+                      </details>
+                    </div>
+                  </td>
+                </tr>
+                <tr class="pr-row-sel" data-eid="e93">
+                  <td data-eid="e94"><input type="checkbox" class="ds-check" checked aria-label="Select Payroll portal redesign" data-eid="e95"></td>
+                  <td data-eid="e96">
+                    <a class="pr-name pr-link" data-goto="project-detail" data-sample="Project#2.title" data-eid="e97">Payroll portal redesign</a>
+                    <div class="pr-sub" data-sample data-eid="e98">PRJ-0141</div>
+                  </td>
+                  <td class="ds-only-wide" data-sample="Client#2.company name" data-eid="e99">Vela HR</td>
+                  <td data-eid="e100"><span class="ds-badge ds-badge-warning" data-sample="Project#2.status" data-eid="e101">On hold</span></td>
+                  <td class="ds-only-wide" data-eid="e102">
+                    <span class="pr-lead" data-eid="e103"><span class="ds-avatar ds-avatar-sm" data-sample data-eid="e104">DO</span><span class="pr-lead-name" data-sample="Project#2.lead" data-eid="e105">Daniel Okafor</span></span>
+                  </td>
+                  <td class="pr-num" data-sample="Project#2.due date" data-eid="e106">21 Feb 2026</td>
+                  <td class="pr-num" data-sample="Project#2.hours" data-eid="e107">34.25</td>
+                  <td data-eid="e108">
+                    <div class="ds-row-actions" data-eid="e109">
+                      <a class="ds-btn ds-btn-ghost ds-btn-sm" data-goto="project-detail" data-eid="e110">Open</a>
+                      <details class="ds-menu">
+                        <summary class="ds-btn ds-btn-ghost ds-btn-icon ds-btn-sm" aria-label="More actions for Payroll portal redesign">
+                          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="19" cy="12" r="1.4"/></svg>
+                        </summary>
+                        <div class="ds-menu-list" data-eid="e111">
+                          <a data-goto="project-detail" data-eid="e112">Open project</a>
+                          <a data-goto="project-detail" data-eid="e113">Edit project</a>
+                          <a data-goto="client-detail" data-eid="e114">View client</a>
+                          <a data-goto="timesheet" data-eid="e115">Open time</a>
+                        </div>
+                      </details>
+                    </div>
+                  </td>
+                </tr>
+                <tr data-eid="e116">
+                  <td data-eid="e117"><input type="checkbox" class="ds-check" aria-label="Select Packaging system for cold brew" data-eid="e118"></td>
+                  <td data-eid="e119">
+                    <a class="pr-name pr-link" data-goto="project-detail" data-sample="Project#3.title" data-eid="e120">Packaging system for cold brew</a>
+                    <div class="pr-sub" data-sample data-eid="e121">PRJ-0139</div>
+                  </td>
+                  <td class="ds-only-wide" data-sample="Client#3.company name" data-eid="e122">Northgate Coffee</td>
+                  <td data-eid="e123"><span class="ds-badge ds-badge-success" data-sample="Project#3.status" data-eid="e124">Active</span></td>
+                  <td class="ds-only-wide" data-eid="e125">
+                    <span class="pr-lead" data-eid="e126"><span class="ds-avatar ds-avatar-sm" data-sample data-eid="e127">ML</span><span class="pr-lead-name" data-sample="Project#3.lead" data-eid="e128">Mei Lin</span></span>
+                  </td>
+                  <td class="pr-num pr-due-late" data-sample="Project#3.due date" data-eid="e129"><span class="pr-late-dot" aria-hidden="true" data-eid="e130"></span>10 Mar 2026</td>
+                  <td class="pr-num" data-sample="Project#3.hours" data-eid="e131">18.0</td>
+                  <td data-eid="e132">
+                    <div class="ds-row-actions" data-eid="e133">
+                      <a class="ds-btn ds-btn-ghost ds-btn-sm" data-goto="project-detail" data-eid="e134">Open</a>
+                      <details class="ds-menu">
+                        <summary class="ds-btn ds-btn-ghost ds-btn-icon ds-btn-sm" aria-label="More actions for Packaging system for cold brew">
+                          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="19" cy="12" r="1.4"/></svg>
+                        </summary>
+                        <div class="ds-menu-list" data-eid="e135">
+                          <a data-goto="project-detail" data-eid="e136">Open project</a>
+                          <a data-goto="project-detail" data-eid="e137">Edit project</a>
+                          <a data-goto="client-detail" data-eid="e138">View client</a>
+                          <a data-goto="timesheet" data-eid="e139">Open time</a>
+                        </div>
+                      </details>
+                    </div>
+                  </td>
+                </tr>
+                <tr data-eid="e140">
+                  <td data-eid="e141"><input type="checkbox" class="ds-check" aria-label="Select Mobile app onboarding" data-eid="e142"></td>
+                  <td data-eid="e143">
+                    <a class="pr-name pr-link" data-goto="project-detail" data-sample="Project#4.title" data-eid="e144">Mobile app onboarding</a>
+                    <div class="pr-sub" data-sample data-eid="e145">PRJ-0136</div>
+                  </td>
+                  <td class="ds-only-wide" data-sample="Client#4.company name" data-eid="e146">Meridian Bank</td>
+                  <td data-eid="e147"><span class="ds-badge ds-badge-success" data-sample="Project#4.status" data-eid="e148">Active</span></td>
+                  <td class="ds-only-wide" data-eid="e149">
+                    <span class="pr-lead" data-eid="e150"><span class="ds-avatar ds-avatar-sm" data-sample data-eid="e151">PS</span><span class="pr-lead-name" data-sample="Project#4.lead" data-eid="e152">Priya Shah</span></span>
+                  </td>
+                  <td class="pr-num" data-sample="Project#4.due date" data-eid="e153">16 Mar 2026</td>
+                  <td class="pr-num" data-sample="Project#4.hours" data-eid="e154">104.5</td>
+                  <td data-eid="e155">
+                    <div class="ds-row-actions" data-eid="e156">
+                      <a class="ds-btn ds-btn-ghost ds-btn-sm" data-goto="project-detail" data-eid="e157">Open</a>
+                      <details class="ds-menu">
+                        <summary class="ds-btn ds-btn-ghost ds-btn-icon ds-btn-sm" aria-label="More actions for Mobile app onboarding">
+                          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="19" cy="12" r="1.4"/></svg>
+                        </summary>
+                        <div class="ds-menu-list" data-eid="e158">
+                          <a data-goto="project-detail" data-eid="e159">Open project</a>
+                          <a data-goto="project-detail" data-eid="e160">Edit project</a>
+                          <a data-goto="client-detail" data-eid="e161">View client</a>
+                          <a data-goto="timesheet" data-eid="e162">Open time</a>
+                        </div>
+                      </details>
+                    </div>
+                  </td>
+                </tr>
+                <tr data-eid="e163">
+                  <td data-eid="e164"><input type="checkbox" class="ds-check" aria-label="Select Annual report layout" data-eid="e165"></td>
+                  <td data-eid="e166">
+                    <a class="pr-name pr-link" data-goto="project-detail" data-sample="Project#5.title" data-eid="e167">Annual report layout</a>
+                    <div class="pr-sub" data-sample data-eid="e168">PRJ-0133</div>
+                  </td>
+                  <td class="ds-only-wide" data-sample="Client#5.company name" data-eid="e169">Harwell &amp; Finch</td>
+                  <td data-eid="e170"><span class="ds-badge ds-badge-info" data-sample="Project#5.status" data-eid="e171">Planning</span></td>
+                  <td class="ds-only-wide" data-eid="e172">
+                    <span class="pr-lead" data-eid="e173"><span class="ds-avatar ds-avatar-sm" data-sample data-eid="e174">DO</span><span class="pr-lead-name" data-sample="Project#5.lead" data-eid="e175">Daniel Okafor</span></span>
+                  </td>
+                  <td class="pr-num" data-sample="Project#5.due date" data-eid="e176">02 Jun 2026</td>
+                  <td class="pr-num" data-sample="Project#5.hours" data-eid="e177">4.0</td>
+                  <td data-eid="e178">
+                    <div class="ds-row-actions" data-eid="e179">
+                      <a class="ds-btn ds-btn-ghost ds-btn-sm" data-goto="project-detail" data-eid="e180">Open</a>
+                      <details class="ds-menu">
+                        <summary class="ds-btn ds-btn-ghost ds-btn-icon ds-btn-sm" aria-label="More actions for Annual report layout">
+                          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="19" cy="12" r="1.4"/></svg>
+                        </summary>
+                        <div class="ds-menu-list" data-eid="e181">
+                          <a data-goto="project-detail" data-eid="e182">Open project</a>
+                          <a data-goto="project-detail" data-eid="e183">Edit project</a>
+                          <a data-goto="client-detail" data-eid="e184">View client</a>
+                          <a data-goto="timesheet" data-eid="e185">Open time</a>
+                        </div>
+                      </details>
+                    </div>
+                  </td>
+                </tr>
+                <tr data-eid="e186">
+                  <td data-eid="e187"><input type="checkbox" class="ds-check" aria-label="Select Wayfinding signage" data-eid="e188"></td>
+                  <td data-eid="e189">
+                    <a class="pr-name pr-link" data-goto="project-detail" data-sample="Project#6.title" data-eid="e190">Wayfinding signage</a>
+                    <div class="pr-sub" data-sample data-eid="e191">PRJ-0127</div>
+                  </td>
+                  <td class="ds-only-wide" data-sample="Client#6.company name" data-eid="e192">Riverside Health</td>
+                  <td data-eid="e193"><span class="ds-badge ds-badge-quiet" data-sample="Project#6.status" data-eid="e194">Complete</span></td>
+                  <td class="ds-only-wide" data-eid="e195">
+                    <span class="pr-lead" data-eid="e196"><span class="ds-avatar ds-avatar-sm" data-sample data-eid="e197">ML</span><span class="pr-lead-name" data-sample="Project#6.lead" data-eid="e198">Mei Lin</span></span>
+                  </td>
+                  <td class="pr-num" data-sample="Project#6.due date" data-eid="e199">31 Jan 2026</td>
+                  <td class="pr-num" data-sample="Project#6.hours" data-eid="e200">187.25</td>
+                  <td data-eid="e201">
+                    <div class="ds-row-actions" data-eid="e202">
+                      <a class="ds-btn ds-btn-ghost ds-btn-sm" data-goto="project-detail" data-eid="e203">Open</a>
+                      <details class="ds-menu">
+                        <summary class="ds-btn ds-btn-ghost ds-btn-icon ds-btn-sm" aria-label="More actions for Wayfinding signage">
+                          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="19" cy="12" r="1.4"/></svg>
+                        </summary>
+                        <div class="ds-menu-list" data-eid="e204">
+                          <a data-goto="project-detail" data-eid="e205">Open project</a>
+                          <a data-goto="project-detail" data-eid="e206">Edit project</a>
+                          <a data-goto="client-detail" data-eid="e207">View client</a>
+                          <a data-goto="timesheet" data-eid="e208">Open time</a>
+                        </div>
+                      </details>
+                    </div>
+                  </td>
+                </tr>
+                <tr data-eid="e209">
+                  <td data-eid="e210"><input type="checkbox" class="ds-check" aria-label="Select Menu photography direction" data-eid="e211"></td>
+                  <td data-eid="e212">
+                    <a class="pr-name pr-link" data-goto="project-detail" data-sample="Project#7.title" data-eid="e213">Menu photography direction</a>
+                    <div class="pr-sub" data-sample data-eid="e214">PRJ-0124</div>
+                  </td>
+                  <td class="ds-only-wide" data-sample="Client#7.company name" data-eid="e215">Sable Kitchen</td>
+                  <td data-eid="e216"><span class="ds-badge ds-badge-success" data-sample="Project#7.status" data-eid="e217">Active</span></td>
+                  <td class="ds-only-wide" data-eid="e218">
+                    <span class="pr-lead" data-eid="e219"><span class="ds-avatar ds-avatar-sm" data-sample data-eid="e220">PS</span><span class="pr-lead-name" data-sample="Project#7.lead" data-eid="e221">Priya Shah</span></span>
+                  </td>
+                  <td class="pr-num" data-sample="Project#7.due date" data-eid="e222">09 Apr 2026</td>
+                  <td class="pr-num" data-sample="Project#7.hours" data-eid="e223">21.5</td>
+                  <td data-eid="e224">
+                    <div class="ds-row-actions" data-eid="e225">
+                      <a class="ds-btn ds-btn-ghost ds-btn-sm" data-goto="project-detail" data-eid="e226">Open</a>
+                      <details class="ds-menu">
+                        <summary class="ds-btn ds-btn-ghost ds-btn-icon ds-btn-sm" aria-label="More actions for Menu photography direction">
+                          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="19" cy="12" r="1.4"/></svg>
+                        </summary>
+                        <div class="ds-menu-list" data-eid="e227">
+                          <a data-goto="project-detail" data-eid="e228">Open project</a>
+                          <a data-goto="project-detail" data-eid="e229">Edit project</a>
+                          <a data-goto="client-detail" data-eid="e230">View client</a>
+                          <a data-goto="timesheet" data-eid="e231">Open time</a>
+                        </div>
+                      </details>
+                    </div>
+                  </td>
+                </tr>
+                <tr data-eid="e232">
+                  <td data-eid="e233"><input type="checkbox" class="ds-check" aria-label="Select Investor deck template" data-eid="e234"></td>
+                  <td data-eid="e235">
+                    <a class="pr-name pr-link" data-goto="project-detail" data-sample="Project#8.title" data-eid="e236">Investor deck template</a>
+                    <div class="pr-sub" data-sample data-eid="e237">PRJ-0121</div>
+                  </td>
+                  <td class="ds-only-wide" data-sample="Client#8.company name" data-eid="e238">Lumen Ventures</td>
+                  <td data-eid="e239"><span class="ds-badge ds-badge-danger" data-sample="Project#8.status" data-eid="e240">Active</span></td>
+                  <td class="ds-only-wide" data-eid="e241">
+                    <span class="pr-lead" data-eid="e242"><span class="ds-avatar ds-avatar-sm" data-sample data-eid="e243">DO</span><span class="pr-lead-name" data-sample="Project#8.lead" data-eid="e244">Daniel Okafor</span></span>
+                  </td>
+                  <td class="pr-num pr-due-late" data-sample="Project#8.due date" data-eid="e245"><span class="pr-late-dot" aria-hidden="true" data-eid="e246"></span>05 Mar 2026</td>
+                  <td class="pr-num" data-sample="Project#8.hours" data-eid="e247">47.75</td>
+                  <td data-eid="e248">
+                    <div class="ds-row-actions" data-eid="e249">
+                      <a class="ds-btn ds-btn-ghost ds-btn-sm" data-goto="project-detail" data-eid="e250">Open</a>
+                      <details class="ds-menu">
+                        <summary class="ds-btn ds-btn-ghost ds-btn-icon ds-btn-sm" aria-label="More actions for Investor deck template">
+                          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="19" cy="12" r="1.4"/></svg>
+                        </summary>
+                        <div class="ds-menu-list" data-eid="e251">
+                          <a data-goto="project-detail" data-eid="e252">Open project</a>
+                          <a data-goto="project-detail" data-eid="e253">Edit project</a>
+                          <a data-goto="client-detail" data-eid="e254">View client</a>
+                          <a data-goto="timesheet" data-eid="e255">Open time</a>
+                        </div>
+                      </details>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="pr-foot" data-eid="e256">
+            <span data-eid="e257"><span data-sample data-eid="e258">14</span> projects · <span data-sample data-eid="e259">6</span> clients</span>
+            <span data-eid="e260">Showing 8 of <span data-sample data-eid="e261">14</span></span>
+          </div>
+        </div>
+
+        <div id="view-active" role="tabpanel" hidden data-eid="e262"></div>
+        <div id="view-due" role="tabpanel" hidden data-eid="e263"></div>
+        <div id="view-hold" role="tabpanel" hidden data-eid="e264"></div>
+      </div>
+
+      <section data-state="empty" hidden data-replaces="content" data-eid="e265">
+        <div class="ds-page pr-page" data-eid="e266">
+          <div class="ds-page-head" data-eid="e267">
+            <div data-eid="e268">
+              <h1 class="ds-h1" data-eid="e269">Projects</h1>
+              <p class="ds-text ds-muted" style="margin-top: 6px" data-eid="e270">Every piece of work, by client, status and lead.</p>
+            </div>
+            <div class="ds-actions" data-eid="e271">
+              <a class="ds-btn" data-goto="clients" data-eid="e272">Add a client</a>
+            </div>
+          </div>
+          <div class="ds-empty" style="margin-top: calc(48px * var(--space-scale, 1))" data-eid="e273">
+            <div class="ds-empty-icon" data-eid="e274">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg>
+            </div>
+            <p class="ds-text" data-eid="e275">No projects yet. Add a project once you have a client.</p>
+            <a class="ds-btn" data-goto="project-detail" data-eid="e276">Add project</a>
+          </div>
+        </div>
+      </section>
+
+      <section data-state="no-matches" hidden data-replaces="content" data-eid="e277">
+        <div class="ds-page pr-page" data-eid="e278">
+          <div class="ds-page-head" data-eid="e279">
+            <div data-eid="e280">
+              <h1 class="ds-h1" data-eid="e281">Projects</h1>
+              <p class="ds-text ds-muted" style="margin-top: 6px" data-eid="e282">Every piece of work, by client, status and lead.</p>
+            </div>
+            <div class="ds-actions" data-eid="e283">
+              <a class="ds-btn" data-goto="project-detail" data-eid="e284">Add project</a>
+            </div>
+          </div>
+          <div class="ds-empty" style="margin-top: calc(48px * var(--space-scale, 1))" data-eid="e285">
+            <div class="ds-empty-icon" data-eid="e286">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            </div>
+            <p class="ds-text" data-eid="e287">Nothing matched. Try fewer words.</p>
+            <a class="ds-btn ds-btn-secondary" data-goto="search" data-eid="e288">Clear filters</a>
+          </div>
+        </div>
+      </section>
+
+      <section data-state="not-allowed" hidden data-replaces="content" data-eid="e289">
+        <div class="ds-page pr-page" data-eid="e290">
+          <div class="ds-page-head" data-eid="e291">
+            <div data-eid="e292">
+              <h1 class="ds-h1" data-eid="e293">Projects</h1>
+            </div>
+          </div>
+          <div class="ds-empty" style="margin-top: calc(48px * var(--space-scale, 1))" data-eid="e294">
+            <div class="ds-empty-icon" data-eid="e295">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+            </div>
+            <p class="ds-text" data-eid="e296">This app is for invited people. Ask your agency contact for access.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>

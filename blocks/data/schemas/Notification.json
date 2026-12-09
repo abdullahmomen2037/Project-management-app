@@ -1,0 +1,13 @@
+{
+  "schemaName": "Notification",
+  "collectionName": "Notifications",
+  "schemaType": 1,
+  "fields": [
+    { "name": "recipientId", "type": "String", "isArray": false },
+    { "name": "actorName", "type": "String", "isArray": false },
+    { "name": "text", "type": "String", "isArray": false },
+    { "name": "taskId", "type": "String", "isArray": false },
+    { "name": "projectId", "type": "String", "isArray": false },
+    { "name": "isRead", "type": "String", "isArray": false }
+  ]
+}

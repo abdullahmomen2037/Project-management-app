@@ -1,0 +1,4999 @@
+{
+  "version": 1,
+  "target": ".studio/look/61525f69-c57d-4213-8aea-76a0a41f4a85/projects-0.html",
+  "kind": "file",
+  "situation": null,
+  "startedAt": "2026-12-09T10:56:06.568Z",
+  "views": [
+    {
+      "width": 390,
+      "mode": "light",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Projects",
+      "url": "file:///workspace/.studio/look/61525f69-c57d-4213-8aea-76a0a41f4a85/projects-0.html",
+      "situation": null,
+      "document": {
+        "width": 434,
+        "height": 1476,
+        "title": "Projects",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": true,
+        "by": 44,
+        "scrollable": false,
+        "elements": [
+          {
+            "tag": "div",
+            "role": "tablist",
+            "name": "",
+            "text": "All (14) Active (9) Due soon (4) On hold (2)",
+            "classes": "ds-tabs",
+            "eid": "e32",
+            "control": false,
+            "decorative": false,
+            "heading": "Projects",
+            "part": null,
+            "box": {
+              "x": 16,
+              "y": 409,
+              "width": 418,
+              "height": 32
+            },
+            "beyond": 44,
+            "controlsBeyond": []
+          }
+        ]
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "button",
+            "role": "tab",
+            "name": "On hold (2)",
+            "text": "On hold (2)",
+            "classes": "ds-tab",
+            "eid": "e36",
+            "control": true,
+            "decorative": false,
+            "heading": "Projects",
+            "part": null,
+            "box": {
+              "x": 324,
+              "y": 412,
+              "width": 107,
+              "height": 26
+            }
+          },
+          "kind": "viewport",
+          "fully": false,
+          "by": null
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [
+        {
+          "element": {
+            "tag": "button",
+            "role": "button",
+            "name": "Stop",
+            "text": "Stop",
+            "classes": "ds-btn ds-btn-secondary",
+            "eid": "e42",
+            "control": true,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 333,
+              "y": 14,
+              "width": 48,
+              "height": 24
+            }
+          },
+          "by": {
+            "tag": "span",
+            "role": "generic",
+            "name": "MC",
+            "text": "MC",
+            "classes": "ds-avatar",
+            "eid": "e66",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 338,
+              "y": 10,
+              "width": 32,
+              "height": 32
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "b",
+            "role": "generic",
+            "name": "0:25",
+            "text": "0:25",
+            "classes": "",
+            "eid": null,
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 295,
+              "y": 16,
+              "width": 31,
+              "height": 20
+            }
+          },
+          "by": {
+            "tag": "svg",
+            "role": "img",
+            "name": "",
+            "text": "",
+            "classes": "",
+            "eid": null,
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 304,
+              "y": 18,
+              "width": 16,
+              "height": 16
+            }
+          }
+        }
+      ],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Projects",
+          "text": "Projects",
+          "classes": "ds-h1",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 103,
+            "width": 320,
+            "height": 28
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Add project",
+          "text": "Add project",
+          "classes": "ds-btn",
+          "eid": "e13",
+          "control": false,
+          "decorative": false,
+          "heading": "Projects",
+          "part": null,
+          "box": {
+            "x": 99,
+            "y": 171,
+            "width": 105,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 52
+          },
+          "page": {
+            "x": 16,
+            "y": 55,
+            "width": 358,
+            "height": 1421
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Project management app Dashboard Projects Clients Timesheet Invoices Project ma…",
+          "classes": "tt-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 55
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".tt-side { display: flex; flex-direction: column; gap: calc(20px * var(--space-…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 1476
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 55
+          },
+          "content": {
+            "left": 25,
+            "right": 381
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Projects",
+          "box": {
+            "x": 16,
+            "y": 74,
+            "width": 358,
+            "height": 133
+          },
+          "content": {
+            "left": 16,
+            "right": 336
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 17,
+            "y": 656,
+            "width": 500,
+            "height": 731
+          },
+          "content": {
+            "left": 29,
+            "right": 451
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Inter Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Stop",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Notifications",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Clients",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Add project",
+            "primary": true,
+            "radius": 4,
+            "background": "#171717",
+            "part": null
+          },
+          {
+            "name": "All (14)",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Active (9)",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Due soon (4)",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "On hold (2)",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Clear filters",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open time",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Spring brand refresh",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Payroll portal redesign",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Packaging system for cold brew",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Mobile app onboarding",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Annual report layout",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Wayfinding signage",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Menu photography direction",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Investor deck template",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "no-matches",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "projects",
+          "text": "Project management app"
+        },
+        {
+          "target": "clients",
+          "text": "Clients"
+        },
+        {
+          "target": "project-detail",
+          "text": "Add project"
+        },
+        {
+          "target": "search",
+          "text": "Clear filters"
+        },
+        {
+          "target": "timesheet",
+          "text": "Open time"
+        },
+        {
+          "target": "project-detail",
+          "text": "Spring brand refresh"
+        },
+        {
+          "target": "project-detail",
+          "text": "Payroll portal redesign"
+        },
+        {
+          "target": "project-detail",
+          "text": "Packaging system for cold brew"
+        },
+        {
+          "target": "project-detail",
+          "text": "Mobile app onboarding"
+        },
+        {
+          "target": "project-detail",
+          "text": "Annual report layout"
+        },
+        {
+          "target": "project-detail",
+          "text": "Wayfinding signage"
+        },
+        {
+          "target": "project-detail",
+          "text": "Menu photography direction"
+        },
+        {
+          "target": "project-detail",
+          "text": "Investor deck template"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Stop",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Notifications",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Account menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Projects",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "All (14)",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "Active (9)",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "Due soon (4)",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "On hold (2)",
+          "depth": 1
+        },
+        {
+          "role": "textbox",
+          "name": "Search projects and clients",
+          "depth": 1
+        },
+        {
+          "role": "combobox",
+          "name": "Client",
+          "depth": 1
+        },
+        {
+          "role": "combobox",
+          "name": "Lead",
+          "depth": 1
+        },
+        {
+          "role": "combobox",
+          "name": "Sort by",
+          "depth": 1
+        },
+        {
+          "role": "table",
+          "name": "",
+          "rows": 9,
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Spring brand refresh",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Spring brand refresh",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Payroll portal redesign",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Payroll portal redesign",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Packaging system for cold brew",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Packaging system for cold brew",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Mobile app onboarding",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Mobile app onboarding",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Annual report layout",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Annual report layout",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Wayfinding signage",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Wayfinding signage",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Menu photography direction",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Menu photography direction",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Investor deck template",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Investor deck template",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Project management app",
+        "0:25",
+        "Stop",
+        "3",
+        "MC",
+        "Thursday, 12 March 2026",
+        "Projects",
+        "Every piece of work, by client, status and lead.",
+        "Clients",
+        "Add project",
+        "Active",
+        "9",
+        "of 14 projects",
+        "On hold",
+        "2",
+        "Acme Studio, Vela HR",
+        "Due this week",
+        "4",
+        "next by 16 Mar",
+        "Hours tracked",
+        "412.5",
+        "this month",
+        "All (14)",
+        "Active (9)",
+        "Due soon (4)",
+        "On hold (2)",
+        "Clear filters",
+        "Selected 2",
+        "Hours",
+        "96.75",
+        "Billable value",
+        "$11,610.00",
+        "Open time",
+        "Project",
+        "Status",
+        "Due",
+        "Hours",
+        "Spring brand refresh",
+        "PRJ-0142",
+        "Active",
+        "28 Mar 2026",
+        "62.5",
+        "Payroll portal redesign",
+        "PRJ-0141",
+        "On hold",
+        "21 Feb 2026",
+        "34.25",
+        "Packaging system for cold brew",
+        "PRJ-0139",
+        "Active",
+        "10 Mar 2026",
+        "18.0",
+        "Mobile app onboarding",
+        "PRJ-0136",
+        "Active",
+        "16 Mar 2026",
+        "104.5",
+        "Annual report layout",
+        "PRJ-0133",
+        "Planning",
+        "02 Jun 2026",
+        "4.0",
+        "Wayfinding signage",
+        "PRJ-0127",
+        "Complete",
+        "31 Jan 2026",
+        "187.25",
+        "Menu photography direction",
+        "PRJ-0124",
+        "Active",
+        "09 Apr 2026",
+        "21.5",
+        "Investor deck template",
+        "PRJ-0121",
+        "Active",
+        "05 Mar 2026",
+        "47.75",
+        "14",
+        "projects ·",
+        "6",
+        "clients",
+        "Showing 8 of",
+        "14"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 7,
+        "dead": [],
+        "unknownGotos": [
+          {
+            "target": "search",
+            "name": "the Clear filters link"
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - group:\n    - img\n  - text: Project management app 0:25\n  - button \"Stop\"\n  - group:\n    - img\n    - text: \"3\"\n  - group: MC\n  - text: Thursday, 12 March 2026\n  - heading \"Projects\" [level=1]\n  - paragraph: Every piece of work, by client, status and lead.\n  - text: Clients Add project Active 9 of 14 projects On hold 2 Acme Studio, Vela HR Due this week 4 next by 16 Mar Hours tracked 412.5 this month\n  - tablist:\n    - tab \"All (14)\" [selected]\n    - tab \"Active (9)\"\n    - tab \"Due soon (4)\"\n    - tab \"On hold (2)\"\n  - searchbox \"Search projects and clients\"\n  - combobox \"Client\":\n    - option \"All clients\" [selected]\n    - option \"Acme Studio\"\n    - option \"Vela HR\"\n    - option \"Northgate Coffee\"\n    - option \"Meridian Bank\"\n  - combobox \"Lead\":\n    - option \"All leads\" [selected]\n    - option \"Priya Shah\"\n    - option \"Daniel Okafor\"\n    - option \"Mei Lin\"\n  - combobox \"Sort by\":\n    - 'option \"Sort: due date\" [selected]'\n    - 'option \"Sort: project name\"'\n    - 'option \"Sort: client\"'\n    - 'option \"Sort: hours\"'\n  - text: Clear filters\n  - tabpanel:\n    - text: Selected 2 Hours 96.75 Billable value $11,610.00 Open time\n    - table:\n      - rowgroup:\n        - row \"Select Project Status Due Hours Actions\":\n          - columnheader \"Select\"\n          - columnheader \"Project\"\n          - columnheader \"Status\"\n          - columnheader \"Due\"\n          - columnheader \"Hours\"\n          - columnheader \"Actions\"\n      - rowgroup:\n        - row \"Select Spring brand refresh Spring brand refresh PRJ-0142 Active 28 Mar 2026 62.5\":\n          - cell \"Select Spring brand refresh\":\n            - checkbox \"Select Spring brand refresh\" [checked]\n          - cell \"Spring brand refresh PRJ-0142\"\n          - cell \"Active\"\n          - cell \"28 Mar 2026\"\n          - cell \"62.5\"\n          - cell:\n            - group\n        - row \"Select Payroll portal redesign Payroll portal redesign PRJ-0141 On hold 21 Feb 2026 34.25\":\n          - cell \"Select Payroll portal redesign\":\n            - checkbox \"Select Payroll portal redesign\" [checked]\n          - cell \"Payroll portal redesign PRJ-0141\"\n          - cell \"On hold\"\n          - cell \"21 Feb 2026\"\n          - cell \"34.25\"\n          - cell:\n            - group\n        - row \"Select Packaging system for cold brew Packaging system for cold brew PRJ-0139 Active 10 Mar 2026 18.0\":\n          - cell \"Select Packaging system for cold brew\":\n            - checkbox \"Select Packaging system for cold brew\"\n          - cell \"Packaging system for cold brew PRJ-0139\"\n          - cell \"Active\"\n          - cell \"10 Mar 2026\"\n          - cell \"18.0\"\n          - cell:\n            - group\n        - row \"Select Mobile app onboarding Mobile app onboarding PRJ-0136 Active 16 Mar 2026 104.5\":\n          - cell \"Select Mobile app onboarding\":\n            - checkbox \"Select Mobile app onboarding\"\n          - cell \"Mobile app onboarding PRJ-0136\"\n          - cell \"Active\"\n          - cell \"16 Mar 2026\"\n          - cell \"104.5\"\n          - cell:\n            - group\n        - row \"Select Annual report layout Annual report layout PRJ-0133 Planning 02 Jun 2026 4.0\":\n          - cell \"Select Annual report layout\":\n            - checkbox \"Select Annual report layout\"\n          - cell \"Annual report layout PRJ-0133\"\n          - cell \"Planning\"\n          - cell \"02 Jun 2026\"\n          - cell \"4.0\"\n          - cell:\n            - group\n        - row \"Select Wayfinding signage Wayfinding signage PRJ-0127 Complete 31 Jan 2026 187.25\":\n          - cell \"Select Wayfinding signage\":\n            - checkbox \"Select Wayfinding signage\"\n          - cell \"Wayfinding signage PRJ-0127\"\n          - cell \"Complete\"\n          - cell \"31 Jan 2026\"\n          - cell \"187.25\"\n          - cell:\n            - group\n        - row \"Select Menu photography direction Menu photography direction PRJ-0124 Active 09 Apr 2026 21.5\":\n          - cell \"Select Menu photography direction\":\n            - checkbox \"Select Menu photography direction\"\n          - cell \"Menu photography direction PRJ-0124\"\n          - cell \"Active\"\n          - cell \"09 Apr 2026\"\n          - cell \"21.5\"\n          - cell:\n            - group\n        - row \"Select Investor deck template Investor deck template PRJ-0121 Active 05 Mar 2026 47.75\":\n          - cell \"Select Investor deck template\":\n            - checkbox \"Select Investor deck template\"\n          - cell \"Investor deck template PRJ-0121\"\n          - cell \"Active\"\n          - cell \"05 Mar 2026\"\n          - cell \"47.75\"\n          - cell:\n            - group\n    - text: 14 projects · 6 clients Showing 8 of 14",
+      "screenshot": "w390-light.png",
+      "thumbnail": "thumb-w390-light.webp",
+      "modelImage": "model-w390-light.jpg"
+    },
+    {
+      "width": 390,
+      "mode": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Projects",
+      "url": "file:///workspace/.studio/look/61525f69-c57d-4213-8aea-76a0a41f4a85/projects-0.html",
+      "situation": null,
+      "document": {
+        "width": 434,
+        "height": 1476,
+        "title": "Projects",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": true,
+        "by": 44,
+        "scrollable": false,
+        "elements": [
+          {
+            "tag": "div",
+            "role": "tablist",
+            "name": "",
+            "text": "All (14) Active (9) Due soon (4) On hold (2)",
+            "classes": "ds-tabs",
+            "eid": "e32",
+            "control": false,
+            "decorative": false,
+            "heading": "Projects",
+            "part": null,
+            "box": {
+              "x": 16,
+              "y": 409,
+              "width": 418,
+              "height": 32
+            },
+            "beyond": 44,
+            "controlsBeyond": []
+          }
+        ]
+      },
+      "clipped": [
+        {
+          "element": {
+            "tag": "button",
+            "role": "tab",
+            "name": "On hold (2)",
+            "text": "On hold (2)",
+            "classes": "ds-tab",
+            "eid": "e36",
+            "control": true,
+            "decorative": false,
+            "heading": "Projects",
+            "part": null,
+            "box": {
+              "x": 324,
+              "y": 412,
+              "width": 107,
+              "height": 26
+            }
+          },
+          "kind": "viewport",
+          "fully": false,
+          "by": null
+        }
+      ],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [
+        {
+          "element": {
+            "tag": "button",
+            "role": "button",
+            "name": "Stop",
+            "text": "Stop",
+            "classes": "ds-btn ds-btn-secondary",
+            "eid": "e42",
+            "control": true,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 333,
+              "y": 14,
+              "width": 48,
+              "height": 24
+            }
+          },
+          "by": {
+            "tag": "span",
+            "role": "generic",
+            "name": "MC",
+            "text": "MC",
+            "classes": "ds-avatar",
+            "eid": "e66",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 338,
+              "y": 10,
+              "width": 32,
+              "height": 32
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "b",
+            "role": "generic",
+            "name": "0:25",
+            "text": "0:25",
+            "classes": "",
+            "eid": null,
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 295,
+              "y": 16,
+              "width": 31,
+              "height": 20
+            }
+          },
+          "by": {
+            "tag": "svg",
+            "role": "img",
+            "name": "",
+            "text": "",
+            "classes": "",
+            "eid": null,
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 304,
+              "y": 18,
+              "width": 16,
+              "height": 16
+            }
+          }
+        }
+      ],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Projects",
+          "text": "Projects",
+          "classes": "ds-h1",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 103,
+            "width": 320,
+            "height": 28
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Add project",
+          "text": "Add project",
+          "classes": "ds-btn",
+          "eid": "e13",
+          "control": false,
+          "decorative": false,
+          "heading": "Projects",
+          "part": null,
+          "box": {
+            "x": 99,
+            "y": 171,
+            "width": 105,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 52
+          },
+          "page": {
+            "x": 16,
+            "y": 55,
+            "width": 358,
+            "height": 1421
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Project management app Dashboard Projects Clients Timesheet Invoices Project ma…",
+          "classes": "tt-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 55
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".tt-side { display: flex; flex-direction: column; gap: calc(20px * var(--space-…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 1476
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 55
+          },
+          "content": {
+            "left": 25,
+            "right": 381
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Projects",
+          "box": {
+            "x": 16,
+            "y": 74,
+            "width": 358,
+            "height": 133
+          },
+          "content": {
+            "left": 16,
+            "right": 336
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 17,
+            "y": 656,
+            "width": 500,
+            "height": 731
+          },
+          "content": {
+            "left": 29,
+            "right": 451
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Inter Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Stop",
+            "primary": false,
+            "radius": 4,
+            "background": "#171717",
+            "part": "header"
+          },
+          {
+            "name": "Notifications",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Clients",
+            "primary": false,
+            "radius": 4,
+            "background": "#171717",
+            "part": null
+          },
+          {
+            "name": "Add project",
+            "primary": true,
+            "radius": 4,
+            "background": "#818181",
+            "part": null
+          },
+          {
+            "name": "All (14)",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Active (9)",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Due soon (4)",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "On hold (2)",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Clear filters",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open time",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Spring brand refresh",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Payroll portal redesign",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Packaging system for cold brew",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Mobile app onboarding",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Annual report layout",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Wayfinding signage",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Menu photography direction",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Investor deck template",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "no-matches",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "projects",
+          "text": "Project management app"
+        },
+        {
+          "target": "clients",
+          "text": "Clients"
+        },
+        {
+          "target": "project-detail",
+          "text": "Add project"
+        },
+        {
+          "target": "search",
+          "text": "Clear filters"
+        },
+        {
+          "target": "timesheet",
+          "text": "Open time"
+        },
+        {
+          "target": "project-detail",
+          "text": "Spring brand refresh"
+        },
+        {
+          "target": "project-detail",
+          "text": "Payroll portal redesign"
+        },
+        {
+          "target": "project-detail",
+          "text": "Packaging system for cold brew"
+        },
+        {
+          "target": "project-detail",
+          "text": "Mobile app onboarding"
+        },
+        {
+          "target": "project-detail",
+          "text": "Annual report layout"
+        },
+        {
+          "target": "project-detail",
+          "text": "Wayfinding signage"
+        },
+        {
+          "target": "project-detail",
+          "text": "Menu photography direction"
+        },
+        {
+          "target": "project-detail",
+          "text": "Investor deck template"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Stop",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Notifications",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Account menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Projects",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "All (14)",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "Active (9)",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "Due soon (4)",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "On hold (2)",
+          "depth": 1
+        },
+        {
+          "role": "textbox",
+          "name": "Search projects and clients",
+          "depth": 1
+        },
+        {
+          "role": "combobox",
+          "name": "Client",
+          "depth": 1
+        },
+        {
+          "role": "combobox",
+          "name": "Lead",
+          "depth": 1
+        },
+        {
+          "role": "combobox",
+          "name": "Sort by",
+          "depth": 1
+        },
+        {
+          "role": "table",
+          "name": "",
+          "rows": 9,
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Spring brand refresh",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Spring brand refresh",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Payroll portal redesign",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Payroll portal redesign",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Packaging system for cold brew",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Packaging system for cold brew",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Mobile app onboarding",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Mobile app onboarding",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Annual report layout",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Annual report layout",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Wayfinding signage",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Wayfinding signage",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Menu photography direction",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Menu photography direction",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Investor deck template",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Investor deck template",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Project management app",
+        "0:25",
+        "Stop",
+        "3",
+        "MC",
+        "Thursday, 12 March 2026",
+        "Projects",
+        "Every piece of work, by client, status and lead.",
+        "Clients",
+        "Add project",
+        "Active",
+        "9",
+        "of 14 projects",
+        "On hold",
+        "2",
+        "Acme Studio, Vela HR",
+        "Due this week",
+        "4",
+        "next by 16 Mar",
+        "Hours tracked",
+        "412.5",
+        "this month",
+        "All (14)",
+        "Active (9)",
+        "Due soon (4)",
+        "On hold (2)",
+        "Clear filters",
+        "Selected 2",
+        "Hours",
+        "96.75",
+        "Billable value",
+        "$11,610.00",
+        "Open time",
+        "Project",
+        "Status",
+        "Due",
+        "Hours",
+        "Spring brand refresh",
+        "PRJ-0142",
+        "Active",
+        "28 Mar 2026",
+        "62.5",
+        "Payroll portal redesign",
+        "PRJ-0141",
+        "On hold",
+        "21 Feb 2026",
+        "34.25",
+        "Packaging system for cold brew",
+        "PRJ-0139",
+        "Active",
+        "10 Mar 2026",
+        "18.0",
+        "Mobile app onboarding",
+        "PRJ-0136",
+        "Active",
+        "16 Mar 2026",
+        "104.5",
+        "Annual report layout",
+        "PRJ-0133",
+        "Planning",
+        "02 Jun 2026",
+        "4.0",
+        "Wayfinding signage",
+        "PRJ-0127",
+        "Complete",
+        "31 Jan 2026",
+        "187.25",
+        "Menu photography direction",
+        "PRJ-0124",
+        "Active",
+        "09 Apr 2026",
+        "21.5",
+        "Investor deck template",
+        "PRJ-0121",
+        "Active",
+        "05 Mar 2026",
+        "47.75",
+        "14",
+        "projects ·",
+        "6",
+        "clients",
+        "Showing 8 of",
+        "14"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 7,
+        "dead": [],
+        "unknownGotos": [
+          {
+            "target": "search",
+            "name": "the Clear filters link"
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - group:\n    - img\n  - text: Project management app 0:25\n  - button \"Stop\"\n  - group:\n    - img\n    - text: \"3\"\n  - group: MC\n  - text: Thursday, 12 March 2026\n  - heading \"Projects\" [level=1]\n  - paragraph: Every piece of work, by client, status and lead.\n  - text: Clients Add project Active 9 of 14 projects On hold 2 Acme Studio, Vela HR Due this week 4 next by 16 Mar Hours tracked 412.5 this month\n  - tablist:\n    - tab \"All (14)\" [selected]\n    - tab \"Active (9)\"\n    - tab \"Due soon (4)\"\n    - tab \"On hold (2)\"\n  - searchbox \"Search projects and clients\"\n  - combobox \"Client\":\n    - option \"All clients\" [selected]\n    - option \"Acme Studio\"\n    - option \"Vela HR\"\n    - option \"Northgate Coffee\"\n    - option \"Meridian Bank\"\n  - combobox \"Lead\":\n    - option \"All leads\" [selected]\n    - option \"Priya Shah\"\n    - option \"Daniel Okafor\"\n    - option \"Mei Lin\"\n  - combobox \"Sort by\":\n    - 'option \"Sort: due date\" [selected]'\n    - 'option \"Sort: project name\"'\n    - 'option \"Sort: client\"'\n    - 'option \"Sort: hours\"'\n  - text: Clear filters\n  - tabpanel:\n    - text: Selected 2 Hours 96.75 Billable value $11,610.00 Open time\n    - table:\n      - rowgroup:\n        - row \"Select Project Status Due Hours Actions\":\n          - columnheader \"Select\"\n          - columnheader \"Project\"\n          - columnheader \"Status\"\n          - columnheader \"Due\"\n          - columnheader \"Hours\"\n          - columnheader \"Actions\"\n      - rowgroup:\n        - row \"Select Spring brand refresh Spring brand refresh PRJ-0142 Active 28 Mar 2026 62.5\":\n          - cell \"Select Spring brand refresh\":\n            - checkbox \"Select Spring brand refresh\" [checked]\n          - cell \"Spring brand refresh PRJ-0142\"\n          - cell \"Active\"\n          - cell \"28 Mar 2026\"\n          - cell \"62.5\"\n          - cell:\n            - group\n        - row \"Select Payroll portal redesign Payroll portal redesign PRJ-0141 On hold 21 Feb 2026 34.25\":\n          - cell \"Select Payroll portal redesign\":\n            - checkbox \"Select Payroll portal redesign\" [checked]\n          - cell \"Payroll portal redesign PRJ-0141\"\n          - cell \"On hold\"\n          - cell \"21 Feb 2026\"\n          - cell \"34.25\"\n          - cell:\n            - group\n        - row \"Select Packaging system for cold brew Packaging system for cold brew PRJ-0139 Active 10 Mar 2026 18.0\":\n          - cell \"Select Packaging system for cold brew\":\n            - checkbox \"Select Packaging system for cold brew\"\n          - cell \"Packaging system for cold brew PRJ-0139\"\n          - cell \"Active\"\n          - cell \"10 Mar 2026\"\n          - cell \"18.0\"\n          - cell:\n            - group\n        - row \"Select Mobile app onboarding Mobile app onboarding PRJ-0136 Active 16 Mar 2026 104.5\":\n          - cell \"Select Mobile app onboarding\":\n            - checkbox \"Select Mobile app onboarding\"\n          - cell \"Mobile app onboarding PRJ-0136\"\n          - cell \"Active\"\n          - cell \"16 Mar 2026\"\n          - cell \"104.5\"\n          - cell:\n            - group\n        - row \"Select Annual report layout Annual report layout PRJ-0133 Planning 02 Jun 2026 4.0\":\n          - cell \"Select Annual report layout\":\n            - checkbox \"Select Annual report layout\"\n          - cell \"Annual report layout PRJ-0133\"\n          - cell \"Planning\"\n          - cell \"02 Jun 2026\"\n          - cell \"4.0\"\n          - cell:\n            - group\n        - row \"Select Wayfinding signage Wayfinding signage PRJ-0127 Complete 31 Jan 2026 187.25\":\n          - cell \"Select Wayfinding signage\":\n            - checkbox \"Select Wayfinding signage\"\n          - cell \"Wayfinding signage PRJ-0127\"\n          - cell \"Complete\"\n          - cell \"31 Jan 2026\"\n          - cell \"187.25\"\n          - cell:\n            - group\n        - row \"Select Menu photography direction Menu photography direction PRJ-0124 Active 09 Apr 2026 21.5\":\n          - cell \"Select Menu photography direction\":\n            - checkbox \"Select Menu photography direction\"\n          - cell \"Menu photography direction PRJ-0124\"\n          - cell \"Active\"\n          - cell \"09 Apr 2026\"\n          - cell \"21.5\"\n          - cell:\n            - group\n        - row \"Select Investor deck template Investor deck template PRJ-0121 Active 05 Mar 2026 47.75\":\n          - cell \"Select Investor deck template\":\n            - checkbox \"Select Investor deck template\"\n          - cell \"Investor deck template PRJ-0121\"\n          - cell \"Active\"\n          - cell \"05 Mar 2026\"\n          - cell \"47.75\"\n          - cell:\n            - group\n    - text: 14 projects · 6 clients Showing 8 of 14",
+      "screenshot": "w390-dark.png",
+      "thumbnail": "thumb-w390-dark.webp",
+      "modelImage": "model-w390-dark.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "light",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Projects",
+      "url": "file:///workspace/.studio/look/61525f69-c57d-4213-8aea-76a0a41f4a85/projects-0.html",
+      "situation": null,
+      "document": {
+        "width": 834,
+        "height": 1112,
+        "title": "Projects",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Projects",
+          "text": "Projects",
+          "classes": "ds-h1",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 103,
+            "width": 320,
+            "height": 28
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Add project",
+          "text": "Add project",
+          "classes": "ds-btn",
+          "eid": "e13",
+          "control": false,
+          "decorative": false,
+          "heading": "Projects",
+          "part": null,
+          "box": {
+            "x": 705,
+            "y": 124,
+            "width": 105,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 52
+          },
+          "page": {
+            "x": 24,
+            "y": 55,
+            "width": 786,
+            "height": 1025
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Project management app Dashboard Projects Clients Timesheet Invoices Project ma…",
+          "classes": "tt-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 55
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".tt-side { display: flex; flex-direction: column; gap: calc(20px * var(--space-…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 1112
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 55
+          },
+          "content": {
+            "left": 33,
+            "right": 800
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Projects",
+          "box": {
+            "x": 24,
+            "y": 74,
+            "width": 786,
+            "height": 85
+          },
+          "content": {
+            "left": 24,
+            "right": 795
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 25,
+            "y": 542,
+            "width": 784,
+            "height": 449
+          },
+          "content": {
+            "left": 37,
+            "right": 747
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Inter Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Stop",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Notifications",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Clients",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Add project",
+            "primary": true,
+            "radius": 4,
+            "background": "#171717",
+            "part": null
+          },
+          {
+            "name": "All (14)",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Active (9)",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Due soon (4)",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "On hold (2)",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Clear filters",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open time",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Spring brand refresh",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Payroll portal redesign",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Packaging system for cold brew",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Mobile app onboarding",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Annual report layout",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Wayfinding signage",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Menu photography direction",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Investor deck template",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "no-matches",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "projects",
+          "text": "Project management app"
+        },
+        {
+          "target": "clients",
+          "text": "Clients"
+        },
+        {
+          "target": "project-detail",
+          "text": "Add project"
+        },
+        {
+          "target": "search",
+          "text": "Clear filters"
+        },
+        {
+          "target": "timesheet",
+          "text": "Open time"
+        },
+        {
+          "target": "project-detail",
+          "text": "Spring brand refresh"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Payroll portal redesign"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Packaging system for cold brew"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Mobile app onboarding"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Annual report layout"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Wayfinding signage"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Menu photography direction"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Investor deck template"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Stop",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Notifications",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Account menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Projects",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "All (14)",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "Active (9)",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "Due soon (4)",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "On hold (2)",
+          "depth": 1
+        },
+        {
+          "role": "textbox",
+          "name": "Search projects and clients",
+          "depth": 1
+        },
+        {
+          "role": "combobox",
+          "name": "Client",
+          "depth": 1
+        },
+        {
+          "role": "combobox",
+          "name": "Lead",
+          "depth": 1
+        },
+        {
+          "role": "combobox",
+          "name": "Sort by",
+          "depth": 1
+        },
+        {
+          "role": "table",
+          "name": "",
+          "rows": 9,
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Spring brand refresh",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Spring brand refresh",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Payroll portal redesign",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Payroll portal redesign",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Packaging system for cold brew",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Packaging system for cold brew",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Mobile app onboarding",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Mobile app onboarding",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Annual report layout",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Annual report layout",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Wayfinding signage",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Wayfinding signage",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Menu photography direction",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Menu photography direction",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Investor deck template",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Investor deck template",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Project management app",
+        "Tracking",
+        "0:25",
+        "Stop",
+        "3",
+        "MC",
+        "Thursday, 12 March 2026",
+        "Projects",
+        "Every piece of work, by client, status and lead.",
+        "Clients",
+        "Add project",
+        "Active",
+        "9",
+        "of 14 projects",
+        "On hold",
+        "2",
+        "Acme Studio, Vela HR",
+        "Due this week",
+        "4",
+        "next by 16 Mar",
+        "Hours tracked",
+        "412.5",
+        "this month",
+        "All (14)",
+        "Active (9)",
+        "Due soon (4)",
+        "On hold (2)",
+        "Clear filters",
+        "Selected 2",
+        "Hours",
+        "96.75",
+        "Billable value",
+        "$11,610.00",
+        "Open time",
+        "Project",
+        "Status",
+        "Due",
+        "Hours",
+        "Spring brand refresh",
+        "PRJ-0142",
+        "Active",
+        "28 Mar 2026",
+        "62.5",
+        "Open",
+        "Payroll portal redesign",
+        "PRJ-0141",
+        "On hold",
+        "21 Feb 2026",
+        "34.25",
+        "Open",
+        "Packaging system for cold brew",
+        "PRJ-0139",
+        "Active",
+        "10 Mar 2026",
+        "18.0",
+        "Open",
+        "Mobile app onboarding",
+        "PRJ-0136",
+        "Active",
+        "16 Mar 2026",
+        "104.5",
+        "Open",
+        "Annual report layout",
+        "PRJ-0133",
+        "Planning",
+        "02 Jun 2026",
+        "4.0",
+        "Open",
+        "Wayfinding signage",
+        "PRJ-0127",
+        "Complete",
+        "31 Jan 2026",
+        "187.25",
+        "Open",
+        "Menu photography direction",
+        "PRJ-0124",
+        "Active",
+        "09 Apr 2026",
+        "21.5",
+        "Open",
+        "Investor deck template",
+        "PRJ-0121",
+        "Active",
+        "05 Mar 2026",
+        "47.75",
+        "Open",
+        "14",
+        "projects ·",
+        "6",
+        "clients",
+        "Showing 8 of",
+        "14"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 7,
+        "dead": [],
+        "unknownGotos": [
+          {
+            "target": "search",
+            "name": "the Clear filters link"
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - group:\n    - img\n  - text: Project management app Tracking 0:25\n  - button \"Stop\"\n  - group:\n    - img\n    - text: \"3\"\n  - group: MC\n  - text: Thursday, 12 March 2026\n  - heading \"Projects\" [level=1]\n  - paragraph: Every piece of work, by client, status and lead.\n  - text: Clients Add project Active 9 of 14 projects On hold 2 Acme Studio, Vela HR Due this week 4 next by 16 Mar Hours tracked 412.5 this month\n  - tablist:\n    - tab \"All (14)\" [selected]\n    - tab \"Active (9)\"\n    - tab \"Due soon (4)\"\n    - tab \"On hold (2)\"\n  - searchbox \"Search projects and clients\"\n  - combobox \"Client\":\n    - option \"All clients\" [selected]\n    - option \"Acme Studio\"\n    - option \"Vela HR\"\n    - option \"Northgate Coffee\"\n    - option \"Meridian Bank\"\n  - combobox \"Lead\":\n    - option \"All leads\" [selected]\n    - option \"Priya Shah\"\n    - option \"Daniel Okafor\"\n    - option \"Mei Lin\"\n  - combobox \"Sort by\":\n    - 'option \"Sort: due date\" [selected]'\n    - 'option \"Sort: project name\"'\n    - 'option \"Sort: client\"'\n    - 'option \"Sort: hours\"'\n  - text: Clear filters\n  - tabpanel:\n    - text: Selected 2 Hours 96.75 Billable value $11,610.00 Open time\n    - table:\n      - rowgroup:\n        - row \"Select Project Status Due Hours Actions\":\n          - columnheader \"Select\"\n          - columnheader \"Project\"\n          - columnheader \"Status\"\n          - columnheader \"Due\"\n          - columnheader \"Hours\"\n          - columnheader \"Actions\"\n      - rowgroup:\n        - row \"Select Spring brand refresh Spring brand refresh PRJ-0142 Active 28 Mar 2026 62.5 Open\":\n          - cell \"Select Spring brand refresh\":\n            - checkbox \"Select Spring brand refresh\" [checked]\n          - cell \"Spring brand refresh PRJ-0142\"\n          - cell \"Active\"\n          - cell \"28 Mar 2026\"\n          - cell \"62.5\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Payroll portal redesign Payroll portal redesign PRJ-0141 On hold 21 Feb 2026 34.25 Open\":\n          - cell \"Select Payroll portal redesign\":\n            - checkbox \"Select Payroll portal redesign\" [checked]\n          - cell \"Payroll portal redesign PRJ-0141\"\n          - cell \"On hold\"\n          - cell \"21 Feb 2026\"\n          - cell \"34.25\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Packaging system for cold brew Packaging system for cold brew PRJ-0139 Active 10 Mar 2026 18.0 Open\":\n          - cell \"Select Packaging system for cold brew\":\n            - checkbox \"Select Packaging system for cold brew\"\n          - cell \"Packaging system for cold brew PRJ-0139\"\n          - cell \"Active\"\n          - cell \"10 Mar 2026\"\n          - cell \"18.0\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Mobile app onboarding Mobile app onboarding PRJ-0136 Active 16 Mar 2026 104.5 Open\":\n          - cell \"Select Mobile app onboarding\":\n            - checkbox \"Select Mobile app onboarding\"\n          - cell \"Mobile app onboarding PRJ-0136\"\n          - cell \"Active\"\n          - cell \"16 Mar 2026\"\n          - cell \"104.5\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Annual report layout Annual report layout PRJ-0133 Planning 02 Jun 2026 4.0 Open\":\n          - cell \"Select Annual report layout\":\n            - checkbox \"Select Annual report layout\"\n          - cell \"Annual report layout PRJ-0133\"\n          - cell \"Planning\"\n          - cell \"02 Jun 2026\"\n          - cell \"4.0\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Wayfinding signage Wayfinding signage PRJ-0127 Complete 31 Jan 2026 187.25 Open\":\n          - cell \"Select Wayfinding signage\":\n            - checkbox \"Select Wayfinding signage\"\n          - cell \"Wayfinding signage PRJ-0127\"\n          - cell \"Complete\"\n          - cell \"31 Jan 2026\"\n          - cell \"187.25\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Menu photography direction Menu photography direction PRJ-0124 Active 09 Apr 2026 21.5 Open\":\n          - cell \"Select Menu photography direction\":\n            - checkbox \"Select Menu photography direction\"\n          - cell \"Menu photography direction PRJ-0124\"\n          - cell \"Active\"\n          - cell \"09 Apr 2026\"\n          - cell \"21.5\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Investor deck template Investor deck template PRJ-0121 Active 05 Mar 2026 47.75 Open\":\n          - cell \"Select Investor deck template\":\n            - checkbox \"Select Investor deck template\"\n          - cell \"Investor deck template PRJ-0121\"\n          - cell \"Active\"\n          - cell \"05 Mar 2026\"\n          - cell \"47.75\"\n          - cell \"Open\":\n            - text: Open\n            - group\n    - text: 14 projects · 6 clients Showing 8 of 14",
+      "screenshot": "w834-light.png",
+      "thumbnail": "thumb-w834-light.webp",
+      "modelImage": "model-w834-light.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "dark",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Projects",
+      "url": "file:///workspace/.studio/look/61525f69-c57d-4213-8aea-76a0a41f4a85/projects-0.html",
+      "situation": null,
+      "document": {
+        "width": 834,
+        "height": 1112,
+        "title": "Projects",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Projects",
+          "text": "Projects",
+          "classes": "ds-h1",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 103,
+            "width": 320,
+            "height": 28
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Add project",
+          "text": "Add project",
+          "classes": "ds-btn",
+          "eid": "e13",
+          "control": false,
+          "decorative": false,
+          "heading": "Projects",
+          "part": null,
+          "box": {
+            "x": 705,
+            "y": 124,
+            "width": 105,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 52
+          },
+          "page": {
+            "x": 24,
+            "y": 55,
+            "width": 786,
+            "height": 1025
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Project management app Dashboard Projects Clients Timesheet Invoices Project ma…",
+          "classes": "tt-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 55
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".tt-side { display: flex; flex-direction: column; gap: calc(20px * var(--space-…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 1112
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 55
+          },
+          "content": {
+            "left": 33,
+            "right": 800
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Projects",
+          "box": {
+            "x": 24,
+            "y": 74,
+            "width": 786,
+            "height": 85
+          },
+          "content": {
+            "left": 24,
+            "right": 795
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 25,
+            "y": 542,
+            "width": 784,
+            "height": 449
+          },
+          "content": {
+            "left": 37,
+            "right": 747
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Inter Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Stop",
+            "primary": false,
+            "radius": 4,
+            "background": "#171717",
+            "part": "header"
+          },
+          {
+            "name": "Notifications",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Clients",
+            "primary": false,
+            "radius": 4,
+            "background": "#171717",
+            "part": null
+          },
+          {
+            "name": "Add project",
+            "primary": true,
+            "radius": 4,
+            "background": "#818181",
+            "part": null
+          },
+          {
+            "name": "All (14)",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Active (9)",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Due soon (4)",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "On hold (2)",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Clear filters",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open time",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Spring brand refresh",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Payroll portal redesign",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Packaging system for cold brew",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Mobile app onboarding",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Annual report layout",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Wayfinding signage",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Menu photography direction",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Investor deck template",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "no-matches",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "projects",
+          "text": "Project management app"
+        },
+        {
+          "target": "clients",
+          "text": "Clients"
+        },
+        {
+          "target": "project-detail",
+          "text": "Add project"
+        },
+        {
+          "target": "search",
+          "text": "Clear filters"
+        },
+        {
+          "target": "timesheet",
+          "text": "Open time"
+        },
+        {
+          "target": "project-detail",
+          "text": "Spring brand refresh"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Payroll portal redesign"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Packaging system for cold brew"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Mobile app onboarding"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Annual report layout"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Wayfinding signage"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Menu photography direction"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Investor deck template"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Stop",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Notifications",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Account menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Projects",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "All (14)",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "Active (9)",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "Due soon (4)",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "On hold (2)",
+          "depth": 1
+        },
+        {
+          "role": "textbox",
+          "name": "Search projects and clients",
+          "depth": 1
+        },
+        {
+          "role": "combobox",
+          "name": "Client",
+          "depth": 1
+        },
+        {
+          "role": "combobox",
+          "name": "Lead",
+          "depth": 1
+        },
+        {
+          "role": "combobox",
+          "name": "Sort by",
+          "depth": 1
+        },
+        {
+          "role": "table",
+          "name": "",
+          "rows": 9,
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Spring brand refresh",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Spring brand refresh",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Payroll portal redesign",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Payroll portal redesign",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Packaging system for cold brew",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Packaging system for cold brew",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Mobile app onboarding",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Mobile app onboarding",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Annual report layout",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Annual report layout",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Wayfinding signage",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Wayfinding signage",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Menu photography direction",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Menu photography direction",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Investor deck template",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Investor deck template",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Project management app",
+        "Tracking",
+        "0:25",
+        "Stop",
+        "3",
+        "MC",
+        "Thursday, 12 March 2026",
+        "Projects",
+        "Every piece of work, by client, status and lead.",
+        "Clients",
+        "Add project",
+        "Active",
+        "9",
+        "of 14 projects",
+        "On hold",
+        "2",
+        "Acme Studio, Vela HR",
+        "Due this week",
+        "4",
+        "next by 16 Mar",
+        "Hours tracked",
+        "412.5",
+        "this month",
+        "All (14)",
+        "Active (9)",
+        "Due soon (4)",
+        "On hold (2)",
+        "Clear filters",
+        "Selected 2",
+        "Hours",
+        "96.75",
+        "Billable value",
+        "$11,610.00",
+        "Open time",
+        "Project",
+        "Status",
+        "Due",
+        "Hours",
+        "Spring brand refresh",
+        "PRJ-0142",
+        "Active",
+        "28 Mar 2026",
+        "62.5",
+        "Open",
+        "Payroll portal redesign",
+        "PRJ-0141",
+        "On hold",
+        "21 Feb 2026",
+        "34.25",
+        "Open",
+        "Packaging system for cold brew",
+        "PRJ-0139",
+        "Active",
+        "10 Mar 2026",
+        "18.0",
+        "Open",
+        "Mobile app onboarding",
+        "PRJ-0136",
+        "Active",
+        "16 Mar 2026",
+        "104.5",
+        "Open",
+        "Annual report layout",
+        "PRJ-0133",
+        "Planning",
+        "02 Jun 2026",
+        "4.0",
+        "Open",
+        "Wayfinding signage",
+        "PRJ-0127",
+        "Complete",
+        "31 Jan 2026",
+        "187.25",
+        "Open",
+        "Menu photography direction",
+        "PRJ-0124",
+        "Active",
+        "09 Apr 2026",
+        "21.5",
+        "Open",
+        "Investor deck template",
+        "PRJ-0121",
+        "Active",
+        "05 Mar 2026",
+        "47.75",
+        "Open",
+        "14",
+        "projects ·",
+        "6",
+        "clients",
+        "Showing 8 of",
+        "14"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 7,
+        "dead": [],
+        "unknownGotos": [
+          {
+            "target": "search",
+            "name": "the Clear filters link"
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - group:\n    - img\n  - text: Project management app Tracking 0:25\n  - button \"Stop\"\n  - group:\n    - img\n    - text: \"3\"\n  - group: MC\n  - text: Thursday, 12 March 2026\n  - heading \"Projects\" [level=1]\n  - paragraph: Every piece of work, by client, status and lead.\n  - text: Clients Add project Active 9 of 14 projects On hold 2 Acme Studio, Vela HR Due this week 4 next by 16 Mar Hours tracked 412.5 this month\n  - tablist:\n    - tab \"All (14)\" [selected]\n    - tab \"Active (9)\"\n    - tab \"Due soon (4)\"\n    - tab \"On hold (2)\"\n  - searchbox \"Search projects and clients\"\n  - combobox \"Client\":\n    - option \"All clients\" [selected]\n    - option \"Acme Studio\"\n    - option \"Vela HR\"\n    - option \"Northgate Coffee\"\n    - option \"Meridian Bank\"\n  - combobox \"Lead\":\n    - option \"All leads\" [selected]\n    - option \"Priya Shah\"\n    - option \"Daniel Okafor\"\n    - option \"Mei Lin\"\n  - combobox \"Sort by\":\n    - 'option \"Sort: due date\" [selected]'\n    - 'option \"Sort: project name\"'\n    - 'option \"Sort: client\"'\n    - 'option \"Sort: hours\"'\n  - text: Clear filters\n  - tabpanel:\n    - text: Selected 2 Hours 96.75 Billable value $11,610.00 Open time\n    - table:\n      - rowgroup:\n        - row \"Select Project Status Due Hours Actions\":\n          - columnheader \"Select\"\n          - columnheader \"Project\"\n          - columnheader \"Status\"\n          - columnheader \"Due\"\n          - columnheader \"Hours\"\n          - columnheader \"Actions\"\n      - rowgroup:\n        - row \"Select Spring brand refresh Spring brand refresh PRJ-0142 Active 28 Mar 2026 62.5 Open\":\n          - cell \"Select Spring brand refresh\":\n            - checkbox \"Select Spring brand refresh\" [checked]\n          - cell \"Spring brand refresh PRJ-0142\"\n          - cell \"Active\"\n          - cell \"28 Mar 2026\"\n          - cell \"62.5\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Payroll portal redesign Payroll portal redesign PRJ-0141 On hold 21 Feb 2026 34.25 Open\":\n          - cell \"Select Payroll portal redesign\":\n            - checkbox \"Select Payroll portal redesign\" [checked]\n          - cell \"Payroll portal redesign PRJ-0141\"\n          - cell \"On hold\"\n          - cell \"21 Feb 2026\"\n          - cell \"34.25\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Packaging system for cold brew Packaging system for cold brew PRJ-0139 Active 10 Mar 2026 18.0 Open\":\n          - cell \"Select Packaging system for cold brew\":\n            - checkbox \"Select Packaging system for cold brew\"\n          - cell \"Packaging system for cold brew PRJ-0139\"\n          - cell \"Active\"\n          - cell \"10 Mar 2026\"\n          - cell \"18.0\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Mobile app onboarding Mobile app onboarding PRJ-0136 Active 16 Mar 2026 104.5 Open\":\n          - cell \"Select Mobile app onboarding\":\n            - checkbox \"Select Mobile app onboarding\"\n          - cell \"Mobile app onboarding PRJ-0136\"\n          - cell \"Active\"\n          - cell \"16 Mar 2026\"\n          - cell \"104.5\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Annual report layout Annual report layout PRJ-0133 Planning 02 Jun 2026 4.0 Open\":\n          - cell \"Select Annual report layout\":\n            - checkbox \"Select Annual report layout\"\n          - cell \"Annual report layout PRJ-0133\"\n          - cell \"Planning\"\n          - cell \"02 Jun 2026\"\n          - cell \"4.0\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Wayfinding signage Wayfinding signage PRJ-0127 Complete 31 Jan 2026 187.25 Open\":\n          - cell \"Select Wayfinding signage\":\n            - checkbox \"Select Wayfinding signage\"\n          - cell \"Wayfinding signage PRJ-0127\"\n          - cell \"Complete\"\n          - cell \"31 Jan 2026\"\n          - cell \"187.25\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Menu photography direction Menu photography direction PRJ-0124 Active 09 Apr 2026 21.5 Open\":\n          - cell \"Select Menu photography direction\":\n            - checkbox \"Select Menu photography direction\"\n          - cell \"Menu photography direction PRJ-0124\"\n          - cell \"Active\"\n          - cell \"09 Apr 2026\"\n          - cell \"21.5\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Investor deck template Investor deck template PRJ-0121 Active 05 Mar 2026 47.75 Open\":\n          - cell \"Select Investor deck template\":\n            - checkbox \"Select Investor deck template\"\n          - cell \"Investor deck template PRJ-0121\"\n          - cell \"Active\"\n          - cell \"05 Mar 2026\"\n          - cell \"47.75\"\n          - cell \"Open\":\n            - text: Open\n            - group\n    - text: 14 projects · 6 clients Showing 8 of 14",
+      "screenshot": "w834-dark.png",
+      "thumbnail": "thumb-w834-dark.webp",
+      "modelImage": "model-w834-dark.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "light",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Projects",
+      "url": "file:///workspace/.studio/look/61525f69-c57d-4213-8aea-76a0a41f4a85/projects-0.html",
+      "situation": null,
+      "document": {
+        "width": 1280,
+        "height": 959,
+        "title": "Projects",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Projects",
+          "text": "Projects",
+          "classes": "ds-h1",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 272,
+            "y": 103,
+            "width": 320,
+            "height": 28
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Add project",
+          "text": "Add project",
+          "classes": "ds-btn",
+          "eid": "e13",
+          "control": false,
+          "decorative": false,
+          "heading": "Projects",
+          "part": null,
+          "box": {
+            "x": 1151,
+            "y": 124,
+            "width": 105,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 272,
+            "y": 0,
+            "width": 984,
+            "height": 52
+          },
+          "page": {
+            "x": 272,
+            "y": 55,
+            "width": 984,
+            "height": 904
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Project management app Dashboard Projects Clients Timesheet Invoices Project ma…",
+          "classes": "tt-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 248,
+            "y": 0,
+            "width": 1032,
+            "height": 55
+          },
+          "atTop": true,
+          "fullWidth": false
+        },
+        "footer": null,
+        "sidebar": {
+          "tag": "aside",
+          "role": "complementary",
+          "name": "",
+          "text": "Ledger Project management app Dashboard Projects Clients Timesheet Invoices MC …",
+          "classes": "tt-side",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "sidebar",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 248,
+            "height": 959
+          },
+          "besideContent": true
+        },
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".tt-side { display: flex; flex-direction: column; gap: calc(20px * var(--space-…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 959
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 248,
+            "y": 0,
+            "width": 1032,
+            "height": 55
+          },
+          "content": {
+            "left": 305,
+            "right": 1252
+          }
+        },
+        {
+          "kind": "sidebar",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 248,
+            "height": 959
+          },
+          "content": {
+            "left": 16,
+            "right": 192
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Projects",
+          "box": {
+            "x": 272,
+            "y": 74,
+            "width": 984,
+            "height": 85
+          },
+          "content": {
+            "left": 272,
+            "right": 1241
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 273,
+            "y": 421,
+            "width": 982,
+            "height": 449
+          },
+          "content": {
+            "left": 285,
+            "right": 1193
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Inter Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Sign out",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": "sidebar"
+          },
+          {
+            "name": "Stop",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Notifications",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Clients",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Add project",
+            "primary": true,
+            "radius": 4,
+            "background": "#171717",
+            "part": null
+          },
+          {
+            "name": "All (14)",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Active (9)",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Due soon (4)",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "On hold (2)",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Clear filters",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open time",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Spring brand refresh",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Payroll portal redesign",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Packaging system for cold brew",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Mobile app onboarding",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Annual report layout",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Wayfinding signage",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Menu photography direction",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Investor deck template",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "no-matches",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "projects",
+          "text": "Project management app"
+        },
+        {
+          "target": "projects",
+          "text": "Dashboard"
+        },
+        {
+          "target": "projects",
+          "text": "Projects"
+        },
+        {
+          "target": "clients",
+          "text": "Clients"
+        },
+        {
+          "target": "timesheet",
+          "text": "Timesheet"
+        },
+        {
+          "target": "invoices",
+          "text": "Invoices"
+        },
+        {
+          "target": "sign-in",
+          "text": "Sign out"
+        },
+        {
+          "target": "clients",
+          "text": "Clients"
+        },
+        {
+          "target": "project-detail",
+          "text": "Add project"
+        },
+        {
+          "target": "search",
+          "text": "Clear filters"
+        },
+        {
+          "target": "timesheet",
+          "text": "Open time"
+        },
+        {
+          "target": "project-detail",
+          "text": "Spring brand refresh"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Payroll portal redesign"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Packaging system for cold brew"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Mobile app onboarding"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Annual report layout"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Wayfinding signage"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Menu photography direction"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Investor deck template"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Sections",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "button",
+          "name": "Search",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Stop",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Notifications",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Account menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Projects",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "All (14)",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "Active (9)",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "Due soon (4)",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "On hold (2)",
+          "depth": 1
+        },
+        {
+          "role": "textbox",
+          "name": "Search projects and clients",
+          "depth": 1
+        },
+        {
+          "role": "combobox",
+          "name": "Client",
+          "depth": 1
+        },
+        {
+          "role": "combobox",
+          "name": "Lead",
+          "depth": 1
+        },
+        {
+          "role": "combobox",
+          "name": "Sort by",
+          "depth": 1
+        },
+        {
+          "role": "table",
+          "name": "",
+          "rows": 9,
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Spring brand refresh",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Spring brand refresh",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Payroll portal redesign",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Payroll portal redesign",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Packaging system for cold brew",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Packaging system for cold brew",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Mobile app onboarding",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Mobile app onboarding",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Annual report layout",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Annual report layout",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Wayfinding signage",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Wayfinding signage",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Menu photography direction",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Menu photography direction",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Investor deck template",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Investor deck template",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Ledger",
+        "Project management app",
+        "Dashboard",
+        "Projects",
+        "Clients",
+        "Timesheet",
+        "Invoices",
+        "MC",
+        "Mara Cole",
+        "Admin",
+        "Sign out",
+        "Search projects, tasks, clients",
+        "Tracking",
+        "0:25",
+        "Logo lockups",
+        "Stop",
+        "3",
+        "MC",
+        "Mara Cole",
+        "Admin",
+        "Thursday, 12 March 2026",
+        "Projects",
+        "Every piece of work, by client, status and lead.",
+        "Clients",
+        "Add project",
+        "Active",
+        "9",
+        "of 14 projects",
+        "On hold",
+        "2",
+        "Acme Studio, Vela HR",
+        "Due this week",
+        "4",
+        "next by 16 Mar",
+        "Hours tracked",
+        "412.5",
+        "this month",
+        "All (14)",
+        "Active (9)",
+        "Due soon (4)",
+        "On hold (2)",
+        "Clear filters",
+        "Selected 2",
+        "Hours",
+        "96.75",
+        "Billable value",
+        "$11,610.00",
+        "Open time",
+        "Project",
+        "Client",
+        "Status",
+        "Lead",
+        "Due",
+        "Hours",
+        "Spring brand refresh",
+        "PRJ-0142",
+        "Acme Studio",
+        "Active",
+        "PS",
+        "Priya Shah",
+        "28 Mar 2026",
+        "62.5",
+        "Open",
+        "Payroll portal redesign",
+        "PRJ-0141",
+        "Vela HR",
+        "On hold",
+        "DO",
+        "Daniel Okafor",
+        "21 Feb 2026",
+        "34.25",
+        "Open",
+        "Packaging system for cold brew",
+        "PRJ-0139",
+        "Northgate Coffee",
+        "Active",
+        "ML",
+        "Mei Lin",
+        "10 Mar 2026",
+        "18.0",
+        "Open",
+        "Mobile app onboarding",
+        "PRJ-0136",
+        "Meridian Bank",
+        "Active",
+        "PS",
+        "Priya Shah",
+        "16 Mar 2026",
+        "104.5",
+        "Open",
+        "Annual report layout",
+        "PRJ-0133",
+        "Harwell & Finch",
+        "Planning",
+        "DO",
+        "Daniel Okafor",
+        "02 Jun 2026",
+        "4.0",
+        "Open",
+        "Wayfinding signage",
+        "PRJ-0127",
+        "Riverside Health",
+        "Complete",
+        "ML",
+        "Mei Lin",
+        "31 Jan 2026",
+        "187.25",
+        "Open",
+        "Menu photography direction",
+        "PRJ-0124",
+        "Sable Kitchen",
+        "Active",
+        "PS",
+        "Priya Shah",
+        "09 Apr 2026",
+        "21.5",
+        "Open",
+        "Investor deck template",
+        "PRJ-0121",
+        "Lumen Ventures",
+        "Active",
+        "DO",
+        "Daniel Okafor",
+        "05 Mar 2026",
+        "47.75",
+        "Open",
+        "14",
+        "projects ·",
+        "6",
+        "clients",
+        "Showing 8 of",
+        "14"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 7,
+        "dead": [],
+        "unknownGotos": [
+          {
+            "target": "search",
+            "name": "the Clear filters link"
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - complementary:\n    - text: Ledger Project management app\n    - navigation \"Sections\":\n      - img\n      - text: Dashboard\n      - img\n      - text: Projects\n      - img\n      - text: Clients\n      - img\n      - text: Timesheet\n      - img\n      - text: Invoices\n    - text: MC Mara Cole Admin Sign out\n  - group:\n    - img\n    - text: Search projects, tasks, clients\n  - text: Tracking 0:25 Logo lockups\n  - button \"Stop\"\n  - group:\n    - img\n    - text: \"3\"\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - group: MC Mara Cole Admin\n  - text: Thursday, 12 March 2026\n  - heading \"Projects\" [level=1]\n  - paragraph: Every piece of work, by client, status and lead.\n  - text: Clients Add project Active 9 of 14 projects On hold 2 Acme Studio, Vela HR Due this week 4 next by 16 Mar Hours tracked 412.5 this month\n  - tablist:\n    - tab \"All (14)\" [selected]\n    - tab \"Active (9)\"\n    - tab \"Due soon (4)\"\n    - tab \"On hold (2)\"\n  - searchbox \"Search projects and clients\"\n  - combobox \"Client\":\n    - option \"All clients\" [selected]\n    - option \"Acme Studio\"\n    - option \"Vela HR\"\n    - option \"Northgate Coffee\"\n    - option \"Meridian Bank\"\n  - combobox \"Lead\":\n    - option \"All leads\" [selected]\n    - option \"Priya Shah\"\n    - option \"Daniel Okafor\"\n    - option \"Mei Lin\"\n  - combobox \"Sort by\":\n    - 'option \"Sort: due date\" [selected]'\n    - 'option \"Sort: project name\"'\n    - 'option \"Sort: client\"'\n    - 'option \"Sort: hours\"'\n  - text: Clear filters\n  - tabpanel:\n    - text: Selected 2 Hours 96.75 Billable value $11,610.00 Open time\n    - table:\n      - rowgroup:\n        - row \"Select Project Client Status Lead Due Hours Actions\":\n          - columnheader \"Select\"\n          - columnheader \"Project\"\n          - columnheader \"Client\"\n          - columnheader \"Status\"\n          - columnheader \"Lead\"\n          - columnheader \"Due\"\n          - columnheader \"Hours\"\n          - columnheader \"Actions\"\n      - rowgroup:\n        - row \"Select Spring brand refresh Spring brand refresh PRJ-0142 Acme Studio Active PS Priya Shah 28 Mar 2026 62.5 Open\":\n          - cell \"Select Spring brand refresh\":\n            - checkbox \"Select Spring brand refresh\" [checked]\n          - cell \"Spring brand refresh PRJ-0142\"\n          - cell \"Acme Studio\"\n          - cell \"Active\"\n          - cell \"PS Priya Shah\"\n          - cell \"28 Mar 2026\"\n          - cell \"62.5\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Payroll portal redesign Payroll portal redesign PRJ-0141 Vela HR On hold DO Daniel Okafor 21 Feb 2026 34.25 Open\":\n          - cell \"Select Payroll portal redesign\":\n            - checkbox \"Select Payroll portal redesign\" [checked]\n          - cell \"Payroll portal redesign PRJ-0141\"\n          - cell \"Vela HR\"\n          - cell \"On hold\"\n          - cell \"DO Daniel Okafor\"\n          - cell \"21 Feb 2026\"\n          - cell \"34.25\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Packaging system for cold brew Packaging system for cold brew PRJ-0139 Northgate Coffee Active ML Mei Lin 10 Mar 2026 18.0 Open\":\n          - cell \"Select Packaging system for cold brew\":\n            - checkbox \"Select Packaging system for cold brew\"\n          - cell \"Packaging system for cold brew PRJ-0139\"\n          - cell \"Northgate Coffee\"\n          - cell \"Active\"\n          - cell \"ML Mei Lin\"\n          - cell \"10 Mar 2026\"\n          - cell \"18.0\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Mobile app onboarding Mobile app onboarding PRJ-0136 Meridian Bank Active PS Priya Shah 16 Mar 2026 104.5 Open\":\n          - cell \"Select Mobile app onboarding\":\n            - checkbox \"Select Mobile app onboarding\"\n          - cell \"Mobile app onboarding PRJ-0136\"\n          - cell \"Meridian Bank\"\n          - cell \"Active\"\n          - cell \"PS Priya Shah\"\n          - cell \"16 Mar 2026\"\n          - cell \"104.5\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Annual report layout Annual report layout PRJ-0133 Harwell & Finch Planning DO Daniel Okafor 02 Jun 2026 4.0 Open\":\n          - cell \"Select Annual report layout\":\n            - checkbox \"Select Annual report layout\"\n          - cell \"Annual report layout PRJ-0133\"\n          - cell \"Harwell & Finch\"\n          - cell \"Planning\"\n          - cell \"DO Daniel Okafor\"\n          - cell \"02 Jun 2026\"\n          - cell \"4.0\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Wayfinding signage Wayfinding signage PRJ-0127 Riverside Health Complete ML Mei Lin 31 Jan 2026 187.25 Open\":\n          - cell \"Select Wayfinding signage\":\n            - checkbox \"Select Wayfinding signage\"\n          - cell \"Wayfinding signage PRJ-0127\"\n          - cell \"Riverside Health\"\n          - cell \"Complete\"\n          - cell \"ML Mei Lin\"\n          - cell \"31 Jan 2026\"\n          - cell \"187.25\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Menu photography direction Menu photography direction PRJ-0124 Sable Kitchen Active PS Priya Shah 09 Apr 2026 21.5 Open\":\n          - cell \"Select Menu photography direction\":\n            - checkbox \"Select Menu photography direction\"\n          - cell \"Menu photography direction PRJ-0124\"\n          - cell \"Sable Kitchen\"\n          - cell \"Active\"\n          - cell \"PS Priya Shah\"\n          - cell \"09 Apr 2026\"\n          - cell \"21.5\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Investor deck template Investor deck template PRJ-0121 Lumen Ventures Active DO Daniel Okafor 05 Mar 2026 47.75 Open\":\n          - cell \"Select Investor deck template\":\n            - checkbox \"Select Investor deck template\"\n          - cell \"Investor deck template PRJ-0121\"\n          - cell \"Lumen Ventures\"\n          - cell \"Active\"\n          - cell \"DO Daniel Okafor\"\n          - cell \"05 Mar 2026\"\n          - cell \"47.75\"\n          - cell \"Open\":\n            - text: Open\n            - group\n    - text: 14 projects · 6 clients Showing 8 of 14",
+      "screenshot": "w1280-light.png",
+      "thumbnail": "thumb-w1280-light.webp",
+      "modelImage": "model-w1280-light.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "dark",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Projects",
+      "url": "file:///workspace/.studio/look/61525f69-c57d-4213-8aea-76a0a41f4a85/projects-0.html",
+      "situation": null,
+      "document": {
+        "width": 1280,
+        "height": 959,
+        "title": "Projects",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Projects",
+          "text": "Projects",
+          "classes": "ds-h1",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 272,
+            "y": 103,
+            "width": 320,
+            "height": 28
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Add project",
+          "text": "Add project",
+          "classes": "ds-btn",
+          "eid": "e13",
+          "control": false,
+          "decorative": false,
+          "heading": "Projects",
+          "part": null,
+          "box": {
+            "x": 1151,
+            "y": 124,
+            "width": 105,
+            "height": 36
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 272,
+            "y": 0,
+            "width": 984,
+            "height": 52
+          },
+          "page": {
+            "x": 272,
+            "y": 55,
+            "width": 984,
+            "height": 904
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Project management app Dashboard Projects Clients Timesheet Invoices Project ma…",
+          "classes": "tt-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 248,
+            "y": 0,
+            "width": 1032,
+            "height": 55
+          },
+          "atTop": true,
+          "fullWidth": false
+        },
+        "footer": null,
+        "sidebar": {
+          "tag": "aside",
+          "role": "complementary",
+          "name": "",
+          "text": "Ledger Project management app Dashboard Projects Clients Timesheet Invoices MC …",
+          "classes": "tt-side",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "sidebar",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 248,
+            "height": 959
+          },
+          "besideContent": true
+        },
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".tt-side { display: flex; flex-direction: column; gap: calc(20px * var(--space-…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 959
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 248,
+            "y": 0,
+            "width": 1032,
+            "height": 55
+          },
+          "content": {
+            "left": 305,
+            "right": 1252
+          }
+        },
+        {
+          "kind": "sidebar",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 248,
+            "height": 959
+          },
+          "content": {
+            "left": 16,
+            "right": 192
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Projects",
+          "box": {
+            "x": 272,
+            "y": 74,
+            "width": 984,
+            "height": 85
+          },
+          "content": {
+            "left": 272,
+            "right": 1241
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 273,
+            "y": 421,
+            "width": 982,
+            "height": 449
+          },
+          "content": {
+            "left": 285,
+            "right": 1193
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Inter Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Sign out",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": "sidebar"
+          },
+          {
+            "name": "Stop",
+            "primary": false,
+            "radius": 4,
+            "background": "#171717",
+            "part": "header"
+          },
+          {
+            "name": "Notifications",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Clients",
+            "primary": false,
+            "radius": 4,
+            "background": "#171717",
+            "part": null
+          },
+          {
+            "name": "Add project",
+            "primary": true,
+            "radius": 4,
+            "background": "#818181",
+            "part": null
+          },
+          {
+            "name": "All (14)",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Active (9)",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Due soon (4)",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "On hold (2)",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Clear filters",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open time",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Spring brand refresh",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Payroll portal redesign",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Packaging system for cold brew",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Mobile app onboarding",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Annual report layout",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Wayfinding signage",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Menu photography direction",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Open",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "More actions for Investor deck template",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "no-matches",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "projects",
+          "text": "Project management app"
+        },
+        {
+          "target": "projects",
+          "text": "Dashboard"
+        },
+        {
+          "target": "projects",
+          "text": "Projects"
+        },
+        {
+          "target": "clients",
+          "text": "Clients"
+        },
+        {
+          "target": "timesheet",
+          "text": "Timesheet"
+        },
+        {
+          "target": "invoices",
+          "text": "Invoices"
+        },
+        {
+          "target": "sign-in",
+          "text": "Sign out"
+        },
+        {
+          "target": "clients",
+          "text": "Clients"
+        },
+        {
+          "target": "project-detail",
+          "text": "Add project"
+        },
+        {
+          "target": "search",
+          "text": "Clear filters"
+        },
+        {
+          "target": "timesheet",
+          "text": "Open time"
+        },
+        {
+          "target": "project-detail",
+          "text": "Spring brand refresh"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Payroll portal redesign"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Packaging system for cold brew"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Mobile app onboarding"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Annual report layout"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Wayfinding signage"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Menu photography direction"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        },
+        {
+          "target": "project-detail",
+          "text": "Investor deck template"
+        },
+        {
+          "target": "project-detail",
+          "text": "Open"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Sections",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "button",
+          "name": "Search",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Stop",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Notifications",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Account menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Projects",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "All (14)",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "Active (9)",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "Due soon (4)",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "On hold (2)",
+          "depth": 1
+        },
+        {
+          "role": "textbox",
+          "name": "Search projects and clients",
+          "depth": 1
+        },
+        {
+          "role": "combobox",
+          "name": "Client",
+          "depth": 1
+        },
+        {
+          "role": "combobox",
+          "name": "Lead",
+          "depth": 1
+        },
+        {
+          "role": "combobox",
+          "name": "Sort by",
+          "depth": 1
+        },
+        {
+          "role": "table",
+          "name": "",
+          "rows": 9,
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Spring brand refresh",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Spring brand refresh",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Payroll portal redesign",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Payroll portal redesign",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Packaging system for cold brew",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Packaging system for cold brew",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Mobile app onboarding",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Mobile app onboarding",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Annual report layout",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Annual report layout",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Wayfinding signage",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Wayfinding signage",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Menu photography direction",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Menu photography direction",
+          "depth": 1
+        },
+        {
+          "role": "checkbox",
+          "name": "Select Investor deck template",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "More actions for Investor deck template",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Ledger",
+        "Project management app",
+        "Dashboard",
+        "Projects",
+        "Clients",
+        "Timesheet",
+        "Invoices",
+        "MC",
+        "Mara Cole",
+        "Admin",
+        "Sign out",
+        "Search projects, tasks, clients",
+        "Tracking",
+        "0:25",
+        "Logo lockups",
+        "Stop",
+        "3",
+        "MC",
+        "Mara Cole",
+        "Admin",
+        "Thursday, 12 March 2026",
+        "Projects",
+        "Every piece of work, by client, status and lead.",
+        "Clients",
+        "Add project",
+        "Active",
+        "9",
+        "of 14 projects",
+        "On hold",
+        "2",
+        "Acme Studio, Vela HR",
+        "Due this week",
+        "4",
+        "next by 16 Mar",
+        "Hours tracked",
+        "412.5",
+        "this month",
+        "All (14)",
+        "Active (9)",
+        "Due soon (4)",
+        "On hold (2)",
+        "Clear filters",
+        "Selected 2",
+        "Hours",
+        "96.75",
+        "Billable value",
+        "$11,610.00",
+        "Open time",
+        "Project",
+        "Client",
+        "Status",
+        "Lead",
+        "Due",
+        "Hours",
+        "Spring brand refresh",
+        "PRJ-0142",
+        "Acme Studio",
+        "Active",
+        "PS",
+        "Priya Shah",
+        "28 Mar 2026",
+        "62.5",
+        "Open",
+        "Payroll portal redesign",
+        "PRJ-0141",
+        "Vela HR",
+        "On hold",
+        "DO",
+        "Daniel Okafor",
+        "21 Feb 2026",
+        "34.25",
+        "Open",
+        "Packaging system for cold brew",
+        "PRJ-0139",
+        "Northgate Coffee",
+        "Active",
+        "ML",
+        "Mei Lin",
+        "10 Mar 2026",
+        "18.0",
+        "Open",
+        "Mobile app onboarding",
+        "PRJ-0136",
+        "Meridian Bank",
+        "Active",
+        "PS",
+        "Priya Shah",
+        "16 Mar 2026",
+        "104.5",
+        "Open",
+        "Annual report layout",
+        "PRJ-0133",
+        "Harwell & Finch",
+        "Planning",
+        "DO",
+        "Daniel Okafor",
+        "02 Jun 2026",
+        "4.0",
+        "Open",
+        "Wayfinding signage",
+        "PRJ-0127",
+        "Riverside Health",
+        "Complete",
+        "ML",
+        "Mei Lin",
+        "31 Jan 2026",
+        "187.25",
+        "Open",
+        "Menu photography direction",
+        "PRJ-0124",
+        "Sable Kitchen",
+        "Active",
+        "PS",
+        "Priya Shah",
+        "09 Apr 2026",
+        "21.5",
+        "Open",
+        "Investor deck template",
+        "PRJ-0121",
+        "Lumen Ventures",
+        "Active",
+        "DO",
+        "Daniel Okafor",
+        "05 Mar 2026",
+        "47.75",
+        "Open",
+        "14",
+        "projects ·",
+        "6",
+        "clients",
+        "Showing 8 of",
+        "14"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 7,
+        "dead": [],
+        "unknownGotos": [
+          {
+            "target": "search",
+            "name": "the Clear filters link"
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - complementary:\n    - text: Ledger Project management app\n    - navigation \"Sections\":\n      - img\n      - text: Dashboard\n      - img\n      - text: Projects\n      - img\n      - text: Clients\n      - img\n      - text: Timesheet\n      - img\n      - text: Invoices\n    - text: MC Mara Cole Admin Sign out\n  - group:\n    - img\n    - text: Search projects, tasks, clients\n  - text: Tracking 0:25 Logo lockups\n  - button \"Stop\"\n  - group:\n    - img\n    - text: \"3\"\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - group: MC Mara Cole Admin\n  - text: Thursday, 12 March 2026\n  - heading \"Projects\" [level=1]\n  - paragraph: Every piece of work, by client, status and lead.\n  - text: Clients Add project Active 9 of 14 projects On hold 2 Acme Studio, Vela HR Due this week 4 next by 16 Mar Hours tracked 412.5 this month\n  - tablist:\n    - tab \"All (14)\" [selected]\n    - tab \"Active (9)\"\n    - tab \"Due soon (4)\"\n    - tab \"On hold (2)\"\n  - searchbox \"Search projects and clients\"\n  - combobox \"Client\":\n    - option \"All clients\" [selected]\n    - option \"Acme Studio\"\n    - option \"Vela HR\"\n    - option \"Northgate Coffee\"\n    - option \"Meridian Bank\"\n  - combobox \"Lead\":\n    - option \"All leads\" [selected]\n    - option \"Priya Shah\"\n    - option \"Daniel Okafor\"\n    - option \"Mei Lin\"\n  - combobox \"Sort by\":\n    - 'option \"Sort: due date\" [selected]'\n    - 'option \"Sort: project name\"'\n    - 'option \"Sort: client\"'\n    - 'option \"Sort: hours\"'\n  - text: Clear filters\n  - tabpanel:\n    - text: Selected 2 Hours 96.75 Billable value $11,610.00 Open time\n    - table:\n      - rowgroup:\n        - row \"Select Project Client Status Lead Due Hours Actions\":\n          - columnheader \"Select\"\n          - columnheader \"Project\"\n          - columnheader \"Client\"\n          - columnheader \"Status\"\n          - columnheader \"Lead\"\n          - columnheader \"Due\"\n          - columnheader \"Hours\"\n          - columnheader \"Actions\"\n      - rowgroup:\n        - row \"Select Spring brand refresh Spring brand refresh PRJ-0142 Acme Studio Active PS Priya Shah 28 Mar 2026 62.5 Open\":\n          - cell \"Select Spring brand refresh\":\n            - checkbox \"Select Spring brand refresh\" [checked]\n          - cell \"Spring brand refresh PRJ-0142\"\n          - cell \"Acme Studio\"\n          - cell \"Active\"\n          - cell \"PS Priya Shah\"\n          - cell \"28 Mar 2026\"\n          - cell \"62.5\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Payroll portal redesign Payroll portal redesign PRJ-0141 Vela HR On hold DO Daniel Okafor 21 Feb 2026 34.25 Open\":\n          - cell \"Select Payroll portal redesign\":\n            - checkbox \"Select Payroll portal redesign\" [checked]\n          - cell \"Payroll portal redesign PRJ-0141\"\n          - cell \"Vela HR\"\n          - cell \"On hold\"\n          - cell \"DO Daniel Okafor\"\n          - cell \"21 Feb 2026\"\n          - cell \"34.25\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Packaging system for cold brew Packaging system for cold brew PRJ-0139 Northgate Coffee Active ML Mei Lin 10 Mar 2026 18.0 Open\":\n          - cell \"Select Packaging system for cold brew\":\n            - checkbox \"Select Packaging system for cold brew\"\n          - cell \"Packaging system for cold brew PRJ-0139\"\n          - cell \"Northgate Coffee\"\n          - cell \"Active\"\n          - cell \"ML Mei Lin\"\n          - cell \"10 Mar 2026\"\n          - cell \"18.0\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Mobile app onboarding Mobile app onboarding PRJ-0136 Meridian Bank Active PS Priya Shah 16 Mar 2026 104.5 Open\":\n          - cell \"Select Mobile app onboarding\":\n            - checkbox \"Select Mobile app onboarding\"\n          - cell \"Mobile app onboarding PRJ-0136\"\n          - cell \"Meridian Bank\"\n          - cell \"Active\"\n          - cell \"PS Priya Shah\"\n          - cell \"16 Mar 2026\"\n          - cell \"104.5\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Annual report layout Annual report layout PRJ-0133 Harwell & Finch Planning DO Daniel Okafor 02 Jun 2026 4.0 Open\":\n          - cell \"Select Annual report layout\":\n            - checkbox \"Select Annual report layout\"\n          - cell \"Annual report layout PRJ-0133\"\n          - cell \"Harwell & Finch\"\n          - cell \"Planning\"\n          - cell \"DO Daniel Okafor\"\n          - cell \"02 Jun 2026\"\n          - cell \"4.0\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Wayfinding signage Wayfinding signage PRJ-0127 Riverside Health Complete ML Mei Lin 31 Jan 2026 187.25 Open\":\n          - cell \"Select Wayfinding signage\":\n            - checkbox \"Select Wayfinding signage\"\n          - cell \"Wayfinding signage PRJ-0127\"\n          - cell \"Riverside Health\"\n          - cell \"Complete\"\n          - cell \"ML Mei Lin\"\n          - cell \"31 Jan 2026\"\n          - cell \"187.25\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Menu photography direction Menu photography direction PRJ-0124 Sable Kitchen Active PS Priya Shah 09 Apr 2026 21.5 Open\":\n          - cell \"Select Menu photography direction\":\n            - checkbox \"Select Menu photography direction\"\n          - cell \"Menu photography direction PRJ-0124\"\n          - cell \"Sable Kitchen\"\n          - cell \"Active\"\n          - cell \"PS Priya Shah\"\n          - cell \"09 Apr 2026\"\n          - cell \"21.5\"\n          - cell \"Open\":\n            - text: Open\n            - group\n        - row \"Select Investor deck template Investor deck template PRJ-0121 Lumen Ventures Active DO Daniel Okafor 05 Mar 2026 47.75 Open\":\n          - cell \"Select Investor deck template\":\n            - checkbox \"Select Investor deck template\"\n          - cell \"Investor deck template PRJ-0121\"\n          - cell \"Lumen Ventures\"\n          - cell \"Active\"\n          - cell \"DO Daniel Okafor\"\n          - cell \"05 Mar 2026\"\n          - cell \"47.75\"\n          - cell \"Open\":\n            - text: Open\n            - group\n    - text: 14 projects · 6 clients Showing 8 of 14",
+      "screenshot": "w1280-dark.png",
+      "thumbnail": "thumb-w1280-dark.webp",
+      "modelImage": "model-w1280-dark.jpg"
+    }
+  ],
+  "errors": [],
+  "finishedAt": "2026-12-09T10:56:19.404Z"
+}

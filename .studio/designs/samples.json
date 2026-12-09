@@ -1,0 +1,113 @@
+{
+  "records": {
+    "Project": [
+      {
+        "itemId": "project-1",
+        "title": "Spring brand refresh",
+        "status": "Active",
+        "lead": "Priya Shah",
+        "due date": "28 Mar 2026",
+        "hours": "62.5"
+      },
+      {
+        "itemId": "project-2",
+        "title": "Payroll portal redesign",
+        "status": "On hold",
+        "lead": "Daniel Okafor",
+        "due date": "21 Feb 2026",
+        "hours": "34.25"
+      },
+      {
+        "itemId": "project-3",
+        "title": "Packaging system for cold brew",
+        "status": "Active",
+        "lead": "Mei Lin",
+        "due date": "10 Mar 2026",
+        "hours": "18.0"
+      },
+      {
+        "itemId": "project-4",
+        "title": "Mobile app onboarding",
+        "status": "Active",
+        "lead": "Priya Shah",
+        "due date": "16 Mar 2026",
+        "hours": "104.5"
+      },
+      {
+        "itemId": "project-5",
+        "title": "Annual report layout",
+        "status": "Planning",
+        "lead": "Daniel Okafor",
+        "due date": "02 Jun 2026",
+        "hours": "4.0"
+      },
+      {
+        "itemId": "project-6",
+        "title": "Wayfinding signage",
+        "status": "Complete",
+        "lead": "Mei Lin",
+        "due date": "31 Jan 2026",
+        "hours": "187.25"
+      },
+      {
+        "itemId": "project-7",
+        "title": "Menu photography direction",
+        "status": "Active",
+        "lead": "Priya Shah",
+        "due date": "09 Apr 2026",
+        "hours": "21.5"
+      },
+      {
+        "itemId": "project-8",
+        "title": "Investor deck template",
+        "status": "Active",
+        "lead": "Daniel Okafor",
+        "due date": "05 Mar 2026",
+        "hours": "47.75"
+      }
+    ],
+    "Client": [
+      {
+        "itemId": "client-1",
+        "company name": "Acme Studio"
+      },
+      {
+        "itemId": "client-2",
+        "company name": "Vela HR"
+      },
+      {
+        "itemId": "client-3",
+        "company name": "Northgate Coffee"
+      },
+      {
+        "itemId": "client-4",
+        "company name": "Meridian Bank"
+      },
+      {
+        "itemId": "client-5",
+        "company name": "Harwell \u0026 Finch"
+      },
+      {
+        "itemId": "client-6",
+        "company name": "Riverside Health"
+      },
+      {
+        "itemId": "client-7",
+        "company name": "Sable Kitchen"
+      },
+      {
+        "itemId": "client-8",
+        "company name": "Lumen Ventures"
+      }
+    ]
+  },
+  "me": {},
+  "empty": {
+    "projects": {
+      "empty": [
+        "Client",
+        "Project"
+      ]
+    }
+  }
+}

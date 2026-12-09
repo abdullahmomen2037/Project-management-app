@@ -1,0 +1,17 @@
+{
+  "schemaName": "Task",
+  "collectionName": "Tasks",
+  "schemaType": 1,
+  "fields": [
+    { "name": "title", "type": "String", "isArray": false },
+    { "name": "projectId", "type": "String", "isArray": false },
+    { "name": "status", "type": "String", "isArray": false },
+    { "name": "assigneeId", "type": "String", "isArray": false },
+    { "name": "assigneeName", "type": "String", "isArray": false },
+    { "name": "dueDate", "type": "DateTime", "isArray": false },
+    { "name": "priority", "type": "String", "isArray": false },
+    { "name": "billable", "type": "String", "isArray": false },
+    { "name": "description", "type": "String", "isArray": false },
+    { "name": "boardOrder", "type": "Int", "isArray": false }
+  ]
+}

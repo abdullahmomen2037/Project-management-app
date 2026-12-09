@@ -1,0 +1,4 @@
+source_path=/home/ubuntu/references
+source_signature=8DF5F0A6036CDBA7C6199C1AE07E08BB409BA11C52DDEE30F67C65D6AF91A54A
+skills=blocks blocks-bootstrap blocks-captcha blocks-data-gateway-configuration blocks-data-gateway-crud blocks-data-storage blocks-frontend-local-https blocks-functions blocks-iam-access-control blocks-iam-account blocks-iam-mfa blocks-iam-organizations blocks-iam-sso-oidc-configuration blocks-iam-sso-oidc-implementation blocks-iam-users blocks-localization-configuration blocks-localization-implementation blocks-mail blocks-notification blocks-notifier blocks-proxy blocks-release-deployment blocks-secrets blocks-storage-configuration blocks-workflow
+vendored_utc=2026-12-09T10:55:58.5284354Z

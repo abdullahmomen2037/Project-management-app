@@ -1,0 +1,29 @@
+# Plan
+
+Owner-facing build record. One line per item; each Blocks item names the skill `.studio/blocks-usage.md` gave it.
+
+## Shell and access
+
+- [x] App shell: brand, sidebar, header, colour mode (this app's own skill: look kit + ported parts)
+- [x] Hosted sign-in page with one Sign in button (blocks-bootstrap scaffold, kept as is)
+- [x] Three roles: Management, Team member, Client (blocks-iam-access-control)
+- [x] Customer companies: multi-org on, org at sign-up (blocks-iam-organizations)
+- [x] Client and project record types with access rules (blocks-data-gateway-configuration)
+- [x] Task, comment, time, invoice, notification record types (blocks-data-gateway-configuration)
+- [x] Client portal wall: no-role people see the not-allowed page (blocks-iam-access-control + this app)
+- [x] Projects list screen wired to real records (this app's own skill: ported ProjectsScreen)
+- [x] App words in `app-3d6bcb39` module, English only (blocks-localization-configuration)
+
+## Later steps (Studio gives each when the one before is done)
+
+- [ ] T02 Clients screen (blocks-data-gateway-crud)
+- [ ] T03 Projects screen actions: add/edit, date rule (blocks-data-gateway-crud)
+- [ ] T04 Task board with drag and drop (blocks-data-gateway-crud)
+- [ ] T05 Task comments and the bell (blocks-data-gateway-crud, blocks-notifier, blocks-workflow)
+- [ ] T06 Timer and time on tasks (blocks-data-gateway-crud)
+- [ ] T07 Weekly timesheets (blocks-data-gateway-crud)
+- [ ] T08 Invoices from billable hours (blocks-data-gateway-crud, blocks-functions)
+- [ ] T09 Dashboard (blocks-data-gateway-crud, blocks-functions)
+- [ ] T10 Search and filters (blocks-data-gateway-crud)
+
+- [x] Check and build app

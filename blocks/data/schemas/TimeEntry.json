@@ -1,0 +1,16 @@
+{
+  "schemaName": "TimeEntry",
+  "collectionName": "TimeEntries",
+  "schemaType": 1,
+  "fields": [
+    { "name": "taskId", "type": "String", "isArray": false },
+    { "name": "projectId", "type": "String", "isArray": false },
+    { "name": "personId", "type": "String", "isArray": false },
+    { "name": "personName", "type": "String", "isArray": false },
+    { "name": "entryDate", "type": "DateTime", "isArray": false },
+    { "name": "minutes", "type": "Int", "isArray": false },
+    { "name": "note", "type": "String", "isArray": false },
+    { "name": "billable", "type": "String", "isArray": false },
+    { "name": "invoiceId", "type": "String", "isArray": false }
+  ]
+}

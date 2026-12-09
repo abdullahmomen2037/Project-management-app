@@ -1,0 +1,65 @@
+{
+  "plan": 1,
+  "screens": [
+    {
+      "key": "projects",
+      "name": "Projects",
+      "route": "/projects",
+      "purpose": "The Projects list everyone lands on after signing in: page head with Add project, status/client/lead filters and search, due-date sort, the project table with client, status, lead, due date and hours;",
+      "features": [
+        "CP-02",
+        "AC-01",
+        "OV-02"
+      ],
+      "parts": [
+        "header",
+        "sidebar"
+      ],
+      "links": [
+        "project-detail",
+        "clients",
+        "sign-in"
+      ],
+      "file": "screens/projects.html",
+      "changedByThisPlan": true,
+      "situations": [
+        {
+          "name": "empty",
+          "replaces": "the element with data-eid=\u0022content\u0022"
+        },
+        {
+          "name": "no-matches",
+          "replaces": "the element with data-eid=\u0022content\u0022"
+        },
+        {
+          "name": "not-allowed",
+          "replaces": "the element with data-eid=\u0022content\u0022"
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "key": "header",
+      "name": "Header",
+      "route": "",
+      "purpose": "App name, global Search box with grouped results, running timer clock with Stop, notification bell with unread count and list, account menu with name, role and Sign out, menu button on small screens, ",
+      "features": [],
+      "parts": [],
+      "links": [],
+      "file": "parts/header.html",
+      "changedByThisPlan": true
+    },
+    {
+      "key": "sidebar",
+      "name": "Sidebar",
+      "route": "",
+      "purpose": "Agency navigation: Dashboard, Projects, Clients, Timesheet and Invoices (Admins only), with the signed-in person at the bottom; clients see Projects and Invoices only",
+      "features": [],
+      "parts": [],
+      "links": [],
+      "file": "parts/sidebar.html",
+      "changedByThisPlan": true
+    }
+  ]
+}

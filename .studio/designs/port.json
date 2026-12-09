@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "ported": [
+    {
+      "kind": "part",
+      "key": "header",
+      "name": "Header",
+      "component": "HeaderPart",
+      "files": [
+        "src/app/layout/HeaderPart.tsx",
+        "src/app/layout/HeaderPart.css"
+      ],
+      "situations": [],
+      "parts": []
+    },
+    {
+      "kind": "part",
+      "key": "sidebar",
+      "name": "Sidebar",
+      "component": "SidebarPart",
+      "files": [
+        "src/app/layout/SidebarPart.tsx",
+        "src/app/layout/SidebarPart.css"
+      ],
+      "situations": [],
+      "parts": []
+    },
+    {
+      "kind": "screen",
+      "key": "projects",
+      "name": "Projects",
+      "component": "ProjectsScreen",
+      "files": [
+        "src/features/projects/ProjectsScreen.tsx",
+        "src/features/projects/ProjectsScreen.css"
+      ],
+      "situations": [
+        "empty",
+        "no-matches",
+        "not-allowed"
+      ],
+      "parts": [
+        "sidebar",
+        "header"
+      ]
+    }
+  ],
+  "notPorted": [],
+  "checkedWith": "starter"
+}

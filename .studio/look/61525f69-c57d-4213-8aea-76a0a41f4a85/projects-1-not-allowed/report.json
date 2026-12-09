@@ -1,0 +1,2109 @@
+{
+  "version": 1,
+  "target": ".studio/look/61525f69-c57d-4213-8aea-76a0a41f4a85/projects-1.html",
+  "kind": "file",
+  "situation": "not-allowed",
+  "startedAt": "2026-12-09T10:57:43.152Z",
+  "views": [
+    {
+      "width": 390,
+      "mode": "light",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Projects",
+      "url": "file:///workspace/.studio/look/61525f69-c57d-4213-8aea-76a0a41f4a85/projects-1.html",
+      "situation": {
+        "name": "not-allowed",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 390,
+        "height": 844,
+        "title": "Projects",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [
+        {
+          "element": {
+            "tag": "button",
+            "role": "button",
+            "name": "Stop",
+            "text": "Stop",
+            "classes": "ds-btn ds-btn-secondary",
+            "eid": "e42",
+            "control": true,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 333,
+              "y": 14,
+              "width": 48,
+              "height": 24
+            }
+          },
+          "by": {
+            "tag": "span",
+            "role": "generic",
+            "name": "MC",
+            "text": "MC",
+            "classes": "ds-avatar",
+            "eid": "e66",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 338,
+              "y": 10,
+              "width": 32,
+              "height": 32
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "b",
+            "role": "generic",
+            "name": "0:25",
+            "text": "0:25",
+            "classes": "",
+            "eid": null,
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 295,
+              "y": 16,
+              "width": 31,
+              "height": 20
+            }
+          },
+          "by": {
+            "tag": "svg",
+            "role": "img",
+            "name": "",
+            "text": "",
+            "classes": "",
+            "eid": null,
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 304,
+              "y": 18,
+              "width": 16,
+              "height": 16
+            }
+          }
+        }
+      ],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Projects",
+          "text": "Projects",
+          "classes": "ds-h1",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": "Projects",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Add project",
+          "text": "Add project",
+          "classes": "ds-btn",
+          "eid": "e13",
+          "control": false,
+          "decorative": false,
+          "heading": "Projects",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "columns": null,
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [
+          "not-allowed"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Project management app Dashboard Projects Clients Timesheet Invoices Project ma…",
+          "classes": "tt-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 55
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".tt-side { display: flex; flex-direction: column; gap: calc(20px * var(--space-…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 55
+          },
+          "content": {
+            "left": 25,
+            "right": 381
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Projects",
+          "box": {
+            "x": 16,
+            "y": 74,
+            "width": 358,
+            "height": 28
+          },
+          "content": {
+            "left": 16,
+            "right": 109
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Inter Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Stop",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Notifications",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": "header"
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "not-allowed",
+          "hidden": false,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "no-matches",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "projects",
+          "text": "Project management app"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Stop",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Notifications",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Account menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Projects",
+          "level": 1,
+          "depth": 1,
+          "state": "not-allowed"
+        }
+      ],
+      "texts": [
+        "Project management app",
+        "0:25",
+        "Stop",
+        "3",
+        "MC",
+        "Projects",
+        "This app is for invited people. Ask your agency contact for access."
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - group:\n    - img\n  - text: Project management app 0:25\n  - button \"Stop\"\n  - group:\n    - img\n    - text: \"3\"\n  - group: MC\n  - heading \"Projects\" [level=1]\n  - paragraph: This app is for invited people. Ask your agency contact for access.",
+      "screenshot": "w390-light.png",
+      "thumbnail": "thumb-w390-light.webp",
+      "modelImage": "model-w390-light.jpg"
+    },
+    {
+      "width": 390,
+      "mode": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Projects",
+      "url": "file:///workspace/.studio/look/61525f69-c57d-4213-8aea-76a0a41f4a85/projects-1.html",
+      "situation": {
+        "name": "not-allowed",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 390,
+        "height": 844,
+        "title": "Projects",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [
+        {
+          "element": {
+            "tag": "button",
+            "role": "button",
+            "name": "Stop",
+            "text": "Stop",
+            "classes": "ds-btn ds-btn-secondary",
+            "eid": "e42",
+            "control": true,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 333,
+              "y": 14,
+              "width": 48,
+              "height": 24
+            }
+          },
+          "by": {
+            "tag": "span",
+            "role": "generic",
+            "name": "MC",
+            "text": "MC",
+            "classes": "ds-avatar",
+            "eid": "e66",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 338,
+              "y": 10,
+              "width": 32,
+              "height": 32
+            }
+          }
+        },
+        {
+          "element": {
+            "tag": "b",
+            "role": "generic",
+            "name": "0:25",
+            "text": "0:25",
+            "classes": "",
+            "eid": null,
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 295,
+              "y": 16,
+              "width": 31,
+              "height": 20
+            }
+          },
+          "by": {
+            "tag": "svg",
+            "role": "img",
+            "name": "",
+            "text": "",
+            "classes": "",
+            "eid": null,
+            "control": false,
+            "decorative": true,
+            "heading": null,
+            "part": "header",
+            "box": {
+              "x": 304,
+              "y": 18,
+              "width": 16,
+              "height": 16
+            }
+          }
+        }
+      ],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Projects",
+          "text": "Projects",
+          "classes": "ds-h1",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": "Projects",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Add project",
+          "text": "Add project",
+          "classes": "ds-btn",
+          "eid": "e13",
+          "control": false,
+          "decorative": false,
+          "heading": "Projects",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "columns": null,
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [
+          "not-allowed"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Project management app Dashboard Projects Clients Timesheet Invoices Project ma…",
+          "classes": "tt-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 55
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".tt-side { display: flex; flex-direction: column; gap: calc(20px * var(--space-…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 55
+          },
+          "content": {
+            "left": 25,
+            "right": 381
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Projects",
+          "box": {
+            "x": 16,
+            "y": 74,
+            "width": 358,
+            "height": 28
+          },
+          "content": {
+            "left": 16,
+            "right": 109
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Inter Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Stop",
+            "primary": false,
+            "radius": 4,
+            "background": "#171717",
+            "part": "header"
+          },
+          {
+            "name": "Notifications",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": "header"
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "not-allowed",
+          "hidden": false,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "no-matches",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "projects",
+          "text": "Project management app"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Stop",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Notifications",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Account menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Projects",
+          "level": 1,
+          "depth": 1,
+          "state": "not-allowed"
+        }
+      ],
+      "texts": [
+        "Project management app",
+        "0:25",
+        "Stop",
+        "3",
+        "MC",
+        "Projects",
+        "This app is for invited people. Ask your agency contact for access."
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - group:\n    - img\n  - text: Project management app 0:25\n  - button \"Stop\"\n  - group:\n    - img\n    - text: \"3\"\n  - group: MC\n  - heading \"Projects\" [level=1]\n  - paragraph: This app is for invited people. Ask your agency contact for access.",
+      "screenshot": "w390-dark.png",
+      "thumbnail": "thumb-w390-dark.webp",
+      "modelImage": "model-w390-dark.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "light",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Projects",
+      "url": "file:///workspace/.studio/look/61525f69-c57d-4213-8aea-76a0a41f4a85/projects-1.html",
+      "situation": {
+        "name": "not-allowed",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 834,
+        "height": 1112,
+        "title": "Projects",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Projects",
+          "text": "Projects",
+          "classes": "ds-h1",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": "Projects",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Add project",
+          "text": "Add project",
+          "classes": "ds-btn",
+          "eid": "e13",
+          "control": false,
+          "decorative": false,
+          "heading": "Projects",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "columns": null,
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [
+          "not-allowed"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Project management app Dashboard Projects Clients Timesheet Invoices Project ma…",
+          "classes": "tt-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 55
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".tt-side { display: flex; flex-direction: column; gap: calc(20px * var(--space-…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 1112
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 55
+          },
+          "content": {
+            "left": 33,
+            "right": 800
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Projects",
+          "box": {
+            "x": 24,
+            "y": 74,
+            "width": 786,
+            "height": 28
+          },
+          "content": {
+            "left": 24,
+            "right": 120
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Inter Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Stop",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Notifications",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": "header"
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "not-allowed",
+          "hidden": false,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "no-matches",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "projects",
+          "text": "Project management app"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Stop",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Notifications",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Account menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Projects",
+          "level": 1,
+          "depth": 1,
+          "state": "not-allowed"
+        }
+      ],
+      "texts": [
+        "Project management app",
+        "Tracking",
+        "0:25",
+        "Stop",
+        "3",
+        "MC",
+        "Projects",
+        "This app is for invited people. Ask your agency contact for access."
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - group:\n    - img\n  - text: Project management app Tracking 0:25\n  - button \"Stop\"\n  - group:\n    - img\n    - text: \"3\"\n  - group: MC\n  - heading \"Projects\" [level=1]\n  - paragraph: This app is for invited people. Ask your agency contact for access.",
+      "screenshot": "w834-light.png",
+      "thumbnail": "thumb-w834-light.webp",
+      "modelImage": "model-w834-light.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "dark",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Projects",
+      "url": "file:///workspace/.studio/look/61525f69-c57d-4213-8aea-76a0a41f4a85/projects-1.html",
+      "situation": {
+        "name": "not-allowed",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 834,
+        "height": 1112,
+        "title": "Projects",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Projects",
+          "text": "Projects",
+          "classes": "ds-h1",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": "Projects",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Add project",
+          "text": "Add project",
+          "classes": "ds-btn",
+          "eid": "e13",
+          "control": false,
+          "decorative": false,
+          "heading": "Projects",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "columns": null,
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [
+          "not-allowed"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Project management app Dashboard Projects Clients Timesheet Invoices Project ma…",
+          "classes": "tt-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 55
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".tt-side { display: flex; flex-direction: column; gap: calc(20px * var(--space-…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 1112
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 55
+          },
+          "content": {
+            "left": 33,
+            "right": 800
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Projects",
+          "box": {
+            "x": 24,
+            "y": 74,
+            "width": 786,
+            "height": 28
+          },
+          "content": {
+            "left": 24,
+            "right": 120
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Inter Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Stop",
+            "primary": false,
+            "radius": 4,
+            "background": "#171717",
+            "part": "header"
+          },
+          {
+            "name": "Notifications",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": "header"
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "not-allowed",
+          "hidden": false,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "no-matches",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "projects",
+          "text": "Project management app"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Stop",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Notifications",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Account menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Projects",
+          "level": 1,
+          "depth": 1,
+          "state": "not-allowed"
+        }
+      ],
+      "texts": [
+        "Project management app",
+        "Tracking",
+        "0:25",
+        "Stop",
+        "3",
+        "MC",
+        "Projects",
+        "This app is for invited people. Ask your agency contact for access."
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - group:\n    - img\n  - text: Project management app Tracking 0:25\n  - button \"Stop\"\n  - group:\n    - img\n    - text: \"3\"\n  - group: MC\n  - heading \"Projects\" [level=1]\n  - paragraph: This app is for invited people. Ask your agency contact for access.",
+      "screenshot": "w834-dark.png",
+      "thumbnail": "thumb-w834-dark.webp",
+      "modelImage": "model-w834-dark.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "light",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Projects",
+      "url": "file:///workspace/.studio/look/61525f69-c57d-4213-8aea-76a0a41f4a85/projects-1.html",
+      "situation": {
+        "name": "not-allowed",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 1280,
+        "height": 800,
+        "title": "Projects",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Projects",
+          "text": "Projects",
+          "classes": "ds-h1",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": "Projects",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Add project",
+          "text": "Add project",
+          "classes": "ds-btn",
+          "eid": "e13",
+          "control": false,
+          "decorative": false,
+          "heading": "Projects",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "columns": null,
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [
+          "not-allowed"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Project management app Dashboard Projects Clients Timesheet Invoices Project ma…",
+          "classes": "tt-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 248,
+            "y": 0,
+            "width": 1032,
+            "height": 55
+          },
+          "atTop": true,
+          "fullWidth": false
+        },
+        "footer": null,
+        "sidebar": {
+          "tag": "aside",
+          "role": "complementary",
+          "name": "",
+          "text": "Ledger Project management app Dashboard Projects Clients Timesheet Invoices MC …",
+          "classes": "tt-side",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "sidebar",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 248,
+            "height": 800
+          },
+          "besideContent": true
+        },
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".tt-side { display: flex; flex-direction: column; gap: calc(20px * var(--space-…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 800
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 248,
+            "y": 0,
+            "width": 1032,
+            "height": 55
+          },
+          "content": {
+            "left": 305,
+            "right": 1252
+          }
+        },
+        {
+          "kind": "sidebar",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 248,
+            "height": 800
+          },
+          "content": {
+            "left": 16,
+            "right": 192
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Projects",
+          "box": {
+            "x": 272,
+            "y": 74,
+            "width": 984,
+            "height": 28
+          },
+          "content": {
+            "left": 272,
+            "right": 368
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Inter Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Sign out",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": "sidebar"
+          },
+          {
+            "name": "Stop",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Notifications",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "not-allowed",
+          "hidden": false,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "no-matches",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "projects",
+          "text": "Project management app"
+        },
+        {
+          "target": "projects",
+          "text": "Dashboard"
+        },
+        {
+          "target": "projects",
+          "text": "Projects"
+        },
+        {
+          "target": "clients",
+          "text": "Clients"
+        },
+        {
+          "target": "timesheet",
+          "text": "Timesheet"
+        },
+        {
+          "target": "invoices",
+          "text": "Invoices"
+        },
+        {
+          "target": "sign-in",
+          "text": "Sign out"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Sections",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "button",
+          "name": "Search",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Stop",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Notifications",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Account menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Projects",
+          "level": 1,
+          "depth": 1,
+          "state": "not-allowed"
+        }
+      ],
+      "texts": [
+        "Ledger",
+        "Project management app",
+        "Dashboard",
+        "Projects",
+        "Clients",
+        "Timesheet",
+        "Invoices",
+        "MC",
+        "Mara Cole",
+        "Admin",
+        "Sign out",
+        "Search projects, tasks, clients",
+        "Tracking",
+        "0:25",
+        "Logo lockups",
+        "Stop",
+        "3",
+        "MC",
+        "Mara Cole",
+        "Admin",
+        "Projects",
+        "This app is for invited people. Ask your agency contact for access."
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - complementary:\n    - text: Ledger Project management app\n    - navigation \"Sections\":\n      - img\n      - text: Dashboard\n      - img\n      - text: Projects\n      - img\n      - text: Clients\n      - img\n      - text: Timesheet\n      - img\n      - text: Invoices\n    - text: MC Mara Cole Admin Sign out\n  - group:\n    - img\n    - text: Search projects, tasks, clients\n  - text: Tracking 0:25 Logo lockups\n  - button \"Stop\"\n  - group:\n    - img\n    - text: \"3\"\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - group: MC Mara Cole Admin\n  - heading \"Projects\" [level=1]\n  - paragraph: This app is for invited people. Ask your agency contact for access.",
+      "screenshot": "w1280-light.png",
+      "thumbnail": "thumb-w1280-light.webp",
+      "modelImage": "model-w1280-light.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "dark",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Projects",
+      "url": "file:///workspace/.studio/look/61525f69-c57d-4213-8aea-76a0a41f4a85/projects-1.html",
+      "situation": {
+        "name": "not-allowed",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 1280,
+        "height": 800,
+        "title": "Projects",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Projects",
+          "text": "Projects",
+          "classes": "ds-h1",
+          "eid": "e9",
+          "control": false,
+          "decorative": false,
+          "heading": "Projects",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "mainAction": {
+          "tag": "a",
+          "role": "generic",
+          "name": "Add project",
+          "text": "Add project",
+          "classes": "ds-btn",
+          "eid": "e13",
+          "control": false,
+          "decorative": false,
+          "heading": "Projects",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "columns": null,
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [
+          "not-allowed"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Project management app Dashboard Projects Clients Timesheet Invoices Project ma…",
+          "classes": "tt-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 248,
+            "y": 0,
+            "width": 1032,
+            "height": 55
+          },
+          "atTop": true,
+          "fullWidth": false
+        },
+        "footer": null,
+        "sidebar": {
+          "tag": "aside",
+          "role": "complementary",
+          "name": "",
+          "text": "Ledger Project management app Dashboard Projects Clients Timesheet Invoices MC …",
+          "classes": "tt-side",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "sidebar",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 248,
+            "height": 800
+          },
+          "besideContent": true
+        },
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".tt-side { display: flex; flex-direction: column; gap: calc(20px * var(--space-…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 800
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 248,
+            "y": 0,
+            "width": 1032,
+            "height": 55
+          },
+          "content": {
+            "left": 305,
+            "right": 1252
+          }
+        },
+        {
+          "kind": "sidebar",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 248,
+            "height": 800
+          },
+          "content": {
+            "left": 16,
+            "right": 192
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Projects",
+          "box": {
+            "x": 272,
+            "y": 74,
+            "width": 984,
+            "height": 28
+          },
+          "content": {
+            "left": 272,
+            "right": 368
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Inter Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Sign out",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": "sidebar"
+          },
+          {
+            "name": "Stop",
+            "primary": false,
+            "radius": 4,
+            "background": "#171717",
+            "part": "header"
+          },
+          {
+            "name": "Notifications",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "not-allowed",
+          "hidden": false,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "no-matches",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "projects",
+          "text": "Project management app"
+        },
+        {
+          "target": "projects",
+          "text": "Dashboard"
+        },
+        {
+          "target": "projects",
+          "text": "Projects"
+        },
+        {
+          "target": "clients",
+          "text": "Clients"
+        },
+        {
+          "target": "timesheet",
+          "text": "Timesheet"
+        },
+        {
+          "target": "invoices",
+          "text": "Invoices"
+        },
+        {
+          "target": "sign-in",
+          "text": "Sign out"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Sections",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "button",
+          "name": "Search",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Stop",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Notifications",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Account menu",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Projects",
+          "level": 1,
+          "depth": 1,
+          "state": "not-allowed"
+        }
+      ],
+      "texts": [
+        "Ledger",
+        "Project management app",
+        "Dashboard",
+        "Projects",
+        "Clients",
+        "Timesheet",
+        "Invoices",
+        "MC",
+        "Mara Cole",
+        "Admin",
+        "Sign out",
+        "Search projects, tasks, clients",
+        "Tracking",
+        "0:25",
+        "Logo lockups",
+        "Stop",
+        "3",
+        "MC",
+        "Mara Cole",
+        "Admin",
+        "Projects",
+        "This app is for invited people. Ask your agency contact for access."
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - complementary:\n    - text: Ledger Project management app\n    - navigation \"Sections\":\n      - img\n      - text: Dashboard\n      - img\n      - text: Projects\n      - img\n      - text: Clients\n      - img\n      - text: Timesheet\n      - img\n      - text: Invoices\n    - text: MC Mara Cole Admin Sign out\n  - group:\n    - img\n    - text: Search projects, tasks, clients\n  - text: Tracking 0:25 Logo lockups\n  - button \"Stop\"\n  - group:\n    - img\n    - text: \"3\"\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - group: MC Mara Cole Admin\n  - heading \"Projects\" [level=1]\n  - paragraph: This app is for invited people. Ask your agency contact for access.",
+      "screenshot": "w1280-dark.png",
+      "thumbnail": "thumb-w1280-dark.webp",
+      "modelImage": "model-w1280-dark.jpg"
+    }
+  ],
+  "errors": [],
+  "finishedAt": "2026-12-09T10:57:51.319Z"
+}

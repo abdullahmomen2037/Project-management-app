@@ -1,0 +1,16 @@
+{
+  "schemaName": "Project",
+  "collectionName": "Projects",
+  "schemaType": 1,
+  "fields": [
+    { "name": "name", "type": "String", "isArray": false },
+    { "name": "clientId", "type": "String", "isArray": false },
+    { "name": "clientName", "type": "String", "isArray": false },
+    { "name": "status", "type": "String", "isArray": false },
+    { "name": "startDate", "type": "DateTime", "isArray": false },
+    { "name": "dueDate", "type": "DateTime", "isArray": false },
+    { "name": "leadId", "type": "String", "isArray": false },
+    { "name": "leadName", "type": "String", "isArray": false },
+    { "name": "description", "type": "String", "isArray": false }
+  ]
+}

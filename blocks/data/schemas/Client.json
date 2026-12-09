@@ -1,0 +1,13 @@
+{
+  "schemaName": "Client",
+  "collectionName": "Clients",
+  "schemaType": 1,
+  "fields": [
+    { "name": "companyName", "type": "String", "isArray": false },
+    { "name": "contactName", "type": "String", "isArray": false },
+    { "name": "contactEmail", "type": "String", "isArray": false },
+    { "name": "defaultHourlyRate", "type": "Float", "isArray": false },
+    { "name": "status", "type": "String", "isArray": false },
+    { "name": "notes", "type": "String", "isArray": false }
+  ]
+}
