@@ -6,6 +6,9 @@ import { useSessionUser, usePeople } from "../auth/useSessionUser";
 import { useCreateTask, useUpdateTask, useDeleteTask, canManageTasks, TASK_PRIORITIES, TASK_STATUSES } from "./useTasks";
 import type { TaskFields, TaskRecord, TaskPriority, TaskStatus } from "./useTasks";
 import { validateTask } from "./taskRules";
+import { CommentThread } from "../comments/CommentThread";
+import { shouldNotifyOnAssign } from "../comments/useComments";
+import { sendNotification } from "../notifications/useNotifications";
 import "./TaskPanel.css";
 
 function asDateInput(value?: string): string {
@@ -29,12 +32,16 @@ function toFields(task?: TaskRecord): TaskFields {
 
 export function TaskPanel({
   projectId,
+  leadId,
+  leadName,
   task,
   onClose,
   onSaved
 }: {
   projectId: string;
   projectName?: string;
+  leadId?: string;
+  leadName?: string;
   task?: TaskRecord;
   onClose: () => void;
   onSaved: () => void;
@@ -70,10 +77,20 @@ export function TaskPanel({
     setErrors(next);
     if (Object.keys(codes).length > 0) return;
     try {
+      const previousAssignee = task?.assigneeId ?? "";
       if (task) {
         await updateTask.mutateAsync({ itemId: task.ItemId, payload: { ...fields, title: fields.title.trim() } as unknown as Record<string, unknown> });
       } else {
         await createTask.mutateAsync(fields);
+      }
+      if (fields.assigneeId && shouldNotifyOnAssign(fields.assigneeId, previousAssignee, user.userId)) {
+        await sendNotification({
+          recipientId: fields.assigneeId,
+          actorName: user.name || "A teammate",
+          text: `${user.name || "A teammate"} assigned you ${fields.title.trim()}`,
+          taskId: task?.ItemId,
+          projectId
+        });
       }
       onSaved();
     } catch (error) {
@@ -162,6 +179,17 @@ export function TaskPanel({
           ) : null}
         </div>
       </form>
+      {task ? (
+        <CommentThread
+          taskId={task.ItemId}
+          projectId={projectId}
+          taskTitle={task.title}
+          assigneeId={task.assigneeId}
+          assigneeName={task.assigneeName}
+          leadId={leadId}
+          leadName={leadName}
+        />
+      ) : null}
     </Modal>
   );
 }

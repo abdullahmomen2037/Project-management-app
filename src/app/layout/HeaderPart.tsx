@@ -6,6 +6,7 @@ import type { MouseEvent } from "react";
 import "./HeaderPart.css";
 import { useSessionUser } from "../../features/auth/useSessionUser";
 import { canSeeClients } from "../../features/clients/clientRules";
+import { NotificationBell } from "../../features/notifications/NotificationBell";
 
 export function HeaderPart({ onNavigate }: { onNavigate?: (path: string) => void }) {
   const { user } = useSessionUser();
@@ -137,49 +138,7 @@ export function HeaderPart({ onNavigate }: { onNavigate?: (path: string) => void
             </div>
           </div>
           <div className="tt-right">
-            <details className="ds-menu tt-bell tt-menu-left">
-              <summary className="ds-btn ds-btn-ghost ds-btn-icon" aria-label="Notifications">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" width="18" height="18">
-                  <path d="M6 9a6 6 0 1 1 12 0c0 4 1.5 5.5 2 6H4c.5-.5 2-2 2-6Z" />
-                  <path d="M10 20a2 2 0 0 0 4 0" />
-                </svg>
-                {" "}
-                <span className="tt-bell-count" data-sample="">3</span>
-              </summary>
-              <div className="ds-menu-list tt-bell-list" style={{ padding: "0" }}>
-                <div style={{ padding: "calc(10px * var(--space-scale, 1)) calc(12px * var(--space-scale, 1))", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                  <b style={{ fontSize: "13px" }}>Notifications</b>
-                  {" "}
-                  <span className="ds-muted" style={{ fontSize: "12px" }} data-sample="">3 unread</span>
-                </div>
-                <a href="/project-detail" className="tt-bell-item is-unread" data-goto="project-detail" onClick={goTo("/project-detail")}>
-                  {" "}
-                  <span className="ds-avatar ds-avatar-sm" data-sample="">MC</span>
-                  {" "}
-                  <span><b data-sample="me.name">Mara Cole</b> assigned you <b data-sample="Task#12.title">Packaging dielines proof</b><span className="tt-bell-time" data-sample="">Today, 09:14</span></span>
-                  {" "}
-                </a>
-                {" "}
-                <a href="/project-detail" className="tt-bell-item is-unread" data-goto="project-detail" onClick={goTo("/project-detail")}>
-                  {" "}
-                  <span className="ds-avatar ds-avatar-sm" data-sample="">EL</span>
-                  {" "}
-                  <span><b data-sample="">Elena Marsh</b> commented on <b data-sample="Task#3.title">Logo lockups for the new identity</b><span className="tt-bell-time" data-sample="">Today, 08:52</span></span>
-                  {" "}
-                </a>
-                {" "}
-                <a href="/project-detail" className="tt-bell-item is-unread" data-goto="project-detail" onClick={goTo("/project-detail")}>
-                  {" "}
-                  <span className="ds-avatar ds-avatar-sm" data-sample="">TS</span>
-                  {" "}
-                  <span><b data-sample="">Tomas Rein</b> moved <b data-sample="Task#8.title">Colour palette exploration</b> to Done<span className="tt-bell-time" data-sample="">Yesterday, 17:40</span></span>
-                  {" "}
-                </a>
-                <div className="tt-bell-foot">
-                  <button className="ds-btn ds-btn-ghost ds-btn-sm">Mark all as read</button>
-                </div>
-              </div>
-            </details>
+            <NotificationBell onNavigate={onNavigate} />
             <div className="ds-theme-switch ds-only-wide" role="group" aria-label="Colour mode">
               <button className="ds-active" aria-label="Light">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75">

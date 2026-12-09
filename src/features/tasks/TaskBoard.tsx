@@ -19,7 +19,7 @@ import type { TaskRecord, TaskStatus } from "./useTasks";
 import { TaskPanel } from "./TaskPanel";
 import "./TaskBoard.css";
 
-export function TaskBoard({ projectId, projectName }: { projectId: string; projectName: string }) {
+export function TaskBoard({ projectId, projectName, leadId, leadName }: { projectId: string; projectName: string; leadId?: string; leadName?: string }) {
   const { t } = useT();
   const { user } = useSessionUser();
   const tasks = useProjectTasks(projectId);
@@ -168,6 +168,8 @@ export function TaskBoard({ projectId, projectName }: { projectId: string; proje
         <TaskPanel
           projectId={projectId}
           projectName={projectName}
+          leadId={leadId}
+          leadName={leadName}
           onClose={() => setCreating(false)}
           onSaved={() => setCreating(false)}
         />
@@ -176,6 +178,8 @@ export function TaskBoard({ projectId, projectName }: { projectId: string; proje
         <TaskPanel
           projectId={projectId}
           projectName={projectName}
+          leadId={leadId}
+          leadName={leadName}
           task={openTask}
           onClose={() => setOpenTask(null)}
           onSaved={() => setOpenTask(null)}

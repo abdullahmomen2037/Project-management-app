@@ -119,7 +119,7 @@ export function ProjectDetailScreen({
                 </div>
               </div>
 
-              <TaskBoard projectId={project.ItemId} projectName={project.name} />
+              <TaskBoard projectId={project.ItemId} projectName={project.name} leadId={project.leadId} leadName={project.leadName} />
 
               {!user.isClient ? (
                 <section className="pj-section">

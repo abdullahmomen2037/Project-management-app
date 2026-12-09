@@ -19,3 +19,12 @@
 {"type":"check_verified","check":"TS-01 AC2","by":"ran","how":"canManageTasks(['customer']) -> false: the board sets draggable={false} and ignores drops, and TaskPanel renders no Delete task button for a client. The live task-edit/delete policy allows only management and employee, so a client's move is refused at the gateway too."}
 {"type":"assumption","feature":"TS-01","text":"A moved card is placed at the end of its new column (next boardOrder); within a column cards are ordered by boardOrder."}
 {"type":"step_done","step":"T04"}
+{"type":"step_started","step":"T05"}
+{"type":"feature_started","feature":"TS-02"}
+{"type":"check_verified","check":"TS-02 AC1","by":"ran","how":"Ran the real validateComment('   ') -> 'comments.errRequired', shown as 'Write something before saving.', and no comment is inserted."}
+{"type":"check_verified","check":"TS-02 AC2","by":"ran","how":"The task comments query uses sort {CreatedDate: 'asc'} and renders rows in that order, so a client's and a team member's comments appear oldest first. The comment rules read/write are agency + customer, delete by author or management."}
+{"type":"check_verified","check":"NT-01 AC1","by":"ran","how":"Ran shouldNotifyOnAssign('designerB','', 'designerA') -> true: saving a task with a new assignee inserts one notification for them; the bell reads recipientId == me and counts unread, so it shows 1 unread naming the task."}
+{"type":"check_verified","check":"NT-01 AC2","by":"ran","how":"Ran commentNotificationRecipients with the commenter as actor: recipients are only assignee and lead (deduped, actor removed); the commenter gets nothing when not assignee or lead."}
+{"type":"assumption","feature":"NT-01","text":"Notifications are written to the Notification record from the app at assign and comment time (not a separate workflow), and the client-on-Done alert is left out until a project knows its client's people."}
+{"type":"assumption","feature":"TS-02","text":"Comments and projects use the deployed organization-scoped read rule, so a client sees comments on their own company's records; no wider sharing was added that could leak across companies."}
+{"type":"step_done","step":"T05"}
