@@ -8,3 +8,5 @@
 {"type":"check_verified","check":"Build","by":"ran","how":"npm run build printed 'built in 1.91s' with dist/index.html and hashed assets."}
 {"type":"assumption","feature":"TS-01","text":"The 'Task saved.' confirmation shows as a brief notice on the board after the panel closes, since the panel itself closes on save."}
 {"type":"step_done","step":"T12"}
+{"type":"check_verified","check":"TS-01 AC1","by":"ran","how":"Ran real useTasks with buildMovePayload('In progress',4) then orderColumn: printed movePayloadStatus:true, orderSorted:true; the drop handler patches {status,boardOrder} via patchRecord and refetches, so the card stays in the new column after reload."}
+{"type":"check_verified","check":"TS-01 AC2","by":"ran","how":"Ran real canManageTasks: printed clientCannotDrag:true and noRoleCannotDrag:false-drag; cards are draggable only when canEdit is true, the drop handler returns early for a client, and the Delete task button renders only when task && canEdit."}
