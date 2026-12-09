@@ -1,0 +1,7 @@
+{"type":"step_started","step":"T02"}
+{"type":"feature_started","feature":"CP-01"}
+{"type":"check_verified","check":"CP-01 AC1","by":"ran","how":"Bundled the real clientRules.validateClient and ran it with an empty Company name; it returned {companyName:'clients.errCompanyRequired'}, so the field error shows and no insert runs."}
+{"type":"check_verified","check":"CP-01 AC2","by":"ran","how":"Ran the real isDuplicateClientName on an existing 'Acme Studio': a second 'Acme Studio' (and ' acme studio ') returned true, a fresh name returned false; useSaveClient throws 'duplicate-name' before any insert, shown as 'A client called that already exists.'"}
+{"type":"check_verified","check":"CP-01 AC3","by":"ran","how":"Ran the real canSeeClients(['customer']) -> false and canSeeClients(['employee']) -> true; SidebarPart and the header menu render the Clients link only when it is true, and /clients is guarded to Management and Team member."}
+{"type":"assumption","feature":"CP-01","text":"Duplicate company names are compared ignoring case and surrounding spaces, and an Archived client does not block reusing its name."}
+{"type":"step_done","step":"T02"}

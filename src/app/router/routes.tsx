@@ -8,6 +8,10 @@ import { ProjectsScreen } from "../../features/projects/ProjectsScreen";
 import { NotAllowedScreen } from "../../features/auth/NotAllowedScreen";
 import { useSessionUser } from "../../features/auth/useSessionUser";
 import { LoadingScreen } from "../../shared/ui/LoadingScreen";
+import { ClientsScreen } from "../../features/clients/ClientsScreen";
+import { ClientFormScreen } from "../../features/clients/ClientFormScreen";
+import { ClientDetailScreen } from "../../features/clients/ClientDetailScreen";
+import { useClients, clientSlug } from "../../features/clients/useClients";
 
 function useRoute() {
   const [path, setPath] = useState(() => window.location.pathname);
@@ -36,13 +40,86 @@ function Home({ onNavigate }: { onNavigate: (path: string) => void }) {
   return <ProjectsScreen onNavigate={onNavigate} />;
 }
 
+const AGENCY: Array<"admin" | "employee"> = ["admin", "employee"];
+
+function ClientsListRoute({ onNavigate }: { onNavigate: (path: string) => void }) {
+  return (
+    <RequireAuth currentPath="/clients" onNavigate={onNavigate}>
+      <RequireRole anyOf={AGENCY} onNavigate={onNavigate}>
+        <ClientsScreen onNavigate={onNavigate} />
+      </RequireRole>
+    </RequireAuth>
+  );
+}
+
+function ClientFormRoute({ slug, onNavigate }: { slug?: string; onNavigate: (path: string) => void }) {
+  const clients = useClients();
+  const editing = slug ? clients.data?.items.find((client) => clientSlug(client.companyName) === slug) : undefined;
+  if (slug && clients.isLoading) {
+    return (
+      <RequireAuth currentPath={slug} onNavigate={onNavigate}>
+        <LoadingScreen />
+      </RequireAuth>
+    );
+  }
+  if (slug && !editing) {
+    return (
+      <RequireAuth currentPath={slug} onNavigate={onNavigate}>
+        <NotFoundPage onNavigate={onNavigate} />
+      </RequireAuth>
+    );
+  }
+  return (
+    <RequireAuth currentPath={slug ?? "/clients/new"} onNavigate={onNavigate}>
+      <RequireRole anyOf={AGENCY} onNavigate={onNavigate}>
+        <ClientFormScreen editing={editing} onNavigate={onNavigate} />
+      </RequireRole>
+    </RequireAuth>
+  );
+}
+
+function ClientDetailRoute({
+  slug,
+  saved,
+  onNavigate
+}: {
+  slug: string;
+  saved?: string;
+  onNavigate: (path: string) => void;
+}) {
+  const clients = useClients();
+  const client = clients.data?.items.find((entry) => clientSlug(entry.companyName) === slug);
+  if (clients.isLoading) {
+    return (
+      <RequireAuth currentPath={`/clients/${slug}`} onNavigate={onNavigate}>
+        <LoadingScreen />
+      </RequireAuth>
+    );
+  }
+  if (!client) {
+    return (
+      <RequireAuth currentPath={`/clients/${slug}`} onNavigate={onNavigate}>
+        <NotFoundPage onNavigate={onNavigate} />
+      </RequireAuth>
+    );
+  }
+  return (
+    <RequireAuth currentPath={`/clients/${slug}`} onNavigate={onNavigate}>
+      <RequireRole anyOf={AGENCY} onNavigate={onNavigate}>
+        <ClientDetailScreen client={client} saved={Boolean(saved)} onNavigate={onNavigate} />
+      </RequireRole>
+    </RequireAuth>
+  );
+}
+
 export function AppRouter() {
   const { path, search, navigate } = useRoute();
+  const query = new URLSearchParams(search);
 
   if (path === "/login/callback") return <CallbackPage onNavigate={navigate} />;
 
   if (path === "/login" || path === "/sign-in") {
-    const returnTo = new URLSearchParams(search).get("returnTo") || undefined;
+    const returnTo = query.get("returnTo") || undefined;
     return (
       <RedirectIfAuthenticated onNavigate={navigate}>
         <LoginPage returnTo={returnTo} />
@@ -62,9 +139,26 @@ export function AppRouter() {
     return (
       <RequireAuth currentPath={path} onNavigate={navigate}>
         <RequireRole anyOf={["admin", "employee", "customer"]} onNavigate={navigate}>
-          <ProjectsScreen activePath={path} onNavigate={navigate} />
+          <ProjectsScreen onNavigate={navigate} />
         </RequireRole>
       </RequireAuth>
+    );
+  }
+
+  if (path === "/clients") return <ClientsListRoute onNavigate={navigate} />;
+  if (path === "/clients/new") return <ClientFormRoute onNavigate={navigate} />;
+
+  const editMatch = path.match(/^\/clients\/([^/]+)\/edit$/);
+  if (editMatch) return <ClientFormRoute slug={decodeURIComponent(editMatch[1] ?? "")} onNavigate={navigate} />;
+
+  const detailMatch = path.match(/^\/clients\/([^/]+)$/);
+  if (detailMatch) {
+    return (
+      <ClientDetailRoute
+        slug={decodeURIComponent(detailMatch[1] ?? "")}
+        saved={query.get("saved") ?? undefined}
+        onNavigate={navigate}
+      />
     );
   }
 

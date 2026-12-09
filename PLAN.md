@@ -16,7 +16,12 @@ Owner-facing build record. One line per item; each Blocks item names the skill `
 
 ## Later steps (Studio gives each when the one before is done)
 
-- [ ] T02 Clients screen (blocks-data-gateway-crud)
+- [x] T02 Clients list screen (blocks-data-gateway-crud)
+- [x] T02 Add client form with validation (blocks-data-gateway-crud)
+- [x] T02 Client page: details, projects, invoices (blocks-data-gateway-crud)
+- [x] T02 Archive client with confirm (blocks-data-gateway-crud)
+- [x] T02 Sidebar Clients hidden from clients (this app)
+- [x] T02 Check and build app
 - [ ] T03 Projects screen actions: add/edit, date rule (blocks-data-gateway-crud)
 - [ ] T04 Task board with drag and drop (blocks-data-gateway-crud)
 - [ ] T05 Task comments and the bell (blocks-data-gateway-crud, blocks-notifier, blocks-workflow)

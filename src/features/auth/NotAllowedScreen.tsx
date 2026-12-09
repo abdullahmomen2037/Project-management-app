@@ -7,9 +7,9 @@ export function NotAllowedScreen({ onNavigate }: { onNavigate: (path: string) =>
   return (
     <main data-screen="not-allowed">
       <div className="ds-shell">
-        <SidebarPart activePath="/projects" onNavigate={onNavigate} />
+        <SidebarPart onNavigate={onNavigate} />
         <div className="ds-shell-main">
-          <HeaderPart activePath="/projects" onNavigate={onNavigate} />
+          <HeaderPart onNavigate={onNavigate} />
           <section data-state="not-allowed">
             <div className="ds-page pr-page">
               <div className="ds-page-head">

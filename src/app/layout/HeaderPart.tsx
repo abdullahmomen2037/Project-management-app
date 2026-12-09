@@ -4,8 +4,12 @@
 // then `git diff` shows what to carry over.
 import type { MouseEvent } from "react";
 import "./HeaderPart.css";
+import { useSessionUser } from "../../features/auth/useSessionUser";
+import { canSeeClients } from "../../features/clients/clientRules";
 
 export function HeaderPart({ onNavigate }: { onNavigate?: (path: string) => void }) {
+  const { user } = useSessionUser();
+  const showAgency = !user.hasAnyRole || canSeeClients(user.roles);
   const goTo = (path: string) => (event: MouseEvent) => {
     if (!onNavigate) return;
     event.preventDefault();
@@ -23,14 +27,22 @@ export function HeaderPart({ onNavigate }: { onNavigate?: (path: string) => void
             </summary>
             <div className="ds-menu-list">
               <div className="tt-menu-brand">Project management app</div>
-              <a href="/projects" data-goto="projects" onClick={goTo("/projects")}>Dashboard</a>
-              {" "}
+              {showAgency ? (
+                <>
+                  <a href="/projects" data-goto="projects" onClick={goTo("/projects")}>Dashboard</a>
+                  {" "}
+                </>
+              ) : null}
               <a href="/projects" data-goto="projects" onClick={goTo("/projects")}>Projects</a>
-              {" "}
-              <a href="/clients" data-goto="clients" onClick={goTo("/clients")}>Clients</a>
-              {" "}
-              <a href="/timesheet" data-goto="timesheet" onClick={goTo("/timesheet")}>Timesheet</a>
-              {" "}
+              {showAgency ? (
+                <>
+                  {" "}
+                  <a href="/clients" data-goto="clients" onClick={goTo("/clients")}>Clients</a>
+                  {" "}
+                  <a href="/timesheet" data-goto="timesheet" onClick={goTo("/timesheet")}>Timesheet</a>
+                  {" "}
+                </>
+              ) : null}
               <a href="/invoices" data-goto="invoices" onClick={goTo("/invoices")}>Invoices</a>
               <div className="tt-narrow-switches">
                 <div className="ds-theme-switch" role="group" aria-label="Colour mode">
@@ -191,13 +203,13 @@ export function HeaderPart({ onNavigate }: { onNavigate?: (path: string) => void
             </div>
             <details className="ds-menu tt-account tt-menu-left">
               <summary aria-label="Account menu">
-                <span className="ds-avatar" data-sample="me.name">MC</span>
+                <span className="ds-avatar">{user.initials}</span>
                 {" "}
                 <span className="tt-account-text ds-only-wide">
                   {" "}
-                  <b className="tt-account-name" data-sample="me.name">Mara Cole</b>
+                  <b className="tt-account-name">{user.name || "Signed in"}</b>
                   {" "}
-                  <span className="tt-account-role" data-sample="me.role">Admin</span>
+                  <span className="tt-account-role">{user.isAdmin ? "Admin" : user.isEmployee ? "Team member" : user.isClient ? "Client" : ""}</span>
                   {" "}
                 </span>
               </summary>
