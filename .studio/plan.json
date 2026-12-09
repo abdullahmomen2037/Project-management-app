@@ -2,7 +2,6 @@
   "plan": 1,
   "title": "First version",
   "buildNow": [
-    "T01",
     "T02",
     "T03",
     "T04",
@@ -22,7 +21,7 @@
       ],
       "redraws": null,
       "doneWhen": "AC-01 AC1\u2013AC2 hold: an invited person signs in and lands on Projects; a person without a role sees the not-allowed message.",
-      "built": false
+      "built": true
     },
     {
       "key": "T02",
@@ -117,16 +116,6 @@
     }
   ],
   "features": [
-    {
-      "key": "AC-01",
-      "name": "Sign in and roles",
-      "area": "Access",
-      "change": "add",
-      "checks": [
-        "AC-01 AC1",
-        "AC-01 AC2"
-      ]
-    },
     {
       "key": "CP-01",
       "name": "Clients",

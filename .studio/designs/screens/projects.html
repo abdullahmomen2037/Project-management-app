@@ -53,10 +53,25 @@
 
   /* Saved views sit directly on top of the table */
   .pr-views { margin-top: calc(24px * var(--space-scale, 1)); }
+  .pr-tabs-scroll {
+    display: flex;
+    max-width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .pr-tabs-scroll::-webkit-scrollbar { display: none; }
+  .pr-views .ds-tabs {
+    flex-wrap: nowrap;
+    width: max-content;
+    min-width: 100%;
+    max-width: none;
+  }
   .pr-views .ds-tab {
+    flex: 0 0 auto;
     font-family: var(--font-mono, ui-monospace, "IBM Plex Mono", monospace);
     font-size: 12px;
     letter-spacing: 0.03em;
+    white-space: nowrap;
   }
 
   .pr-filters { margin-top: calc(12px * var(--space-scale, 1)); }
@@ -138,6 +153,10 @@
 
   .pr-amount-col { font-variant-numeric: tabular-nums; }
 
+  /* A phone shows the table's columns that matter and scrolls for the rest,
+     never for the row's actions: those stay pinned right. */
+  .pr-tablecard .ds-table-wrap { max-width: 100%; }
+
   @media (max-width: 860px) {
     .pr-figures { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: calc(16px * var(--space-scale, 1)); }
     .pr-fig:nth-child(3) { padding-left: 0; border-left: 0; }
@@ -145,6 +164,11 @@
   @media (max-width: 560px) {
     .pr-fig-value { font-size: 24px; }
     .pr-search { max-width: none; }
+    .pr-sum-item .pr-sum-k { font-size: 10px; }
+    .pr-tablecard .ds-table { min-width: 0; }
+    .pr-tablecard th[data-col="hours"],
+    .pr-tablecard td[data-col="hours"] { display: none; }
+    .pr-name { overflow-wrap: anywhere; }
   }
 </style><main data-screen="projects" data-eid="e1">
   <div class="ds-shell" data-eid="e2">
@@ -189,11 +213,13 @@
         </div>
 
         <div class="pr-views" data-eid="e31">
-          <div class="ds-tabs" role="tablist" data-eid="e32">
-            <button class="ds-tab ds-active" role="tab" aria-selected="true" aria-controls="view-all" data-eid="e33">All (14)</button>
-            <button class="ds-tab" role="tab" aria-selected="false" aria-controls="view-active" data-eid="e34">Active (9)</button>
-            <button class="ds-tab" role="tab" aria-selected="false" aria-controls="view-due" data-eid="e35">Due soon (4)</button>
-            <button class="ds-tab" role="tab" aria-selected="false" aria-controls="view-hold" data-eid="e36">On hold (2)</button>
+          <div class="pr-tabs-scroll" data-eid="e297">
+            <div class="ds-tabs" role="tablist" data-eid="e32">
+              <button class="ds-tab ds-active" role="tab" aria-selected="true" aria-controls="view-all" data-eid="e33">All (14)</button>
+              <button class="ds-tab" role="tab" aria-selected="false" aria-controls="view-active" data-eid="e34">Active (9)</button>
+              <button class="ds-tab" role="tab" aria-selected="false" aria-controls="view-due" data-eid="e35">Due soon (4)</button>
+              <button class="ds-tab" role="tab" aria-selected="false" aria-controls="view-hold" data-eid="e36">On hold (2)</button>
+            </div>
           </div>
         </div>
 
@@ -243,7 +269,7 @@
                   <th data-eid="e64">Status</th>
                   <th class="ds-only-wide" data-eid="e65">Lead</th>
                   <th style="text-align: right" data-eid="e66">Due</th>
-                  <th style="text-align: right" data-eid="e67">Hours</th>
+                  <th style="text-align: right" data-col="hours" data-eid="e67">Hours</th>
                   <th aria-label="Actions" data-eid="e68"></th>
                 </tr>
               </thead>
@@ -260,7 +286,7 @@
                     <span class="pr-lead" data-eid="e80"><span class="ds-avatar ds-avatar-sm" data-sample data-eid="e81">PS</span><span class="pr-lead-name" data-sample="Project#1.lead" data-eid="e82">Priya Shah</span></span>
                   </td>
                   <td class="pr-num" data-sample="Project#1.due date" data-eid="e83">28 Mar 2026</td>
-                  <td class="pr-num" data-sample="Project#1.hours" data-eid="e84">62.5</td>
+                  <td class="pr-num" data-col="hours" data-sample="Project#1.hours" data-eid="e84">62.5</td>
                   <td data-eid="e85">
                     <div class="ds-row-actions" data-eid="e86">
                       <a class="ds-btn ds-btn-ghost ds-btn-sm" data-goto="project-detail" data-eid="e87">Open</a>
@@ -290,7 +316,7 @@
                     <span class="pr-lead" data-eid="e103"><span class="ds-avatar ds-avatar-sm" data-sample data-eid="e104">DO</span><span class="pr-lead-name" data-sample="Project#2.lead" data-eid="e105">Daniel Okafor</span></span>
                   </td>
                   <td class="pr-num" data-sample="Project#2.due date" data-eid="e106">21 Feb 2026</td>
-                  <td class="pr-num" data-sample="Project#2.hours" data-eid="e107">34.25</td>
+                  <td class="pr-num" data-col="hours" data-sample="Project#2.hours" data-eid="e107">34.25</td>
                   <td data-eid="e108">
                     <div class="ds-row-actions" data-eid="e109">
                       <a class="ds-btn ds-btn-ghost ds-btn-sm" data-goto="project-detail" data-eid="e110">Open</a>
@@ -320,7 +346,7 @@
                     <span class="pr-lead" data-eid="e126"><span class="ds-avatar ds-avatar-sm" data-sample data-eid="e127">ML</span><span class="pr-lead-name" data-sample="Project#3.lead" data-eid="e128">Mei Lin</span></span>
                   </td>
                   <td class="pr-num pr-due-late" data-sample="Project#3.due date" data-eid="e129"><span class="pr-late-dot" aria-hidden="true" data-eid="e130"></span>10 Mar 2026</td>
-                  <td class="pr-num" data-sample="Project#3.hours" data-eid="e131">18.0</td>
+                  <td class="pr-num" data-col="hours" data-sample="Project#3.hours" data-eid="e131">18.0</td>
                   <td data-eid="e132">
                     <div class="ds-row-actions" data-eid="e133">
                       <a class="ds-btn ds-btn-ghost ds-btn-sm" data-goto="project-detail" data-eid="e134">Open</a>
@@ -350,7 +376,7 @@
                     <span class="pr-lead" data-eid="e150"><span class="ds-avatar ds-avatar-sm" data-sample data-eid="e151">PS</span><span class="pr-lead-name" data-sample="Project#4.lead" data-eid="e152">Priya Shah</span></span>
                   </td>
                   <td class="pr-num" data-sample="Project#4.due date" data-eid="e153">16 Mar 2026</td>
-                  <td class="pr-num" data-sample="Project#4.hours" data-eid="e154">104.5</td>
+                  <td class="pr-num" data-col="hours" data-sample="Project#4.hours" data-eid="e154">104.5</td>
                   <td data-eid="e155">
                     <div class="ds-row-actions" data-eid="e156">
                       <a class="ds-btn ds-btn-ghost ds-btn-sm" data-goto="project-detail" data-eid="e157">Open</a>
@@ -380,7 +406,7 @@
                     <span class="pr-lead" data-eid="e173"><span class="ds-avatar ds-avatar-sm" data-sample data-eid="e174">DO</span><span class="pr-lead-name" data-sample="Project#5.lead" data-eid="e175">Daniel Okafor</span></span>
                   </td>
                   <td class="pr-num" data-sample="Project#5.due date" data-eid="e176">02 Jun 2026</td>
-                  <td class="pr-num" data-sample="Project#5.hours" data-eid="e177">4.0</td>
+                  <td class="pr-num" data-col="hours" data-sample="Project#5.hours" data-eid="e177">4.0</td>
                   <td data-eid="e178">
                     <div class="ds-row-actions" data-eid="e179">
                       <a class="ds-btn ds-btn-ghost ds-btn-sm" data-goto="project-detail" data-eid="e180">Open</a>
@@ -410,7 +436,7 @@
                     <span class="pr-lead" data-eid="e196"><span class="ds-avatar ds-avatar-sm" data-sample data-eid="e197">ML</span><span class="pr-lead-name" data-sample="Project#6.lead" data-eid="e198">Mei Lin</span></span>
                   </td>
                   <td class="pr-num" data-sample="Project#6.due date" data-eid="e199">31 Jan 2026</td>
-                  <td class="pr-num" data-sample="Project#6.hours" data-eid="e200">187.25</td>
+                  <td class="pr-num" data-col="hours" data-sample="Project#6.hours" data-eid="e200">187.25</td>
                   <td data-eid="e201">
                     <div class="ds-row-actions" data-eid="e202">
                       <a class="ds-btn ds-btn-ghost ds-btn-sm" data-goto="project-detail" data-eid="e203">Open</a>
@@ -440,7 +466,7 @@
                     <span class="pr-lead" data-eid="e219"><span class="ds-avatar ds-avatar-sm" data-sample data-eid="e220">PS</span><span class="pr-lead-name" data-sample="Project#7.lead" data-eid="e221">Priya Shah</span></span>
                   </td>
                   <td class="pr-num" data-sample="Project#7.due date" data-eid="e222">09 Apr 2026</td>
-                  <td class="pr-num" data-sample="Project#7.hours" data-eid="e223">21.5</td>
+                  <td class="pr-num" data-col="hours" data-sample="Project#7.hours" data-eid="e223">21.5</td>
                   <td data-eid="e224">
                     <div class="ds-row-actions" data-eid="e225">
                       <a class="ds-btn ds-btn-ghost ds-btn-sm" data-goto="project-detail" data-eid="e226">Open</a>
@@ -470,7 +496,7 @@
                     <span class="pr-lead" data-eid="e242"><span class="ds-avatar ds-avatar-sm" data-sample data-eid="e243">DO</span><span class="pr-lead-name" data-sample="Project#8.lead" data-eid="e244">Daniel Okafor</span></span>
                   </td>
                   <td class="pr-num pr-due-late" data-sample="Project#8.due date" data-eid="e245"><span class="pr-late-dot" aria-hidden="true" data-eid="e246"></span>05 Mar 2026</td>
-                  <td class="pr-num" data-sample="Project#8.hours" data-eid="e247">47.75</td>
+                  <td class="pr-num" data-col="hours" data-sample="Project#8.hours" data-eid="e247">47.75</td>
                   <td data-eid="e248">
                     <div class="ds-row-actions" data-eid="e249">
                       <a class="ds-btn ds-btn-ghost ds-btn-sm" data-goto="project-detail" data-eid="e250">Open</a>

@@ -55,10 +55,25 @@
 
   /* Saved views sit directly on top of the table */
   .pr-views { margin-top: calc(24px * var(--space-scale, 1)); }
+  .pr-tabs-scroll {
+    display: flex;
+    max-width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .pr-tabs-scroll::-webkit-scrollbar { display: none; }
+  .pr-views .ds-tabs {
+    flex-wrap: nowrap;
+    width: max-content;
+    min-width: 100%;
+    max-width: none;
+  }
   .pr-views .ds-tab {
+    flex: 0 0 auto;
     font-family: var(--font-mono, ui-monospace, "IBM Plex Mono", monospace);
     font-size: 12px;
     letter-spacing: 0.03em;
+    white-space: nowrap;
   }
 
   .pr-filters { margin-top: calc(12px * var(--space-scale, 1)); }
@@ -140,6 +155,10 @@
 
   .pr-amount-col { font-variant-numeric: tabular-nums; }
 
+  /* A phone shows the table's columns that matter and scrolls for the rest,
+     never for the row's actions: those stay pinned right. */
+  .pr-tablecard .ds-table-wrap { max-width: 100%; }
+
   @media (max-width: 860px) {
     .pr-figures { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: calc(16px * var(--space-scale, 1)); }
     .pr-fig:nth-child(3) { padding-left: 0; border-left: 0; }
@@ -147,5 +166,10 @@
   @media (max-width: 560px) {
     .pr-fig-value { font-size: 24px; }
     .pr-search { max-width: none; }
+    .pr-sum-item .pr-sum-k { font-size: 10px; }
+    .pr-tablecard .ds-table { min-width: 0; }
+    .pr-tablecard th[data-col="hours"],
+    .pr-tablecard td[data-col="hours"] { display: none; }
+    .pr-name { overflow-wrap: anywhere; }
   }
 }

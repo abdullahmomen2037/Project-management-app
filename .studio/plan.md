@@ -60,8 +60,6 @@ The agency gets one place for client work: clients and projects, a four-column t
 - The client portal has no dashboard.
 
 **What it must do**: each is checked when it is built.
-- AC-01 AC1: When someone signs in from the hosted page, they come back to the app signed in and see the **Projects** list.
-- AC-01 AC2: When a signed-in person has none of the three roles, they see 'This app is for invited people. Ask your agency contact for access.' and no projects.
 - CP-01 AC1: When an Admin taps **Save client** with **Company name** empty, they see 'Company name is required.' and no client is added.
 - CP-01 AC2: When an Admin adds a client called Acme Studio and adds a second one with the same name, they see 'A client called that already exists.'
 - CP-01 AC3: When a Client opens the app, the **Clients** item is not in their sidebar.
@@ -87,7 +85,6 @@ The agency gets one place for client work: clients and projects, a four-column t
 - NT-01 AC2: When a team member comments on a task they are not assigned to and do not lead, they get no notification for it.
 
 **What this plan does**
-- Adds AC-01 Sign in and roles
 - Adds CP-01 Clients
 - Adds CP-02 Projects
 - Adds TS-01 Task board
@@ -100,10 +97,6 @@ The agency gets one place for client work: clients and projects, a four-column t
 - Adds NT-01 Assignment and comment notifications
 
 **Built with (Blocks)**: what the plan says each feature uses and why. `.studio/blocks-usage.md` starts from these lines: keep each, and add what a feature needs that they miss.
-- AC-01 Sign in and roles
-  - sign-in: Signs people in on the hosted page and sends them back to the app.
-  - roles: Keeps the agency side and the client portal apart.
-  - customer companies: Each client company holds its own people and its own records.
 - CP-01 Clients
   - records: Keeps each client company with its contact and hourly rate.
   - roles: Stops clients reaching the agency's client list.
@@ -141,7 +134,7 @@ The agency gets one place for client work: clients and projects, a four-column t
   - workflows: Tells the right people by itself when a task is assigned or a comment is posted.
 
 **Build steps**
-- [ ] **T01 Sign in, roles and the client portal wall** — Covers AC-01 (Sign in and roles). Done when AC-01 AC1–AC2 hold: an invited person signs in and lands on Projects; a person without a role sees the not-allowed message.
+- [x] **T01 Sign in, roles and the client portal wall** — Covers AC-01 (Sign in and roles). Done when AC-01 AC1–AC2 hold: an invited person signs in and lands on Projects; a person without a role sees the not-allowed message.
 - [ ] **T02 The clients screen** — Covers CP-01 (Clients). Done when CP-01 AC1–AC3 hold: a client can be added, the duplicate name is refused, and Clients is hidden from a client.
 - [ ] **T03 The projects screen** — Covers CP-02 (Projects). Done when CP-02 AC1–AC3 hold: a project is created for a client, bad dates are refused, and a client sees only their own projects.
 - [ ] **T04 The task board with drag and drop** — Covers TS-01 (Task board). Done when TS-01 AC1–AC2 hold: a card moves between columns and stays there, and a client's board is read only.
@@ -152,4 +145,17 @@ The agency gets one place for client work: clients and projects, a four-column t
 - [ ] **T09 The dashboard** — Covers OV-01 (Dashboard). Done when OV-01 AC1–AC2 hold: hours, revenue and overdue tasks all show, and a team member sees no revenue.
 - [ ] **T10 Search and filters** — Covers OV-02 (Search and filters). Done when OV-02 AC1–AC2 hold: search finds by name and never returns another client's records.
 
-This run builds T01, T02, T03, T04, T05, T06, T07, T08, T09, T10, one step at a time: Studio gives you each step when the one before it is done.
+This run builds T02, T03, T04, T05, T06, T07, T08, T09, T10, one step at a time: Studio gives you each step when the one before it is done.
+
+## The project
+
+This app is one of 1 in this project; they share sign-in, roles, record types (Data schemas), files and translations.
+
+Reuse these record types; never create a second one under a similar name, and never change one another app keeps (push only the schemas this plan owns):
+- Client (kept by this app): companyName, contactName, contactEmail, defaultHourlyRate, status, notes
+- Comment (kept by this app): text, taskId, projectId, authorId, authorName
+- Invoice (kept by this app): number, clientId, clientName, projectId, projectName, hours, amount, total, rate, invoiceDate and 2 more
+- Notification (kept by this app): recipientId, actorName, text, taskId, projectId, isRead
+- Project (kept by this app): name, clientId, clientName, status, startDate, dueDate, leadId, leadName, description
+- Task (kept by this app): title, projectId, status, assigneeId, assigneeName, dueDate, priority, billable, description, boardOrder
+- TimeEntry (kept by this app): taskId, projectId, personId, personName, entryDate, minutes, note, billable, invoiceId
