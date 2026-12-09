@@ -3,7 +3,7 @@ import type { FormEvent } from "react";
 import { Modal } from "../../shared/ui/Modal";
 import { useT } from "../../lib/i18n/LocalizationProvider";
 import { useSessionUser, usePeople } from "../auth/useSessionUser";
-import { useCreateTask, useUpdateTask, useDeleteTask, canManageTasks, TASK_PRIORITIES, TASK_STATUSES } from "./useTasks";
+import { useCreateTask, useUpdateTask, useDeleteTask, canManageTasks, TASK_PRIORITIES, TASK_STATUSES, taskPayload } from "./useTasks";
 import type { TaskFields, TaskRecord, TaskPriority, TaskStatus } from "./useTasks";
 import { validateTask } from "./taskRules";
 import { CommentThread } from "../comments/CommentThread";
@@ -77,10 +77,11 @@ export function TaskPanel({
     }
     setErrors(next);
     if (Object.keys(codes).length > 0) return;
+    const payload = taskPayload(fields);
     try {
       const previousAssignee = task?.assigneeId ?? "";
       if (task) {
-        await updateTask.mutateAsync({ itemId: task.ItemId, payload: { ...fields, title: fields.title.trim() } as unknown as Record<string, unknown> });
+        await updateTask.mutateAsync({ itemId: task.ItemId, payload });
       } else {
         await createTask.mutateAsync(fields);
       }

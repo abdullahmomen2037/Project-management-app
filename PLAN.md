@@ -49,4 +49,8 @@ Owner-facing build record. One line per item; each Blocks item names the skill `
 - [x] T10 Role-scoped search: no invoices for team, own company for client (blocks-data-gateway-crud)
 - [x] T10 List filters on Projects, Clients and board (blocks-data-gateway-crud)
 
-- [x] Check and build app
+## Save Task (T12)
+
+- [ ] Fix edit save payload: billable and due date on update (blocks-data-gateway-crud)
+- [ ] Show "Task saved." and refresh card after save (this app)
+- [ ] Check and build app

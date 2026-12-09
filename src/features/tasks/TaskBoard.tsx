@@ -30,6 +30,14 @@ export function TaskBoard({ projectId, projectName, leadId, leadName }: { projec
   const [dragId, setDragId] = useState<string | null>(null);
   const [openTask, setOpenTask] = useState<TaskRecord | null>(null);
   const [creating, setCreating] = useState(false);
+  const [savedNotice, setSavedNotice] = useState(false);
+
+  function handleSaved() {
+    setCreating(false);
+    setOpenTask(null);
+    setSavedNotice(true);
+    window.setTimeout(() => setSavedNotice(false), 3000);
+  }
 
   const canEdit = canManageTasks(user.roles);
 
@@ -89,6 +97,7 @@ export function TaskBoard({ projectId, projectName, leadId, leadName }: { projec
       <div className="pj-section-head">
         <h2 className="ds-h2">{t("tasks.boardTitle")}</h2>
         <div className="ds-actions">
+          {savedNotice ? <span className="ds-badge ds-badge-success" role="status">{t("tasks.saved")}</span> : null}
           {canEdit ? (
             <button className="ds-btn ds-btn-sm" type="button" onClick={() => setCreating(true)}>
               {t("tasks.addTask")}
@@ -171,7 +180,7 @@ export function TaskBoard({ projectId, projectName, leadId, leadName }: { projec
           leadId={leadId}
           leadName={leadName}
           onClose={() => setCreating(false)}
-          onSaved={() => setCreating(false)}
+          onSaved={handleSaved}
         />
       ) : null}
       {openTask ? (
@@ -182,7 +191,7 @@ export function TaskBoard({ projectId, projectName, leadId, leadName }: { projec
           leadName={leadName}
           task={openTask}
           onClose={() => setOpenTask(null)}
-          onSaved={() => setOpenTask(null)}
+          onSaved={handleSaved}
         />
       ) : null}
     </section>

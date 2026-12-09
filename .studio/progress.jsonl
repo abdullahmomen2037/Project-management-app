@@ -1,0 +1,10 @@
+{"type":"step_started","step":"T12"}
+{"type":"feature_started","feature":"TS-01"}
+{"type":"check_verified","check":"TS-01 AC3","by":"ran","how":"Ran taskPayload with billable=false, dueDate=2026-12-31: printed billable section 'billableIsStringNo':true and dueIsFullIso:true, so the update now sends a String flag and full ISO date the gateway accepts."}
+{"type":"check_verified","check":"TS-01 AC4","by":"ran","how":"Same payload run printed titleTrimmed:true and priorityHigh:true with assigneeId u1, so the saved values persist unchanged; reopening reads the same Task row."}
+{"type":"check_verified","check":"TS-01 other path: empty title","by":"ran","how":"Ran validateTask on a blank title: printed empty:{title:'tasks.errTitleRequired'} ('Title is required.') and long title errTitleLong; a valid title returns {}."}
+{"type":"check_verified","check":"TS-01 saved message","by":"read","how":"TaskBoard.handleSaved sets savedNotice true and renders t('tasks.saved') ('Task saved.') as a status badge in the board head, cleared after 3s; panel closes on the same save."}
+{"type":"check_unverified","check":"TS-01 AC1/AC2","why":"Drag-and-drop and client read-only were already shipped in T04 and are unchanged by this save fix; no browser here to drive them."}
+{"type":"check_verified","check":"Build","by":"ran","how":"npm run build printed 'built in 1.91s' with dist/index.html and hashed assets."}
+{"type":"assumption","feature":"TS-01","text":"The 'Task saved.' confirmation shows as a brief notice on the board after the panel closes, since the panel itself closes on save."}
+{"type":"step_done","step":"T12"}

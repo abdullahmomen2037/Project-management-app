@@ -66,7 +66,7 @@ export function useProjectTasks(projectId: string | undefined) {
   });
 }
 
-function taskPayload(fields: TaskFields): Record<string, unknown> {
+export function taskPayload(fields: TaskFields): Record<string, unknown> {
   return {
     title: fields.title.trim(),
     status: fields.status,
